@@ -1,7 +1,7 @@
 {
  "schema": "trends-radar/v1.1",
- "generated_at": "2026-11-28T23:19:34+00:00",
- "generated_at_et": "2026-11-28 06:19 PM ET",
+ "generated_at": "2026-11-28T23:38:56+00:00",
+ "generated_at_et": "2026-11-28 06:38 PM ET",
  "urls": {
   "dashboard": "https://trends-radar.pascalicchio.workers.dev/",
   "json": "https://trends-radar.pascalicchio.workers.dev/trends.json",
@@ -22,7 +22,7 @@
   },
   "googlenews": {
    "status": "ok",
-   "items": 239,
+   "items": 244,
    "note": ""
   },
   "googletrends": {
@@ -207,12 +207,12 @@
   },
   "feed:gnews_uap": {
    "status": "ok",
-   "items": 30,
+   "items": 40,
    "note": ""
   },
   "feed:gnews_declassified": {
    "status": "ok",
-   "items": 18,
+   "items": 39,
    "note": ""
   },
   "feed:gnews_weapons_tech": {
@@ -232,8 +232,8 @@
   },
   "wikidata_entity_typing": {
    "status": "ok",
-   "items": 163,
-   "note": "188 Wikimedia API calls, 0 failed"
+   "items": 162,
+   "note": "186 Wikimedia API calls, 0 failed"
   }
  },
  "coming_up_sources": {
@@ -316,14 +316,6 @@
   },
   {
    "rank": 2,
-   "topic": "Maximiliano de México",
-   "heat": 94.0,
-   "best_channel": null,
-   "angle_hint": null,
-   "footage_confidence": "low"
-  },
-  {
-   "rank": 3,
    "topic": "Grand Theft Auto VI",
    "heat": 94.0,
    "best_channel": null,
@@ -331,20 +323,28 @@
    "footage_confidence": "medium"
   },
   {
-   "rank": 4,
-   "topic": "Luiz Carlos Trabuco Cappi",
-   "heat": 84.6,
+   "rank": 3,
+   "topic": "Maximiliano de México",
+   "heat": 94.0,
    "best_channel": null,
    "angle_hint": null,
-   "footage_confidence": "none-found"
+   "footage_confidence": "low"
+  },
+  {
+   "rank": 4,
+   "topic": "California",
+   "heat": 85.0,
+   "best_channel": "plan-not-panic",
+   "angle_hint": "Calm 60-second checklist: what California means for your home and the 3 things to do before it hits",
+   "footage_confidence": "high"
   },
   {
    "rank": 5,
-   "topic": "Lead Azide",
-   "heat": 80.9,
+   "topic": "Luiz Carlos Trabuco Cappi",
+   "heat": 84.9,
    "best_channel": null,
    "angle_hint": null,
-   "footage_confidence": "medium"
+   "footage_confidence": "none-found"
   }
  ],
  "hot_now": [
@@ -357,8 +357,9 @@
    "first_seen": "2026-11-19T11:24:32+00:00",
    "days_trending": 3,
    "heat_yesterday": 92.6,
-   "why_hot": "5 source(s): googlenews, hackernews, wikipedia, x, youtube; Wikipedia views 4.2x vs prior 4-day avg; 71,241 views, 4.2x vs prior 4-day avg; X news story (News); Business #28, 5 outlets in cluster; 588 pts, 202 comments, 24h old",
+   "why_hot": "6 source(s): factcheck, googlenews, hackernews, wikipedia, x, youtube; Wikipedia views 4.2x vs prior 4-day avg; 71,241 views, 4.2x vs prior 4-day avg; X news story (News); Business #29, 5 outlets in cluster; 593 pts, 203 comments, 25h old",
    "sources": [
+    "factcheck",
     "googlenews",
     "hackernews",
     "wikipedia",
@@ -367,7 +368,7 @@
    ],
    "regions": [],
    "broad_appeal": {
-    "n_sources": 5,
+    "n_sources": 6,
     "n_regions": 0
    },
    "entity": {
@@ -429,6 +430,12 @@
    },
    "links": [
     {
+     "source": "hackernews",
+     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+     "url": "https://news.ycombinator.com/item?id=50672565",
+     "metric": "593 pts, 203 comments, 25h old"
+    },
+    {
      "source": "wikipedia",
      "title": "Google",
      "url": "https://en.wikipedia.org/wiki/Google",
@@ -436,15 +443,9 @@
     },
     {
      "source": "hackernews",
-     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-     "url": "https://news.ycombinator.com/item?id=50672565",
-     "metric": "588 pts, 202 comments, 24h old"
-    },
-    {
-     "source": "hackernews",
      "title": "Google will soon share Android developers' addresses publicly",
      "url": "https://news.ycombinator.com/item?id=50678026",
-     "metric": "135 pts, 96 comments, 9h old"
+     "metric": "136 pts, 95 comments, 9h old"
     },
     {
      "source": "x",
@@ -465,16 +466,16 @@
      "metric": "X news story (News)"
     },
     {
+     "source": "factcheck",
+     "title": "Fact Check: No evidence Google said Gmail is being retired",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdm1jMkFoSHNPWkgwU3M5Z21aT3hrdjFOd1lwUDQzdGUtYjNtVU5PaVJUbnoyM1A0RGFmZUZ2Vlo5aHJ4MGZsRkZwVXRMMl9WSmM4TWhLak9xTGgyS1pRTFk1d1BUbGlrV2xaaDJjeDljNmN4dHM5V1d4X2pHZnFwcTY3Vm96TllpUkVSbEcyZjVqSUdaU1RZRg?oc=5",
+     "metric": "reuters_factcheck #29, Reuters"
+    },
+    {
      "source": "googlenews",
      "title": "As Google threatens to cut schools’ search access, Los Angeles blocks AI features",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjh2SGl0ZHctdUNmeVVpMEpnbEY2YndyVjNTZndIb19YNy11S2N4bmdMMFZKMGtxd1hWNkxER2h0UVpzaFFBOU1hYnM2SDhUblVObElDVkROMDJpSGdsejVnUUhtbjRCVDF6ZG1rRXRCcGlQX3BuRjhkT1Q4Szh4QW9mdml5dw?oc=5",
-     "metric": "Business #28, 5 outlets in cluster"
-    },
-    {
-     "source": "youtube",
-     "title": "Don't Buy a New Smart TV! 🤯 Turn Your Old TV Into Google TV Instead! 📺🔥",
-     "url": "https://www.youtube.com/watch?v=K9qb2OLohjI",
-     "metric": "YouTube most popular US/science-tech #28: 839,437 views, 391h old, SmartTech Zone"
+     "metric": "Business #29, 5 outlets in cluster"
     }
    ],
    "keys": [
@@ -498,11 +499,11 @@
      },
      {
       "source": "Internet Archive (movies)",
-      "hits": 10249,
+      "hits": 10250,
       "url": "https://archive.org/search?query=title%3A%28Google%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/CointelproGoogleMyNameKevinCanadaMyCiaSkullAndBonesNeighbor",
-       "https://archive.org/details/CSPAN2_20210326_100200_Part_2_Facebook_Google_and_Twitter_CEOs_Testify_on_Combating_Online..."
+       "https://archive.org/details/11.settingyourdailybudgetandunderstandinghowdailybudgetsworkingoogleads",
+       "https://archive.org/details/bioshala-2u8tvcj3SDo"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -539,187 +540,6 @@
   },
   {
    "rank": 2,
-   "topic": "Maximiliano de México",
-   "heat": 94.0,
-   "status": "new",
-   "velocity": 0.6,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "6 source(s): defense, factcheck, googlenews, googletrends, wikipedia, x; Wikipedia views 0.9x vs prior 4-day avg; Wikipedia views 0.7x vs prior 4-day avg; wiki_es #39, 5,855 views, 0.9x vs prior-days avg; US: 200+ searches; X trend MX #11, 176,434 posts",
-   "sources": [
-    "defense",
-    "factcheck",
-    "googlenews",
-    "googletrends",
-    "wikipedia",
-    "x"
-   ],
-   "regions": [
-    "MX",
-    "US",
-    "es-wiki",
-    "pt-wiki"
-   ],
-   "broad_appeal": {
-    "n_sources": 6,
-    "n_regions": 4
-   },
-   "entity": {
-    "qid": "Q84192",
-    "type": "politician",
-    "description": "emperor of Mexico (1832-1867)",
-    "matched_via": "wikidata search 'Maximiliano de México' -> Maximilian I of Mexico",
-    "url": "https://www.wikidata.org/wiki/Q84192"
-   },
-   "paradox_signals": [
-    "ufo"
-   ],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "mexico"
-     ],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [
-      "special forces"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    }
-   },
-   "links": [
-    {
-     "source": "x",
-     "title": "México",
-     "url": "https://x.com/search?q=M%C3%A9xico",
-     "metric": "X trend MX #11, 176,434 posts"
-    },
-    {
-     "source": "googlenews",
-     "title": "La fiscal de México cierra la puerta, por ahora, a la extradición del Chapo Isidro a EE.UU.: “Vamos a juzgarlo en el país”",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVV8tMERtdm9kYnNBelhyLTRsb3RMNE1xRlpISXZneGJqN1RtTU43OF9MQ1JvR3doTmNFUnpRVFEwUFk5Z1BlR2l3WG9vUjNLaEFyU3Y0TVhXY3Nyd1U1ZDNQMEJwMjBJaGQyTTVBVGVwRnpqeEhNUjY2Z0Z6Q0FQc2Ftcmk5blNuUmR5UUhMNERDQ1NHQUhyOEFtMGdPYXJLQ0RJ?oc=5",
-     "metric": "gnews_es #8, CNN en Español"
-    },
-    {
-     "source": "googlenews",
-     "title": "Comandantes del EZLN encabezarán viaje a Ciudad de México para acompañar a Madres Buscadoras",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdkwzeHRId1EwNnc0WDhYQ25zWDQ5d0E0cktnN1BrNWNTLWtMYUs5bFZBSnZQNjl5OVhIQkVWUWFWWTZhQlRTNmJIaXEyekczenA4c3JXRVN2VXVCd05qTU9PT3oyOXotTC02a2gxRV9kWWVTVGFWckRIbmNYU19WRXVkRlJYZzRGbUJmTEdnNk1XbUZlVWZGMHJFaU1ZMmJfMEZHX2ZvSEpUc2sydW9qQjFfbzZxOUJnZ0FiQjUzb29lb2dBTEpINlhZUkNCQXQycGxoUUtwUXZTU1N6cEE?oc=5",
-     "metric": "gnews_es #9, El Sol de México"
-    },
-    {
-     "source": "googlenews",
-     "title": "Precio del dólar HOY 28 de noviembre: Así cotiza el peso mexicano | Tipo de cambio en México",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXZxY2J0YU84VzFIU3gwTVJuYk5LRnhiRGY2aHRrdVNMbEI0U1NubjdXX1lXaUZoMlJXaGNLQU1MMU9JbUg1TTJNNktWZEswTjlNSjZJb1Z6WUdELWhUUTRQSVJNeXJDSGk3akh5WlFldjg3aWNsZFg2a3RfWlRPSnRiRmpDV1Zsa3ZIaU5oZXl4MG5EWjB0c2R1Nzd2clE10gGgAUFVX3lxTE52RXlKX29NMXZWVUZFWkp2SVhQMXhEeUVQS05qZEE2OHItb3JRdU81eVdBRkZuQmVxRk9LcS0tcEZyeENwenJ1aXNkSk40c0VtZktlVDFJeDBQOVU5eDhLaVFNWEFwamhBSlMtdXpRWDdjcEY0aWRDTl9paF9kbzYxQnVTRlRQdWJ5R1l5dUFDZnRLbkdUbmJNemNHdGd0aFE?oc=5",
-     "metric": "gnews_es #15, MILENIO"
-    },
-    {
-     "source": "factcheck",
-     "title": "No hay registro de otras mujeres halladas sin vida en el motel vinculado a Debanhi Escobar en México",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vM0VVbUdJb3VJVkdaNEduRXBkUWZIbGZZbnFHV0RrNV96a3FPWl9icWNyZG1Zbkk0YWkyQVBONWdOWGMyOWlPeXZxT1czd2lFZ3VCQW9B?oc=5",
-     "metric": "afp_factual_es #24, AFP Factual"
-    },
-    {
-     "source": "googlenews",
-     "title": "Pregnant inmate escapes in New Mexico prison transport SUV during Whataburger stop",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDlYNVhoN0t0c0pfZl9qcmpfY0NMNnQ3Z1I3X0xreGZkYzI1TlE5eGNqOHEtblU1SnpCSDdXUEYwNlJNd2kxLVUtcjdHX2xDNmNhdERVYmFCQ04yMUpyTnVidXh1azkyRU02OVVjLVpheE5wMkE1Rlc0di0yQzFhVHFLQjBOVU9XR2g0N3hnVVJCTUlEeGFGZlFTVnVKM1RO0gGmAUFVX3lxTE80Q2lmLVlWQnVIWGs1S003Ym5EX0tVbHRZODJJb0VuMFhnZ2R4Y3F2eHlBZG5reWdCZXloMEcyRmRFWkRCckV1eXZIT3VnTWN3YTlUS09WT3lvSXBSU3NDRDZ5TjV6cldrelZ3elhTLU9TOTBpSVVNd0xWM2x2V3JYVTFEQXZiRGRjRUhZbDZmcV9zb1JqVUxPR0E4YkpFR25iZVYydEE?oc=5",
-     "metric": "Nation #19, 5 outlets in cluster"
-    },
-    {
-     "source": "googletrends",
-     "title": "katseye mexico",
-     "url": "https://trends.google.com/trends/explore?geo=MX&q=katseye%20mexico",
-     "metric": "MX: 200+ searches"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Maximiliano de México",
-     "url": "https://es.wikipedia.org/wiki/Maximiliano_de_M%C3%A9xico",
-     "metric": "wiki_es #39, 5,855 views, 0.9x vs prior-days avg"
-    }
-   ],
-   "keys": [
-    "maximiliano de mexico",
-    "mexico"
-   ],
-   "related_topics": [
-    "Chapo Isidro"
-   ],
-   "footage": {
-    "query": "Maximiliano de México",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "hits": 0,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Maximiliano%20de%20M%C3%A9xico%20filetype%3Avideo&ns6=1",
-      "examples": [],
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 1,
-      "url": "https://archive.org/search?query=title%3A%28Maximiliano%20de%20M%C3%A9xico%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/youtube-zSTMvpCo3QQ"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 0,
-      "url": "https://images.nasa.gov/search?q=Maximiliano%20de%20M%C3%A9xico&page=1&media=video",
-      "examples": [],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Maximiliano%20de%20M%C3%A9xico&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Maximiliano%20de%20M%C3%A9xico&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "low",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
-  },
-  {
-   "rank": 3,
    "topic": "Grand Theft Auto VI",
    "heat": 94.0,
    "status": "steady",
@@ -824,7 +644,7 @@
      "source": "youtube",
      "title": "GTA VI",
      "url": "https://www.youtube.com/watch?v=c5DR-ygslmo",
-     "metric": "YouTube most popular US/overall #29: 753,711 views, 17h old, Flamingo"
+     "metric": "YouTube most popular US/overall #29: 766,004 views, 18h old, Flamingo"
     },
     {
      "source": "googlenews",
@@ -836,13 +656,13 @@
      "source": "youtube",
      "title": "GTA 6 running on a Ti-84 calculator",
      "url": "https://www.youtube.com/watch?v=MHe8Ys1FTpE",
-     "metric": "YouTube most popular US/science-tech #30: 2,824,970 views, 237h old, Calculator Playing"
+     "metric": "YouTube most popular US/science-tech #30: 2,825,946 views, 238h old, Calculator Playing"
     },
     {
      "source": "googlenews",
-     "title": "Unofficial 'GTA 6' PC port makes rapid progress",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTnZHem9xSjkxd3gwelVyYXNVWjMteW9BV0pRNFBZVEE1MkFRaHJ2VHd2aFBxV0tUQzdNNTNlbVpfSjYyR2pNUmhXRGFiVXZwSEwwY1hVQTVsUV9Dd3EtUENvZFNHanlvVFdrMkFYN0JTSk9W?oc=5",
-     "metric": "Technology #24, 5 outlets in cluster"
+     "title": "‘GTA 6’ Has Two Main, Mirrored Endgame Problems",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTN2WjF4VzRELTRfdFJmSFhmNXRwTnMtWGJVU29idTMzTHdGRTNzdDVWWnNLekdZVS1BNEpLSmtmYmt2VmFzeTVDNEl0NGlxdFBRZngxR3RZbHN5VnRQSi1DUWRpa0hMS2ZXWUFrTXZINGpiOWlSUXdHRUlCcUl1UGY1QXkwd083SEgzOEtSU2JZU0ZKaHg5clZJNA?oc=5",
+     "metric": "Technology #13, 2 outlets in cluster"
     }
    ],
    "keys": [
@@ -865,8 +685,8 @@
       "hits": 124,
       "url": "https://archive.org/search?query=title%3A%28Grand%20Theft%20Auto%20VI%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/youtube-pL43qzOEW-g",
-       "https://archive.org/details/grand-theft-auto-vi-official-cover-art-reveal"
+       "https://archive.org/details/75534c18-4e24-437b-82dc-41a02c34983a",
+       "https://archive.org/details/youtube-nD3WtzrEznI"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -896,9 +716,375 @@
    }
   },
   {
+   "rank": 3,
+   "topic": "Maximiliano de México",
+   "heat": 94.0,
+   "status": "steady",
+   "velocity": 0.6,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 0.9x vs prior 4-day avg; Wikipedia views 0.7x vs prior 4-day avg; wiki_es #39, 5,855 views, 0.9x vs prior-days avg; X trend MX #11, 176,434 posts; gnews_es #9, CNN en Español",
+   "sources": [
+    "defense",
+    "factcheck",
+    "googlenews",
+    "wikipedia",
+    "x"
+   ],
+   "regions": [
+    "MX",
+    "es-wiki",
+    "pt-wiki"
+   ],
+   "broad_appeal": {
+    "n_sources": 5,
+    "n_regions": 3
+   },
+   "entity": {
+    "qid": "Q84192",
+    "type": "politician",
+    "description": "emperor of Mexico (1832-1867)",
+    "matched_via": "wikidata search 'Maximiliano de México' -> Maximilian I of Mexico",
+    "url": "https://www.wikidata.org/wiki/Q84192"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "mexico"
+     ],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [
+      "special forces"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "México",
+     "url": "https://x.com/search?q=M%C3%A9xico",
+     "metric": "X trend MX #11, 176,434 posts"
+    },
+    {
+     "source": "googlenews",
+     "title": "La fiscal de México cierra la puerta, por ahora, a la extradición del Chapo Isidro a EE.UU.: “Vamos a juzgarlo en el país”",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVV8tMERtdm9kYnNBelhyLTRsb3RMNE1xRlpISXZneGJqN1RtTU43OF9MQ1JvR3doTmNFUnpRVFEwUFk5Z1BlR2l3WG9vUjNLaEFyU3Y0TVhXY3Nyd1U1ZDNQMEJwMjBJaGQyTTVBVGVwRnpqeEhNUjY2Z0Z6Q0FQc2Ftcmk5blNuUmR5UUhMNERDQ1NHQUhyOEFtMGdPYXJLQ0RJ?oc=5",
+     "metric": "gnews_es #9, CNN en Español"
+    },
+    {
+     "source": "googlenews",
+     "title": "Se congela la Ciudad de México; prevén heladas",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0JkMXMyakxrR1NJWjNrbk9Jejludi1BRnRCeTBnLWZPblNDbFJCUHpJZHBSeWJIaGpIZ2Q4Z1BkM0lDWVlscWVxTFZqbHNzTmxlNW1NTWRpdHJxd05rTldCekd5VFppNnFRU3EwbExCUVhwVzNlOTNGRC1veW5BcUdKYWkwSWJNWHo2NGw2aTnSAaQBQVVfeXFMTm5rY1lsQW5zclprQnhQVXVNYzN1RFFUcXEzc2NJWWZFY1N4UTA5NkczS0Zrc2E3dzc2OUV4YUx1QVUwOEJ1X0ozQXZLQm92aFFIN0ZfNDZuQ191aG5ocGltclRnWXFqRkY4OFNKekxoQ3E4OEhUYXRfbUtpZlJ3NE1ldGtDOW1zTm5PSU9wOVIyejAzbEYzRVlhS2RfcVRMM0RSQjU?oc=5",
+     "metric": "gnews_es #10, El Universal"
+    },
+    {
+     "source": "googlenews",
+     "title": "Precio del dólar HOY 28 de noviembre: Así cotiza el peso mexicano | Tipo de cambio en México",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXZxY2J0YU84VzFIU3gwTVJuYk5LRnhiRGY2aHRrdVNMbEI0U1NubjdXX1lXaUZoMlJXaGNLQU1MMU9JbUg1TTJNNktWZEswTjlNSjZJb1Z6WUdELWhUUTRQSVJNeXJDSGk3akh5WlFldjg3aWNsZFg2a3RfWlRPSnRiRmpDV1Zsa3ZIaU5oZXl4MG5EWjB0c2R1Nzd2clE10gGgAUFVX3lxTE52RXlKX29NMXZWVUZFWkp2SVhQMXhEeUVQS05qZEE2OHItb3JRdU81eVdBRkZuQmVxRk9LcS0tcEZyeENwenJ1aXNkSk40c0VtZktlVDFJeDBQOVU5eDhLaVFNWEFwamhBSlMtdXpRWDdjcEY0aWRDTl9paF9kbzYxQnVTRlRQdWJ5R1l5dUFDZnRLbkdUbmJNemNHdGd0aFE?oc=5",
+     "metric": "gnews_es #15, MILENIO"
+    },
+    {
+     "source": "factcheck",
+     "title": "AFP México",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2S1cwUW9tOXJUMF8zR1p2ZmtLUnJBQUVjcDhnV01OeHZZNEZsSTdDeWVnNlN5TFgwc1V3a0JfdTZBdG5KRDJ6V2t3?oc=5",
+     "metric": "afp_factual_es #25, AFP Factual"
+    },
+    {
+     "source": "defense",
+     "title": "Video FBI: Mexican special forces take down cartel leader in Mexico - ABC News",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VRzQtTGM3VjVDWHJfNV8ydnZzdHZldzZKa093VlF0R3kzOGZtZjJ3bVQ1OW9SaDVfTHBxOEEzbHpzY04zRWhTSE1EWlE?oc=5",
+     "metric": "gnews_sof #26, Breaking News, Latest News and Videos"
+    },
+    {
+     "source": "googlenews",
+     "title": "Pregnant inmate escapes in New Mexico prison transport SUV during Whataburger stop",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDlYNVhoN0t0c0pfZl9qcmpfY0NMNnQ3Z1I3X0xreGZkYzI1TlE5eGNqOHEtblU1SnpCSDdXUEYwNlJNd2kxLVUtcjdHX2xDNmNhdERVYmFCQ04yMUpyTnVidXh1azkyRU02OVVjLVpheE5wMkE1Rlc0di0yQzFhVHFLQjBOVU9XR2g0N3hnVVJCTUlEeGFGZlFTVnVKM1RO0gGmAUFVX3lxTE80Q2lmLVlWQnVIWGs1S003Ym5EX0tVbHRZODJJb0VuMFhnZ2R4Y3F2eHlBZG5reWdCZXloMEcyRmRFWkRCckV1eXZIT3VnTWN3YTlUS09WT3lvSXBSU3NDRDZ5TjV6cldrelZ3elhTLU9TOTBpSVVNd0xWM2x2V3JYVTFEQXZiRGRjRUhZbDZmcV9zb1JqVUxPR0E4YkpFR25iZVYydEE?oc=5",
+     "metric": "Nation #21, 5 outlets in cluster"
+    },
+    {
+     "source": "defense",
+     "title": "FBI: Mexican special forces take down cartel leader in Mexico",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qLU9uNlNfZjVobFgwNk41ZGdGQU4yTzhLQVB2UXRzYTlhSzlUZV9UWXh6R3JYazdFTmhST1dUOTVDTmlpUkJoc19oT1NsbXRoTXBweVVtYUtibmw2NWRF0gFcQVVfeXFMUGdBRk00LS1EdUt3aVlCOF9VT1RNeGFWcmVsZUZLejBmOVk5d0laV2I1ajFfdU5vbWdKSFZRZ3JHc1drbFhWZHUzdlJZa0xxVFF4aGJLZ1VremVFQVU?oc=5",
+     "metric": "gnews_sof #28, Modern Ghana"
+    }
+   ],
+   "keys": [
+    "maximiliano de mexico",
+    "mexico"
+   ],
+   "related_topics": [],
+   "footage": {
+    "query": "Maximiliano de México",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "hits": 0,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Maximiliano%20de%20M%C3%A9xico%20filetype%3Avideo&ns6=1",
+      "examples": [],
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 1,
+      "url": "https://archive.org/search?query=title%3A%28Maximiliano%20de%20M%C3%A9xico%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/youtube-zSTMvpCo3QQ"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 0,
+      "url": "https://images.nasa.gov/search?q=Maximiliano%20de%20M%C3%A9xico&page=1&media=video",
+      "examples": [],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Maximiliano%20de%20M%C3%A9xico&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Maximiliano%20de%20M%C3%A9xico&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "low",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
+  },
+  {
    "rank": 4,
+   "topic": "California",
+   "heat": 85.0,
+   "status": "steady",
+   "velocity": 0.0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "5 source(s): factcheck, googlenews, googletrends, oddities, x; MX: 5000+ searches; X trend MX #50, 3,616 posts; gnews_es #5, UnoTV",
+   "sources": [
+    "factcheck",
+    "googlenews",
+    "googletrends",
+    "oddities",
+    "x"
+   ],
+   "regions": [
+    "MX"
+   ],
+   "broad_appeal": {
+    "n_sources": 5,
+    "n_regions": 1
+   },
+   "entity": {
+    "qid": "Q99",
+    "type": "other",
+    "description": "state of the United States of America",
+    "matched_via": "wikidata search 'California' -> California",
+    "url": "https://www.wikidata.org/wiki/Q99"
+   },
+   "paradox_signals": [
+    "record"
+   ],
+   "best_channel": "plan-not-panic",
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [
+      "vacation"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [
+      "crashed"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "plan-not-panic": {
+     "score": 90,
+     "strong": [
+      "flood",
+      "flooding",
+      "earthquake",
+      "tsunami"
+     ],
+     "weak": [],
+     "angle_hint": "Calm 60-second checklist: what California means for your home and the 3 things to do before it hits"
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googletrends",
+     "title": "california",
+     "url": "https://trends.google.com/trends/explore?geo=MX&q=california",
+     "metric": "MX: 5000+ searches"
+    },
+    {
+     "source": "googlenews",
+     "title": "Videos: Sismo de magnitud 5 sacude Los Ángeles, California; descartan tsunami",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlUwT1ZBd0tveXJnaFl5LXV2cmxHenVUVE12dExHVy1iMWQ4a1BGWTUwV25wMHQtV2xHcXpsS0lSOHBRQjBsT3ExQlZSWDVqcGszZEhkTEFKMjNxZUNJeC1rRVhaWElsbTZ4eDdEbVl0Mzg4SmdNRFNrdGItMUJLVi1sRkRteUZacHh3STY1YV9DbVlFbUhmbmhwN19aSUZvSlZLR3NKM054STN0REhmOA?oc=5",
+     "metric": "gnews_es #5, UnoTV"
+    },
+    {
+     "source": "factcheck",
+     "title": "Fact Check: Punch holes on California ballot envelopes are an accessibility feature, officials say",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWTYyWnFYYUQyWWh1aUVLYTUxeFVxY080YzhlU1FJNWhVNUlOY2dKSXZORkRfNU9zajgteVExMEs2aWZqWmpEQ21QUTR6NndxVmdXUHdvQ2pNdTBPLU92LXBhOXB4eHFOZTlUN3lHT09ET0V0Z0FteV9fTEcxSm9qNUNHMUNES3ZNY1VJQXF4SkdiTlgxeGJNcUxnQktIOG9KUWtyZXQ2SjZzM1Q3QmJNZzdPNzl6bEpMYlN1SHk1Mkx1YmM?oc=5",
+     "metric": "reuters_factcheck #7, Reuters"
+    },
+    {
+     "source": "googlenews",
+     "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
+     "metric": "Top #1, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "A magnitude 5 earthquake rattles Southern California, followed by 4.5 aftershock",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85Z3pOaFg3cENvUVEzQVRtdzNZemVBWnIwOEhnOWlidVJTQ3lweWN1UXBKMElZUUs0SDR0bjZtRUZ0djM5bEIxcEV3ZVhhZ3Eybm91VHRuYUJHR3h6Vjk2aHExVmRydlFpemFESGMwZC1zb1R0bGJTbkxB?oc=5",
+     "metric": "Nation #2, 5 outlets in cluster"
+    },
+    {
+     "source": "oddities",
+     "title": "California braces for triple flooding threat as 'king tides' overlap with 'super' El Niño",
+     "url": "https://www.livescience.com/planet-earth/rivers-oceans/california-braces-for-triple-flooding-threat-as-king-tides-overlap-with-super-el-nino",
+     "metric": "livescience #15"
+    },
+    {
+     "source": "googlenews",
+     "title": "Another atmospheric river forecast to target Southern California",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQREZWcW9BVmpqVjgwTUJXazBRQTF6TnBDN3FSX2RDS216d0ZZUGlyd0c5OHRldHdPeXA5Y2J1SnhxbV9tMGJnNFlOY05acU5KdktWZS00SDRPMWViRzAzSUNWczkzd2NnbzZBdXdDT0F0WXRjSkVZUWhxdy1MZFNmZGlWWVFUcHExTS1qc0VxTW9NSVRkNzhZN1UzdFQ5dnNndUFsb0NXZm03Q3ZDN18yV3BEc1JOcmdJcTh0UURET1ozTkZTZ0syWVZseXczNW5rMnAwYjFhT3lQQWs?oc=5",
+     "metric": "Nation #11, 5 outlets in cluster"
+    },
+    {
+     "source": "x",
+     "title": "#California",
+     "url": "https://x.com/search?q=%23California",
+     "metric": "X trend MX #50, 3,616 posts"
+    }
+   ],
+   "keys": [
+    "california"
+   ],
+   "related_topics": [
+    "El Niño",
+    "#Earthquake",
+    "Los Angeles"
+   ],
+   "footage": {
+    "query": "California",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "hits": 4749,
+      "url": "https://commons.wikimedia.org/w/index.php?search=California%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:COVID-19_and_wildfire_evacuations_in_California_-_2020.ogv",
+       "https://commons.wikimedia.org/wiki/File:State_of_California_preparing_ventilators_or_shipping_to_east_and_midwest.ogv"
+      ],
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 12937,
+      "url": "https://archive.org/search?query=title%3A%28California%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/CSPAN_20181101_063300_Campaign_2018_California_21st_District_U.S._House_Debate",
+       "https://archive.org/details/CSPAN2_20260213_133400_Campaign_2026_California_Governor_Debate"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 426,
+      "url": "https://images.nasa.gov/search?q=California&page=1&media=video",
+      "examples": [
+       "https://images.nasa.gov/details/KSC-20210603-MH-RNB01-0001-Landsat_9_Fairing_Transport_from_HIF_to_IPF_at_VSFB_WON_3278298",
+       "https://images.nasa.gov/details/GSFC_20120723_Landsat_m11040_Trinity_Logging"
+      ],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=California&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=California&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "high",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
+  },
+  {
+   "rank": 5,
    "topic": "Luiz Carlos Trabuco Cappi",
-   "heat": 84.6,
+   "heat": 84.9,
    "status": "steady",
    "velocity": 1.0,
    "first_seen": "2026-11-26T23:16:29+00:00",
@@ -991,7 +1177,7 @@
      "source": "chess",
      "title": "Trabuco na Fazenda: Lula joga xadrez no terreno real enquanto o PT precisa voltar a ser o partido da Classe Trabalhadora",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSWlzVElHTHVydmNaWko1Q3MxYjBkbGt5Ym5LRzNnbE1HSkk5US1BdmhGMFNvUTVNcGZzRmNfV0lvSm9hOXVqMnB1MFBlWFBOamhBNnhnUEhyN2lyRHJYTWNmRXVyMFJ0NC01MzNQbzJpSnpRWkF4c1NQZ0VZdHpQeDhSTTA3c0hEdGlQc1k2Nm5YVk4temNiSmFvUlhwZlF5S0NKbXdQdXA2QlR5WV9CUnVmMS1aXzlxb0ViOWoyNEprU1JoQjg3NzV4REJKN2pCeWxkcS0xY2VtR2ZFVkY2T2hkOWpaUDVNaHc?oc=5",
-     "metric": "gnews_xadrez_pt #21, Luíz Müller Blog"
+     "metric": "gnews_xadrez_pt #20, Luíz Müller Blog"
     },
     {
      "source": "wikipedia",
@@ -1051,15 +1237,195 @@
    }
   },
   {
-   "rank": 5,
-   "topic": "Lead Azide",
-   "heat": 80.9,
-   "status": "rising",
-   "velocity": 1.0,
-   "first_seen": "2026-11-26T11:26:09+00:00",
-   "days_trending": 1,
+   "rank": 6,
+   "topic": "Michigan",
+   "heat": 80.5,
+   "status": "steady",
+   "velocity": 0.6,
+   "first_seen": "2026-11-21T23:23:09+00:00",
+   "days_trending": 3,
    "heat_yesterday": null,
-   "why_hot": "3 source(s): factcheck, googlenews, x; X news story (News); Top #4, 5 outlets in cluster",
+   "why_hot": "3 source(s): factcheck, googlenews, x; trending in 2 regions (US, Worldwide); X trend US #2, 89,001 posts; Science #6, 5 outlets in cluster",
+   "sources": [
+    "factcheck",
+    "googlenews",
+    "x"
+   ],
+   "regions": [
+    "US",
+    "Worldwide"
+   ],
+   "broad_appeal": {
+    "n_sources": 3,
+    "n_regions": 2
+   },
+   "entity": {
+    "qid": "Q1166",
+    "type": "other",
+    "description": "state of the United States of America",
+    "matched_via": "wikidata search 'Michigan' -> Michigan",
+    "url": "https://www.wikidata.org/wiki/Q1166"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [
+      "ai"
+     ],
+     "weak": [
+      "tech"
+     ],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "Michigan",
+     "url": "https://x.com/search?q=Michigan",
+     "metric": "X trend Worldwide #5, 89,001 posts"
+    },
+    {
+     "source": "x",
+     "title": "Michigan",
+     "url": "https://x.com/search?q=Michigan",
+     "metric": "X trend US #2, 89,001 posts"
+    },
+    {
+     "source": "googlenews",
+     "title": "NASA expert confirms flash of green light over Michigan was a meteor",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcFhGdFhPbk5oMXlyZHJXZ25pTU82c1ljNmVUMkJWY0pjLWptMUZhRk9zVXBRVU5WLUg2QU5kOXh4NGRzcW5BMkxuTTc2TEFybV9nNW94RnhoTTJnbFdLUTd0UEtOZVpoaXlxamZlWmpPQ0xKU2taSlV5OU1TWW5GbWtOcEdoSjQ5MjA1RTlOSTE3NkZpdnZtVHBnVGt6LWdaWFZPamVmR205MDVHV1lGbHlIN3EzbktnNEtvLWJoU0J6NUJrZ2REdF95WXhJTm40RGhwT3dWWjFtakZJUWZZM1Y3MEg?oc=5",
+     "metric": "Science #6, 5 outlets in cluster"
+    },
+    {
+     "source": "factcheck",
+     "title": "Fact Check: Photo from Harris-Walz rally in Michigan was not AI-generated",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUl9oSEVtandfQkx1NGdacWRuYU8yTFJXS1RLa1VDQlZ4YTNfQVZweWROTVcyd1YxNklzUUVKRFFwTHJOdHFqQXRiZFY3aGhtMktyMG5jd1ZUWDh4YnhWTXZXTFg0bnRRcDYweUphb3pRREJxYWk2X1dMbHcwYTRyQUFGRlJlMDhJZUEtdXBSX2N0QXRrT3ZLVEp0dW1BeDBCMnc?oc=5",
+     "metric": "reuters_factcheck #25, Reuters"
+    },
+    {
+     "source": "googlenews",
+     "title": "Grand Valley State vs. Michigan Tech (Second Round)",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CYmZ1S1BhYi12emo0Ykl5NF9HU0lTY0FzTVE3SUJycjZmenZlNS1QcmxxWGJzblJzVVltb0lHeTVfeXlQZlZsT0hISFdTOG04b1RMZHpvQ00tSXJmdEYxQnBkb3YtZElKQjZjTQ?oc=5",
+     "metric": "Sports #23, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "Multiple Ohio State-Michigan scuffles break out, benches clear in 45-0 rout",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkFnUEJQaGNza09jWkJBdEVoeDI4SlBBTnhSYVh4UjJ6MzJrNUx1ZnRvdjJaaUd2Zm9mNzFIV0lzZGpHelNJLXZtaEpPaHJlUXBLcjEtZkZwQ1pUR21HcmlxSmNzTGdzLXd5LWJkQjdmdWZsdmhHTTRhR1JfdE52ZFdCUDdkOXFKb09KWDFoUXBfamhGRG9hRDhzRQ?oc=5",
+     "metric": "Top #27, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "Should Michigan fire Kyle Whittingham? Blowout loss to Ohio State provides more fuel to complicated situation",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkFzOHJXM21meGtEN3RjRHU5RWM1eWdsbm90UklsN2RSWS0weTNfendnMEJjQnFzSzJDU1dBY3ltel8tRllCaDlSaGZmejBBcUpJbDhKTmR0ZGZaWFJVVmtiNjBSR1ljRGNuYVRSaFczd2NiSUpJNlhmaXJRTzZpeGZ1SXJNZUZaTkM1QTVuZS14Z2pnNE82dkZ0OVlZM3dNNjhsWVhPLUhQREU?oc=5",
+     "metric": "Top #30, 5 outlets in cluster"
+    }
+   ],
+   "keys": [
+    "michigan"
+   ],
+   "related_topics": [
+    "Ohio State",
+    "Kyle Whittingham"
+   ],
+   "footage": {
+    "query": "Michigan",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "hits": 732,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Michigan%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:Lake_Michigan_Bottom_Trawl_Debris.webm",
+       "https://commons.wikimedia.org/wiki/File:Clouds_Stream_Off_of_Lake_Michigan_Over_the_State_of_Michigan_(CIRA_2023-12-12_-_labels).webm"
+      ],
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 8364,
+      "url": "https://archive.org/search?query=title%3A%28Michigan%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/wktvmi-City_of_Kentwood_Michigan_Commission_Meeting_July_1_2025",
+       "https://archive.org/details/240928-minnesota-at-michigan"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 5,
+      "url": "https://images.nasa.gov/search?q=Michigan&page=1&media=video",
+      "examples": [
+       "https://images.nasa.gov/details/iss062m260501739_Exp_62_Inflight_2020_0219",
+       "https://images.nasa.gov/details/Didymos_ridgeformation"
+      ],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "hits": 5327,
+      "url": "https://www.loc.gov/film-and-videos/?q=Michigan",
+      "examples": [
+       "http://www.loc.gov/item/mp73006300/",
+       "http://www.loc.gov/item/2021690177/"
+      ],
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Michigan&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Michigan&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "high",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
+  },
+  {
+   "rank": 7,
+   "topic": "Lead Azide",
+   "heat": 75.5,
+   "status": "rising",
+   "velocity": 0.64,
+   "first_seen": "2026-11-26T11:26:09+00:00",
+   "days_trending": 2,
+   "heat_yesterday": null,
+   "why_hot": "3 source(s): factcheck, googlenews, x; X news story (News); Nation #4, 5 outlets in cluster",
    "sources": [
     "factcheck",
     "googlenews",
@@ -1134,7 +1500,7 @@
      "source": "googlenews",
      "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5",
-     "metric": "Top #4, 5 outlets in cluster"
+     "metric": "Nation #4, 5 outlets in cluster"
     },
     {
      "source": "factcheck",
@@ -1209,375 +1575,13 @@
    }
   },
   {
-   "rank": 6,
-   "topic": "#California",
-   "heat": 71.5,
-   "status": "new",
-   "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "3 source(s): googlenews, oddities, x; X trend MX #50, 3,616 posts; gnews_es #4, UnoTV",
-   "sources": [
-    "googlenews",
-    "oddities",
-    "x"
-   ],
-   "regions": [
-    "MX"
-   ],
-   "broad_appeal": {
-    "n_sources": 3,
-    "n_regions": 1
-   },
-   "entity": {
-    "qid": "Q99",
-    "type": "other",
-    "description": "state of the United States of America",
-    "matched_via": "wikidata search 'California' -> California",
-    "url": "https://www.wikidata.org/wiki/Q99"
-   },
-   "paradox_signals": [
-    "mysterious",
-    "record"
-   ],
-   "best_channel": "plan-not-panic",
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [
-      "vacation"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [
-      "crashed"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "plan-not-panic": {
-     "score": 100,
-     "strong": [
-      "flood",
-      "flooding",
-      "earthquake",
-      "tsunami"
-     ],
-     "weak": [
-      "storm",
-      "weather"
-     ],
-     "angle_hint": "Calm 60-second checklist: what #California means for your home and the 3 things to do before it hits"
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "googlenews",
-     "title": "Videos: Sismo de magnitud 5 sacude Los Ángeles, California; descartan tsunami",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlUwT1ZBd0tveXJnaFl5LXV2cmxHenVUVE12dExHVy1iMWQ4a1BGWTUwV25wMHQtV2xHcXpsS0lSOHBRQjBsT3ExQlZSWDVqcGszZEhkTEFKMjNxZUNJeC1rRVhaWElsbTZ4eDdEbVl0Mzg4SmdNRFNrdGItMUJLVi1sRkRteUZacHh3STY1YV9DbVlFbUhmbmhwN19aSUZvSlZLR3NKM054STN0REhmOA?oc=5",
-     "metric": "gnews_es #4, UnoTV"
-    },
-    {
-     "source": "googlenews",
-     "title": "A magnitude 5 earthquake rattles Southern California, followed by 4.5 aftershock",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85Z3pOaFg3cENvUVEzQVRtdzNZemVBWnIwOEhnOWlidVJTQ3lweWN1UXBKMElZUUs0SDR0bjZtRUZ0djM5bEIxcEV3ZVhhZ3Eybm91VHRuYUJHR3h6Vjk2aHExVmRydlFpemFESGMwZC1zb1R0bGJTbkxB?oc=5",
-     "metric": "Top #1, 5 outlets in cluster"
-    },
-    {
-     "source": "oddities",
-     "title": "California braces for triple flooding threat as 'king tides' overlap with 'super' El Niño",
-     "url": "https://www.livescience.com/planet-earth/rivers-oceans/california-braces-for-triple-flooding-threat-as-king-tides-overlap-with-super-el-nino",
-     "metric": "livescience #15"
-    },
-    {
-     "source": "googlenews",
-     "title": "Record high tides batter California coast and take down part of a historic pier",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVlk0RC1sSVF1R2h4VUJaUERTNlRmaEVIZ1h2Z2o3dS0xamtjUFFkMlE0UUp1Y25UVDBkeDk4VTltS29lUnlwNVc0VDI5S0pocWFvSFU0X1E0bnhXelY1RDBseng3S00tVldzd3U3Rm03c0ZPd2JzZ2RyUWk1SEFScnRSMGF0SDEwTmgwMGxpSGd2MFRBQ1lCdEx4dGpScTBPOFhqNk9sZzI0bndMc3d6RnBLUEVfQlpObkJVS0x3?oc=5",
-     "metric": "Nation #11, 5 outlets in cluster"
-    },
-    {
-     "source": "x",
-     "title": "#California",
-     "url": "https://x.com/search?q=%23California",
-     "metric": "X trend MX #50, 3,616 posts"
-    },
-    {
-     "source": "googlenews",
-     "title": "Southern California Faces More Severe Weather as Strong Storm Approaches Next Week",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMzBpSHQzcWp6VTA1ZFhqTlN6VnE5WXpMQkpPSFlac1d2NnZJTlFKemVtdHRPNkZodzdBRmlJVlFmZDR5SjEyV1N1X3pEN2M3UzRoZmJ1ZmNhU0ZfWjVUUE41SDRjcmwzaVFDMGlwZVpaLXhFLWg3RmNnUXpCTmQ4T1R0YmlOUQ?oc=5",
-     "metric": "Nation #14, 5 outlets in cluster"
-    },
-    {
-     "source": "googlenews",
-     "title": "Outrage as California energy giant says it has to hike bills by a whopping 60%: ‘Huge blow’",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzcxY3lYX3JjQlo3WlJpWDhFMmpmY1BseEJzS0RKZkN1TEVkeXh1YWU5cU9PM0ZTWlZiRzR1ODBiOEFMS2Njdi1MOURnTWVPLVhDZVpPejhWV09aTzRFaGoycVdXN2d3T1hGWEt6NTkyclVpLWtUcG1BNmc1aWxIeUFPUUtCLWhNb2Fwc3Z2M0JGX3g2cTdBTm9pNUkxOGZrUFo5X1BsZzRhMXRxc3RtU2VwUDdVUVE?oc=5",
-     "metric": "Business #27, 5 outlets in cluster"
-    },
-    {
-     "source": "oddities",
-     "title": "Mysterious Hairless Creature Spotted in California Neighborhood",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYS1HV21wNmt0ZUhESEdQXzNId0NSU1A5TnB4dHJ3TF9TVjhEcUV6cG5sNzNFcVhXQ3d2TjJYb3pMVjBRNUtQbG4wTy1peGQ5RWxGTFVJbE9iTk8xWkV2cmt4RENSSlI5M1dCbjc4WVFQMjQtT1l4WDBNYjNmMHVCdDBoWENxa2RGMDljNlpFLWNHaFhHVjlaUGR5clB0YlRhOGliZzhB?oc=5",
-     "metric": "coasttocoast #39, Coast to Coast AM"
-    }
-   ],
-   "keys": [
-    "california"
-   ],
-   "related_topics": [
-    "El Niño",
-    "#Earthquake",
-    "Los Angeles"
-   ],
-   "footage": {
-    "query": "California",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "hits": 4749,
-      "url": "https://commons.wikimedia.org/w/index.php?search=California%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:COVID-19_and_wildfire_evacuations_in_California_-_2020.ogv",
-       "https://commons.wikimedia.org/wiki/File:State_of_California_preparing_ventilators_or_shipping_to_east_and_midwest.ogv"
-      ],
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 12936,
-      "url": "https://archive.org/search?query=title%3A%28California%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/CSPAN2_20260213_133400_Campaign_2026_California_Governor_Debate",
-       "https://archive.org/details/CSPAN3_20151213_164800_California_Missions_and_Father_Junipero_Serra"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 426,
-      "url": "https://images.nasa.gov/search?q=California&page=1&media=video",
-      "examples": [
-       "https://images.nasa.gov/details/KSC-20210603-MH-RNB01-0001-Landsat_9_Fairing_Transport_from_HIF_to_IPF_at_VSFB_WON_3278298",
-       "https://images.nasa.gov/details/GSFC_20120723_Landsat_m11040_Trinity_Logging"
-      ],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=California&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=California&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "high",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
-  },
-  {
-   "rank": 7,
-   "topic": "Delta",
-   "heat": 71.2,
-   "status": "new",
-   "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "3 source(s): factcheck, travel, x; X trend GB #28, 35,655 posts",
-   "sources": [
-    "factcheck",
-    "travel",
-    "x"
-   ],
-   "regions": [
-    "GB"
-   ],
-   "broad_appeal": {
-    "n_sources": 3,
-    "n_regions": 1
-   },
-   "entity": null,
-   "paradox_signals": [],
-   "best_channel": "intern-broke-it",
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [
-      "airports"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "intern-broke-it": {
-     "score": 98,
-     "strong": [
-      "ai",
-      "outage"
-     ],
-     "weak": [
-      "tech"
-     ],
-     "angle_hint": "Skit: the intern pushed one tiny change and caused Delta"
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "weather"
-     ],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [
-      "delta force"
-     ],
-     "weak": [
-      "carrier",
-      "troops"
-     ],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    }
-   },
-   "links": [
-    {
-     "source": "travel",
-     "title": "Pearl River Delta",
-     "url": "https://en.wikivoyage.org/wiki/Pearl_River_Delta",
-     "metric": "wikivoyage_top #5, 203 views"
-    },
-    {
-     "source": "x",
-     "title": "Delta",
-     "url": "https://x.com/search?q=Delta",
-     "metric": "X trend GB #28, 35,655 posts"
-    },
-    {
-     "source": "factcheck",
-     "title": "Fact Check: Images depicting capture of US ‘Delta Force’ troops in Iran are-AI generated",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSkxhS05PYWpmSGR1TENwcUFVZU45c2FnSmk5Mmc3SGFTWTVfMzlLZWU5XzlKblJrQnhpckZBSDJ4aWpBOER5dmJDcVdpVjR1SlpZTzRMZ3lTVU5vTDFrNk1tLXJFSXcxZG9MSDlJWmxqOWxWWm9YQmxONUo5NGdFS3d3ekdnaEJTV0JTalhNOFhnVDEtMkNxR3kyV3l3dG96ZkdMVVZqTWVEQlZ3UGFrbkxDWXgyQQ?oc=5",
-     "metric": "reuters_factcheck #11, Reuters"
-    },
-    {
-     "source": "travel",
-     "title": "Delta tech outage, bad weather fuels messy Sunday at airports",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWdvcE12WnE1VnVRM01NaVBuV0hqN21jYkJFM1lfYWNHVmQ4VWRHS0tCdWlaM2hNODRoS0k1anZhZGN3QnZXSC1MY3FDNzAxaWhkSDFkMjNNVk5YR0RfSS1UaHhwOEJnbXRCYVRsWl9fUktCMTlNU1MyRHVRa3QzTVpjTGc1ZUExZEVZVGxJaDVKUndP?oc=5",
-     "metric": "gnews_airlines #15, The Points Guy"
-    },
-    {
-     "source": "travel",
-     "title": "Delta Plans Seattle To Singapore A350 Flights, Carrier’s Third Longest Route",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Wb205ZjVHbnRTb1ptQm1YekN4UDV3MHdjSzExMDBBM0MtMUd2MGVxanNUVk9FcXp4T2RMUW1BQzh5ZGJIdXoyVjV6TkFMeWpfa3JVRGFXQmtKT2VqWkcxSEJvdmZ5aFk?oc=5",
-     "metric": "gnews_airlines #32, One Mile at a Time"
-    }
-   ],
-   "keys": [
-    "delta"
-   ],
-   "related_topics": [],
-   "footage": {
-    "query": "Delta",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "hits": 24446,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Delta%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:Delta_A220_Sunset.webm",
-       "https://commons.wikimedia.org/wiki/File:SEA_-_ORD_takeoff_delta_A220.webm"
-      ],
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 1801,
-      "url": "https://archive.org/search?query=title%3A%28Delta%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/2000-promo-for-delta-wave",
-       "https://archive.org/details/20250116_20250116_1850"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 150,
-      "url": "https://images.nasa.gov/search?q=Delta&page=1&media=video",
-      "examples": [
-       "https://images.nasa.gov/details/KSC-20210321-MH-GEB01-0001-Delta_II_Exhibit_Opening-3271420",
-       "https://images.nasa.gov/details/JPL-20220906-Perseverance_Explores_Jezero_Crater_Delta_UHD"
-      ],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "hits": 614,
-      "url": "https://www.loc.gov/film-and-videos/?q=Delta",
-      "examples": [
-       "http://www.loc.gov/item/video-13044/",
-       "http://lccn.loc.gov/2019600722"
-      ],
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Delta&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Delta&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "high",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
-  },
-  {
    "rank": 8,
    "topic": "Club Estudiantes de La Plata",
    "heat": 69.5,
-   "status": "new",
+   "status": "steady",
    "velocity": 0.6,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
    "why_hot": "3 source(s): chess, wikipedia, x; Wikipedia views 1.9x vs prior 4-day avg; trending in 3 regions (MX, Worldwide, pt-wiki); wiki_pt #28, 2,252 views, 1.9x vs prior-days avg; X trend Worldwide #6, 97,549 posts",
    "sources": [
@@ -1655,7 +1659,7 @@
      "source": "chess",
      "title": "REALIZA CECYTEZ CONFERENCIA “AJEDREZ PÚRPURA POR LA IGUALDAD” PARA ESTUDIANTES",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbUtqX2x5X0FfVDNueWFhUVV2bmhyV0xnZklNUU9kbTY5X056a1dhTlkzbFl0VFlLb0JILXJJaFp1SC15YmNjeVR1S3ViNXZ5UUFBUHJ3b2M1VXl0VUVuUmVkQ3kxTjZ2X3A3YzF5VFJqdHJ1cEVObjZoS3QwSXhsbEFTWjJMTHBUdUpoVUptbkk0U21tS1p4Tm02ZHhSTWlIUWtlTFozdnA?oc=5",
-     "metric": "gnews_ajedrez_es #10, ECOdiario"
+     "metric": "gnews_ajedrez_es #9, ECOdiario"
     },
     {
      "source": "x",
@@ -1723,34 +1727,198 @@
   },
   {
    "rank": 9,
-   "topic": "Michigan",
-   "heat": 59.3,
-   "status": "cooling",
-   "velocity": 0.6,
-   "first_seen": "2026-11-21T23:23:09+00:00",
-   "days_trending": 2,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #2, 89,001 posts; Science #6, 5 outlets in cluster",
+   "topic": "Air Force",
+   "heat": 63.3,
+   "status": "rising",
+   "velocity": 0.44,
+   "first_seen": "2026-11-21T02:19:53+00:00",
+   "days_trending": 7,
+   "heat_yesterday": 100.0,
+   "why_hot": "3 source(s): defense, googlenews, x; X news story (News); Top #6, 5 outlets in cluster",
    "sources": [
+    "defense",
     "googlenews",
     "x"
    ],
+   "regions": [],
+   "broad_appeal": {
+    "n_sources": 3,
+    "n_regions": 0
+   },
+   "entity": {
+    "qid": "Q61883",
+    "type": "other",
+    "description": "military branch of service primarily concerned with aerial warfare",
+    "matched_via": "wikidata search 'Air Force' -> air force",
+    "url": "https://www.wikidata.org/wiki/Q61883"
+   },
+   "paradox_signals": [
+    "uap",
+    "ufo"
+   ],
+   "best_channel": "military-unclassified",
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [
+      "hackers",
+      "breach"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "topic itself matches military-unclassified; only headline matches here"
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [
+      "ufo",
+      "uap"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "topic itself matches military-unclassified; only headline matches here"
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 100,
+     "strong": [
+      "uap",
+      "ufo",
+      "stealth bomber",
+      "b-21",
+      "us air force",
+      "u.s. air force"
+     ],
+     "weak": [
+      "bomber",
+      "stealth",
+      "air force"
+     ],
+     "angle_hint": "Declassified files on Air Force: what the Pentagon, Navy, or CIA actually released, and what is still withheld"
+    }
+   },
+   "links": [
+    {
+     "source": "googlenews",
+     "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXFOcWQyc1dkZHZHeDd3WHh3TlFkRlc4RjFCdnhfUU8xM2FGR21wcGcwbTRza0F4ZF9PVHhsc3hFa0lMc3FoWlIzY0EzcHlacUEtWVFHcGFnUUJNOFMxb0xSV09ZSnJIdFdYMEdLN2ZQT1lMNXV2d2M0X1VfanFGNF8tSnJtVmRqOFdxUVhBNVg3MFFndlNmWkhmZkM?oc=5",
+     "metric": "Top #6, 5 outlets in cluster"
+    },
+    {
+     "source": "defense",
+     "title": "Kern County test run moves B-21 stealth bomber toward US Air Force active duty",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWRpZ09faUJMbUh4dVNNU1otODVvZGtEUnp4RFhGVWY3Um5zaDJJRlNsa2dUZHZwWGpSQmlVN3VtNmZoSWVlTFdUV3RNY3hwZUQ5M3RNYW45ck00ZFZObEttNkpDa01yWFpLNmlobVBGSU1Pb2RwT2tlb0k4WlpFMzdpUUIzNnItUnkzdzFnVkIzU2ptdzUtWk9NYlVVM3NpcmJrY1FZNUpDSzZ5MF9uaEtDUkV0T3M?oc=5",
+     "metric": "gnews_weapons_tech #12, KGET.com"
+    },
+    {
+     "source": "x",
+     "title": "Hackers Breach Air Force's Cloud One Platform, Exposing Sensitive Data",
+     "url": "https://x.com/i/trending/2126275266142212550",
+     "metric": "X news story (News)"
+    },
+    {
+     "source": "defense",
+     "title": "\"Tall, grey, large eyes\": Ex-Air Force member recalls aliens from UAP encounter, says hypnotic regression uncovered memories of \"triangular\" UFO",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUzNqdzhOc3Jjem9BOXFFNzBpSGlMcEdKUVAtai15aGo5QjA5bjNwcTFBVGoybVNDbXVITnhaZmNKQndsSDEzODV1b3B6a1pWNWk1SUxxcU8wRHhMa2ZmSHhNOWxlS3RGOGpBaHRVelBGX1pTd2l5ZzREOGJ1VXRWdGVmVEpyWmNHVmNacmxEbnZxTUZldFU4Wks1LU92eDk1U1U5TndOdDBCeHNDOUx4bmM4TWpRNjBFNWR4R0twSlRQM19zWWlyTE5hTzZLZmN0TF91eV8zbTdaYVY0Sm9WRV9LQ21acXNQMXY2NllJWWFUTWNmRjNoTHZsTWhwQlE?oc=5",
+     "metric": "gnews_uap #33, Soap Central"
+    }
+   ],
+   "keys": [
+    "air force"
+   ],
+   "related_topics": [],
+   "footage": {
+    "query": "Air Force",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "hits": 3468,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Air%20Force%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:Indian_Air_Force_89th_Air_Force_Day_Trailer.webm",
+       "https://commons.wikimedia.org/wiki/File:Indian_Air_Force_Showcasing_Platforms_on_89th_Anniversary.webm"
+      ],
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 2724,
+      "url": "https://archive.org/search?query=title%3A%28Air%20Force%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/CSPAN3_20190423_203900_House_Armed_Services_Hearing_on_Army__Air_Force_Budgets",
+       "https://archive.org/details/twitter-1800588849485066524"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 315,
+      "url": "https://images.nasa.gov/search?q=Air%20Force&page=1&media=video",
+      "examples": [
+       "https://images.nasa.gov/details/GSFC_20181019_ICON_m12971_ARRIVAL",
+       "https://images.nasa.gov/details/GSFC_20181019_ICON_m12971_SPACECRAFT_MATE"
+      ],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Air%20Force&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Air%20Force&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "high",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
+  },
+  {
+   "rank": 10,
+   "topic": "Rangers",
+   "heat": 56.7,
+   "status": "new",
+   "velocity": 0.6,
+   "first_seen": null,
+   "days_trending": 0,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googletrends, x; trending in 2 regions (GB, US); US: 1000+ searches; X trend GB #24, 15,440 posts",
+   "sources": [
+    "googletrends",
+    "x"
+   ],
    "regions": [
-    "US",
-    "Worldwide"
+    "GB",
+    "US"
    ],
    "broad_appeal": {
     "n_sources": 2,
     "n_regions": 2
    },
-   "entity": {
-    "qid": "Q1166",
-    "type": "other",
-    "description": "state of the United States of America",
-    "matched_via": "wikidata search 'Michigan' -> Michigan",
-    "url": "https://www.wikidata.org/wiki/Q1166"
-   },
-   "paradox_signals": [],
+   "entity": null,
+   "paradox_signals": [
+    "how"
+   ],
    "best_channel": null,
    "channel_fit": {
     "go-there-instead": {
@@ -1762,9 +1930,7 @@
     "intern-broke-it": {
      "score": 0,
      "strong": [],
-     "weak": [
-      "tech"
-     ],
+     "weak": [],
      "angle_hint": null
     },
     "plan-not-panic": {
@@ -1795,78 +1961,50 @@
    "links": [
     {
      "source": "x",
-     "title": "Michigan",
-     "url": "https://x.com/search?q=Michigan",
-     "metric": "X trend Worldwide #5, 89,001 posts"
+     "title": "Rangers",
+     "url": "https://x.com/search?q=Rangers",
+     "metric": "X trend GB #24, 15,440 posts"
     },
     {
-     "source": "x",
-     "title": "Michigan",
-     "url": "https://x.com/search?q=Michigan",
-     "metric": "X trend US #2, 89,001 posts"
-    },
-    {
-     "source": "googlenews",
-     "title": "NASA expert confirms flash of green light over Michigan was a meteor",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcFhGdFhPbk5oMXlyZHJXZ25pTU82c1ljNmVUMkJWY0pjLWptMUZhRk9zVXBRVU5WLUg2QU5kOXh4NGRzcW5BMkxuTTc2TEFybV9nNW94RnhoTTJnbFdLUTd0UEtOZVpoaXlxamZlWmpPQ0xKU2taSlV5OU1TWW5GbWtOcEdoSjQ5MjA1RTlOSTE3NkZpdnZtVHBnVGt6LWdaWFZPamVmR205MDVHV1lGbHlIN3EzbktnNEtvLWJoU0J6NUJrZ2REdF95WXhJTm40RGhwT3dWWjFtakZJUWZZM1Y3MEg?oc=5",
-     "metric": "Science #6, 5 outlets in cluster"
-    },
-    {
-     "source": "googlenews",
-     "title": "Grand Valley State vs. Michigan Tech (Second Round)",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CYmZ1S1BhYi12emo0Ykl5NF9HU0lTY0FzTVE3SUJycjZmenZlNS1QcmxxWGJzblJzVVltb0lHeTVfeXlQZlZsT0hISFdTOG04b1RMZHpvQ00tSXJmdEYxQnBkb3YtZElKQjZjTQ?oc=5",
-     "metric": "Sports #20, 5 outlets in cluster"
-    },
-    {
-     "source": "googlenews",
-     "title": "Multiple Ohio State-Michigan scuffles break out, benches clear in 45-0 rout",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkFnUEJQaGNza09jWkJBdEVoeDI4SlBBTnhSYVh4UjJ6MzJrNUx1ZnRvdjJaaUd2Zm9mNzFIV0lzZGpHelNJLXZtaEpPaHJlUXBLcjEtZkZwQ1pUR21HcmlxSmNzTGdzLXd5LWJkQjdmdWZsdmhHTTRhR1JfdE52ZFdCUDdkOXFKb09KWDFoUXBfamhGRG9hRDhzRQ?oc=5",
-     "metric": "Top #27, 5 outlets in cluster"
-    },
-    {
-     "source": "googlenews",
-     "title": "Should Michigan fire Kyle Whittingham? Blowout loss to Ohio State provides more fuel to complicated situation",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkFzOHJXM21meGtEN3RjRHU5RWM1eWdsbm90UklsN2RSWS0weTNfendnMEJjQnFzSzJDU1dBY3ltel8tRllCaDlSaGZmejBBcUpJbDhKTmR0ZGZaWFJVVmtiNjBSR1ljRGNuYVRSaFczd2NiSUpJNlhmaXJRTzZpeGZ1SXJNZUZaTkM1QTVuZS14Z2pnNE82dkZ0OVlZM3dNNjhsWVhPLUhQREU?oc=5",
-     "metric": "Top #30, 5 outlets in cluster"
+     "source": "googletrends",
+     "title": "flames vs rangers",
+     "url": "https://trends.google.com/trends/explore?geo=US&q=flames%20vs%20rangers",
+     "metric": "US: 1000+ searches"
     }
    ],
    "keys": [
-    "michigan"
+    "rangers"
    ],
-   "related_topics": [
-    "Ohio State",
-    "Kyle Whittingham"
-   ],
+   "related_topics": [],
    "footage": {
-    "query": "Michigan",
+    "query": "Rangers",
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "hits": 732,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Michigan%20filetype%3Avideo&ns6=1",
+      "hits": 376,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Rangers%20filetype%3Avideo&ns6=1",
       "examples": [
-       "https://commons.wikimedia.org/wiki/File:Lake_Michigan_Bottom_Trawl_Debris.webm",
-       "https://commons.wikimedia.org/wiki/File:Clouds_Stream_Off_of_Lake_Michigan_Over_the_State_of_Michigan_(CIRA_2023-12-12_-_nolabels).webm"
+       "https://commons.wikimedia.org/wiki/File:Rangers_Creed_Q-73zy4tKfk.webm",
+       "https://commons.wikimedia.org/wiki/File:New_York_Rangers_vs_Carolina_Hurrines_-_Warm_ups_3-1-12.webm"
       ],
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
       "source": "Internet Archive (movies)",
-      "hits": 8364,
-      "url": "https://archive.org/search?query=title%3A%28Michigan%29&and[]=mediatype%3A%22movies%22",
+      "hits": 2921,
+      "url": "https://archive.org/search?query=title%3A%28Rangers%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/cojmi-Summer_Kids_Movie_Lineup_Announced_at_Michigan_Theatre",
-       "https://archive.org/details/wycemi-Trunk_or_Treat_for_Lead_Defeat_2026_-_Presented_by_Healthy_Homes_Coalition_W-AK4RLl7sQWE"
+       "https://archive.org/details/funny_or_die_video_5e1042eff4",
+       "https://archive.org/details/nwstok-Rangers_Got_Talent_2021"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
      {
       "source": "NASA Image & Video Library (video)",
-      "hits": 5,
-      "url": "https://images.nasa.gov/search?q=Michigan&page=1&media=video",
+      "hits": 1,
+      "url": "https://images.nasa.gov/search?q=Rangers&page=1&media=video",
       "examples": [
-       "https://images.nasa.gov/details/iss062m260501739_Exp_62_Inflight_2020_0219",
-       "https://images.nasa.gov/details/Didymos_ridgeformation"
+       "https://images.nasa.gov/details/iss066m260181748_Expedition_66_Education_Inflight_Mount_Rainier_National_Park_Junior_Rangers_1580813"
       ],
       "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
      },
@@ -1877,8 +2015,8 @@
      }
     ],
     "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Michigan&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Michigan&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Rangers&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Rangers&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
@@ -1887,15 +2025,15 @@
    }
   },
   {
-   "rank": 10,
+   "rank": 11,
    "topic": "UCLA",
-   "heat": 55.7,
-   "status": "new",
+   "heat": 56.4,
+   "status": "steady",
    "velocity": 0.6,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #3, 16,446 posts; Sports #7, 5 outlets in cluster",
+   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #3, 16,446 posts; Sports #5, 5 outlets in cluster",
    "sources": [
     "googlenews",
     "x"
@@ -1978,13 +2116,13 @@
      "source": "googlenews",
      "title": "College football scores, live updates: USC vs. UCLA, Georgia vs. Georgia Tech and more",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUwwU19zSENDa0tDODAwOFdRX0tMSlRPdE4xcXNyUm80VEgyb0ZZdjk3R3lfc08tUmp2RlhQQklsNkFWQlFodjM3eXV1VTdQclJpbjk5NmdiYVpDWVJxRXBfanBudzF5THQwTHlSOERQM2FKM0U0NkN6RkxTV25ZWE5naTVmeTZQRW1leWFRYXZNMzVqaUZuMWlrZmpGbXJEZ2lybXl3RS11WTFPUGQ4ekNMRy04em15cFZMbGR6OTJpUjB0UkhzSHJpYWdBcEg4UC01eWlsemxxdw?oc=5",
-     "metric": "Sports #7, 5 outlets in cluster"
+     "metric": "Sports #5, 5 outlets in cluster"
     },
     {
      "source": "googlenews",
      "title": "NFL scouts grade USC, UCLA players entering high-stakes rivalry showdown",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPek1RUHAzZERJWGM4Mlg0Wkc3cDFoSC1HM1VYaWtldVJtd2NpNFNNY21aR2FzZ1Z6Z1psX25KUHhjNHhKWVhpdVE2eDhmRWZKNW5jbTJ5bGVtSTZfSVFGTGt2QWQzN0tkZjZDOXoxQTVQTmdabTVEY3hEcnY5VVZ6TkNBMDVyN0ZuLTFyWk1Dcjhna0t2bjV3NzRpVlZHZ1pUTVJLdm52N1RwRHM?oc=5",
-     "metric": "Sports #25, 5 outlets in cluster"
+     "metric": "Sports #27, 5 outlets in cluster"
     },
     {
      "source": "x",
@@ -2018,7 +2156,7 @@
       "url": "https://archive.org/search?query=title%3A%28UCLA%29&and[]=mediatype%3A%22movies%22",
       "examples": [
        "https://archive.org/details/youtube-CFhNxIpCgI8",
-       "https://archive.org/details/youtube-uRon-4Ozln4"
+       "https://archive.org/details/210bEconPt2Video"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -2049,9 +2187,9 @@
    }
   },
   {
-   "rank": 11,
+   "rank": 12,
    "topic": "Goo Goo Dolls",
-   "heat": 55.5,
+   "heat": 55.3,
    "status": "rising",
    "velocity": 1.0,
    "first_seen": "2026-11-27T12:09:25+00:00",
@@ -2116,16 +2254,16 @@
    },
    "links": [
     {
-     "source": "googlenews",
-     "title": "Mike Tomlin, Aaron Rodgers and Goo Goo Dolls: NBC's plans",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEsxV0Rmb0ZUV29ZaFFzWWhDMGxhem9BejRHcGFtbWpwTWFlcjVWZU02dWhFVnFCZk1yV0toYUpxUExiaS15LUctbVZNYWpVQ2NVUjRfNHhucHVhbmtIMTlKd1lkX1dXWjR3WXh3RmUxRUFZV21pUmx4MmN3MF9iWA?oc=5",
-     "metric": "Entertainment #10, 5 outlets in cluster"
-    },
-    {
      "source": "wikipedia",
      "title": "Goo Goo Dolls",
      "url": "https://en.wikipedia.org/wiki/Goo_Goo_Dolls",
      "metric": "49,220 views, 19.9x vs prior 4-day avg"
+    },
+    {
+     "source": "googlenews",
+     "title": "Mike Tomlin, Aaron Rodgers and Goo Goo Dolls: NBC's plans",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEsxV0Rmb0ZUV29ZaFFzWWhDMGxhem9BejRHcGFtbWpwTWFlcjVWZU02dWhFVnFCZk1yV0toYUpxUExiaS15LUctbVZNYWpVQ2NVUjRfNHhucHVhbmtIMTlKd1lkX1dXWjR3WXh3RmUxRUFZV21pUmx4MmN3MF9iWA?oc=5",
+     "metric": "Entertainment #10, 5 outlets in cluster"
     }
    ],
    "keys": [
@@ -2150,7 +2288,7 @@
       "url": "https://archive.org/search?query=title%3A%28Goo%20Goo%20Dolls%29&and[]=mediatype%3A%22movies%22",
       "examples": [
        "https://archive.org/details/goo-goo-dolls-interview-at-kdoc-1990",
-       "https://archive.org/details/goo-goo-dolls-interview-240p"
+       "https://archive.org/details/2000-good-morning-america-slide-and-broadway"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -2178,15 +2316,15 @@
    }
   },
   {
-   "rank": 12,
-   "topic": "Francesca Albanese",
-   "heat": 54.0,
-   "status": "steady",
-   "velocity": 0.0,
-   "first_seen": "2026-11-28T11:23:45+00:00",
+   "rank": 13,
+   "topic": "Qatar",
+   "heat": 54.5,
+   "status": "rising",
+   "velocity": 0.33,
+   "first_seen": "2026-11-28T23:19:34+00:00",
    "days_trending": 1,
    "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; X trend MX #44, 54,558 posts; gnews_es #2, EL PAÍS",
+   "why_hot": "2 source(s): googlenews, x; X trend MX #30, 34,569 posts; Sports #2, 5 outlets in cluster",
    "sources": [
     "googlenews",
     "x"
@@ -2199,13 +2337,15 @@
     "n_regions": 1
    },
    "entity": {
-    "qid": "Q115860841",
-    "type": "person",
-    "description": "Italian lawyer and academic (born 1977), independent United Nations human rights expert",
-    "matched_via": "wikidata search 'Francesca Albanese' -> Francesca Albanese",
-    "url": "https://www.wikidata.org/wiki/Q115860841"
+    "qid": "Q846",
+    "type": "other",
+    "description": "country in West Asia",
+    "matched_via": "wikidata search 'Qatar' -> Qatar",
+    "url": "https://www.wikidata.org/wiki/Q846"
    },
-   "paradox_signals": [],
+   "paradox_signals": [
+    "why"
+   ],
    "best_channel": null,
    "channel_fit": {
     "go-there-instead": {
@@ -2247,52 +2387,63 @@
    },
    "links": [
     {
-     "source": "googlenews",
-     "title": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa2lDLWxRYW1LcHZZM1dqSTJaUUhZci1jMUM2V3cwT2lUVEhqeHp3MVM2WDdxOXpCdlpHNVAtSjVUa1h4TjBsUUw4OV9mVmdTNEhJS3VwSVVBWUZKam9hbXJRc3ZXUG9aUFJfSFVvN0oyWVZ2b0Zxb1JYU1JLU05Wd1ZzejctQkZZZTF1NkRLYm54bkx3S1Q1SC1kUmR5VUdzRE9rUGVzdXdUcm85aF9oUGVjaHBNM2N5RHNYNTAyMkFkOUlULUI4SFRnc25sVmZQd3dDb2pucF8wbVdFZHJDMlRaS0ZQTUdU0gH8AUFVX3lxTE5ld1pHYUx0UnNIX0Y2OXBqYlZQNVBLQWFNalNTbUp3YmJKOVhFRENtX2VFNDRoc1BkZlJkZk8wUnQyYW42R3Z5c2NOWDdnMHdOMDlBVDJKVXRJRTZiWGt2bUNDODJQR0xzMjY5UWxTd1JyaWJvV2dhOHNjS1YtN0duZ0gwTjN4MU9TU1JvTGxIMEpoX0dSYzVwbUZMb3BrZm8wQThpUy1zbTZGaFNZcXZPc21NV1NkaHNVOHJTT085YUhWckYzbDdPOFZaUS1FMTJmaGpYNE52WS0ycDZSSThCZGRtSkpnbFk0VzVDTkp3OFVrSGJ1UWJTNVMwRA?oc=5",
-     "metric": "gnews_es #2, EL PAÍS"
-    },
-    {
      "source": "x",
-     "title": "Francesca Albanese",
-     "url": "https://x.com/search?q=Francesca%20Albanese",
-     "metric": "X trend MX #44, 54,558 posts"
+     "title": "Qatar",
+     "url": "https://x.com/search?q=Qatar",
+     "metric": "X trend MX #30, 34,569 posts"
     },
     {
      "source": "googlenews",
-     "title": "Francesca Albanese: Costa Rica denies access to UN Special Rapporteur",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hZE5LVkQwTGdQM25IRTFLaVlfaTIzcVo4dUpILXBLWmRtQW5OSTNtYlFUcUdTSngtTmt6TkhuN0tUeXpSZERKV0VpWVhvekFhaVY5LVZnUi1xbkk?oc=5",
-     "metric": "World #12, 5 outlets in cluster"
+     "title": "Wolff explains why Antonelli was unhappy after Qatar GP Qualifying as Russell pole 'merited'",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbUFubkpiRkFqWEZoQUpBa2pSM19ISkpCYkhwdW1mRlpERnVraFZxam1ENUFENEZaTlMyU05qNC1iOTJDMHRCTDVOVC1UcHdKWVo5YlNvZ1VoRW02RV93WlpWblkwcndVRlNwUU9CTTFNb1BTc0lIVkNyTmlYbmw3VVhOM3RvSHpEZjhPM3JOWEEtYnVhT1lBZ01kY0xVd0F3Q1JMSlBBTmI2bGY5OVh3eEhTU3ZLdDZNTUtpTFc2VmYzNFoyRm9VWmZTWmdtYmk3UGRPbUV4bEg0bk9XLUQyTmNDZXR4ZTY2ZDVn?oc=5",
+     "metric": "Sports #2, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "Winners and losers from F1 2026 Qatar Grand Prix qualifying",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmxpZDMwVnVDTUpySk5JZjBFMER2TVRyZzVIakhsUXhHczVYd1dLOFFjWGhUZXJnZC1fX042SVItaTB6SlUzTVExdG9OVHVIME95b0ZKY05WOU9GMlY2ZE1EdW9VOVE4cmUtWTRKM2ZmMnl6NU5yanBkMXAyT3lBVVFnVC1hOFJLV0M4WTdBUVRCZGliVER6S3VOOA?oc=5",
+     "metric": "Top #28, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "EN VIVO: Sigue la clasificación para el GP de Qatar",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGt4ZkxaQm83WDB6c1hJUkJ4VGRnN1ZnWDZYZEFadGFaeldjdUtxT2RRNjR1R0IzdnJUSU5KTzVOQVAtRFVaN3JHbWoydnhkeUZpT2lhRVBVQ2RqeU93M1ptRGNXOHJtZmxOTklHS2FHM1ZudHhfQVhnc2k0czdqR1IxWHlGcVlUNkRWMV9ZX0NpZE9STEI4WnJKQmI4RGJYMklqeTFfWGJGQVRPdVZv?oc=5",
+     "metric": "gnews_es #30, ESPN México"
     }
    ],
    "keys": [
-    "francesca albanese"
+    "qatar"
    ],
-   "related_topics": [],
+   "related_topics": [
+    "EN VIVO"
+   ],
    "footage": {
-    "query": "Francesca Albanese",
+    "query": "Qatar",
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "hits": 0,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Francesca%20Albanese%20filetype%3Avideo&ns6=1",
-      "examples": [],
+      "hits": 321,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Qatar%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:Israeli_strike_on_Hamas_headquarters_in_Qatar.webm",
+       "https://commons.wikimedia.org/wiki/File:Rooms_of_National_museum_of_Qatar_02.ogv"
+      ],
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
       "source": "Internet Archive (movies)",
-      "hits": 44,
-      "url": "https://archive.org/search?query=title%3A%28Francesca%20Albanese%29&and[]=mediatype%3A%22movies%22",
+      "hits": 1176,
+      "url": "https://archive.org/search?query=title%3A%28Qatar%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/TikTok-7322928090995313951",
-       "https://archive.org/details/PRESSTV_20250728_033200_Palestine_Declassified__Attacking_Francesca_Albanese"
+       "https://archive.org/details/youtube-oEokE1RhmXw",
+       "https://archive.org/details/youtube-Noge1YCp9G8"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
      {
       "source": "NASA Image & Video Library (video)",
       "hits": 0,
-      "url": "https://images.nasa.gov/search?q=Francesca%20Albanese&page=1&media=video",
+      "url": "https://images.nasa.gov/search?q=Qatar&page=1&media=video",
       "examples": [],
       "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
      },
@@ -2303,19 +2454,19 @@
      }
     ],
     "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Francesca%20Albanese&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Francesca%20Albanese&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Qatar&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Qatar&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "medium",
+    "confidence": "high",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
   {
-   "rank": 13,
+   "rank": 14,
    "topic": "Skeleton",
-   "heat": 53.8,
+   "heat": 53.9,
    "status": "steady",
    "velocity": 1.0,
    "first_seen": "2026-11-28T03:17:25+00:00",
@@ -2415,7 +2566,7 @@
       "url": "https://archive.org/search?query=title%3A%28Skeleton%29&and[]=mediatype%3A%22movies%22",
       "examples": [
        "https://archive.org/details/skeleton-realm-live-episode-22",
-       "https://archive.org/details/the-skeleton-is-molding-commentary"
+       "https://archive.org/details/youtube-5QVH6rdyZxw"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -2445,13 +2596,251 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 15,
+   "topic": "Francesca Albanese",
+   "heat": 53.9,
+   "status": "steady",
+   "velocity": 0.0,
+   "first_seen": "2026-11-28T11:23:45+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googlenews, x; X trend MX #44, 54,558 posts; gnews_es #3, EL PAÍS",
+   "sources": [
+    "googlenews",
+    "x"
+   ],
+   "regions": [
+    "MX"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": {
+    "qid": "Q115860841",
+    "type": "person",
+    "description": "Italian lawyer and academic (born 1977), independent United Nations human rights expert",
+    "matched_via": "wikidata search 'Francesca Albanese' -> Francesca Albanese",
+    "url": "https://www.wikidata.org/wiki/Q115860841"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googlenews",
+     "title": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa2lDLWxRYW1LcHZZM1dqSTJaUUhZci1jMUM2V3cwT2lUVEhqeHp3MVM2WDdxOXpCdlpHNVAtSjVUa1h4TjBsUUw4OV9mVmdTNEhJS3VwSVVBWUZKam9hbXJRc3ZXUG9aUFJfSFVvN0oyWVZ2b0Zxb1JYU1JLU05Wd1ZzejctQkZZZTF1NkRLYm54bkx3S1Q1SC1kUmR5VUdzRE9rUGVzdXdUcm85aF9oUGVjaHBNM2N5RHNYNTAyMkFkOUlULUI4SFRnc25sVmZQd3dDb2pucF8wbVdFZHJDMlRaS0ZQTUdU0gH8AUFVX3lxTE5ld1pHYUx0UnNIX0Y2OXBqYlZQNVBLQWFNalNTbUp3YmJKOVhFRENtX2VFNDRoc1BkZlJkZk8wUnQyYW42R3Z5c2NOWDdnMHdOMDlBVDJKVXRJRTZiWGt2bUNDODJQR0xzMjY5UWxTd1JyaWJvV2dhOHNjS1YtN0duZ0gwTjN4MU9TU1JvTGxIMEpoX0dSYzVwbUZMb3BrZm8wQThpUy1zbTZGaFNZcXZPc21NV1NkaHNVOHJTT085YUhWckYzbDdPOFZaUS1FMTJmaGpYNE52WS0ycDZSSThCZGRtSkpnbFk0VzVDTkp3OFVrSGJ1UWJTNVMwRA?oc=5",
+     "metric": "gnews_es #3, EL PAÍS"
+    },
+    {
+     "source": "x",
+     "title": "Francesca Albanese",
+     "url": "https://x.com/search?q=Francesca%20Albanese",
+     "metric": "X trend MX #44, 54,558 posts"
+    },
+    {
+     "source": "googlenews",
+     "title": "Francesca Albanese: Costa Rica denies access to UN Special Rapporteur",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hZE5LVkQwTGdQM25IRTFLaVlfaTIzcVo4dUpILXBLWmRtQW5OSTNtYlFUcUdTSngtTmt6TkhuN0tUeXpSZERKV0VpWVhvekFhaVY5LVZnUi1xbkk?oc=5",
+     "metric": "World #13, 5 outlets in cluster"
+    }
+   ],
+   "keys": [
+    "francesca albanese"
+   ],
+   "related_topics": [],
+   "footage": {
+    "query": "Francesca Albanese",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "hits": 0,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Francesca%20Albanese%20filetype%3Avideo&ns6=1",
+      "examples": [],
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 44,
+      "url": "https://archive.org/search?query=title%3A%28Francesca%20Albanese%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/TikTok-7322928090995313951",
+       "https://archive.org/details/the-member-states-complicit-in-genocide-w-francesca-albanese-the-chris-hedges-report"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 0,
+      "url": "https://images.nasa.gov/search?q=Francesca%20Albanese&page=1&media=video",
+      "examples": [],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Francesca%20Albanese&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Francesca%20Albanese&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "medium",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
+  },
+  {
+   "rank": 16,
+   "topic": "Sri Lanka",
+   "heat": 53.3,
+   "status": "steady",
+   "velocity": 0.0,
+   "first_seen": "2026-11-25T23:17:50+00:00",
+   "days_trending": 4,
+   "heat_yesterday": 52.3,
+   "why_hot": "3 source(s): defense, factcheck, travel",
+   "sources": [
+    "defense",
+    "factcheck",
+    "travel"
+   ],
+   "regions": [],
+   "broad_appeal": {
+    "n_sources": 3,
+    "n_regions": 0
+   },
+   "entity": {
+    "qid": "Q854",
+    "type": "other",
+    "description": "island country in South Asia",
+    "matched_via": "wikidata search 'Sri Lanka' -> Sri Lanka",
+    "url": "https://www.wikidata.org/wiki/Q854"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [
+      "travelers"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "defense",
+     "title": "U.A.P. Dona - Sri Lanka - Player profile - FIBA Asia U16 Championship for Women | FIBA Basketball Events",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnpnOFExbzJMcGRKWm9GUTlRVl96NnBDcm9VQzlnUWdvZUZabGFlQmExZC02YU4wT0IwMWhBZnRpMkM3S21oMXJsYkR3ZUtGNkR1U1kyaG9LTzJSMmg3dE5Xd1dvOUVzUi1YTk5SV2Y2dHRYQ3pYMDU3RWFmT3ZhR00zeUJMb3dkVkFVcFZ4RUlFT0NMajdnZmpxb3hibWhYdXRfWE0yaHZaZ2R2ZENqUQ?oc=5",
+     "metric": "gnews_uap #8, FIBA"
+    },
+    {
+     "source": "factcheck",
+     "title": "Fabricated news graphic falsely claims Sri Lanka's first lady was hospitalised",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWeDhGYXNvWkJsbGZJLTRmLWdrSTNuUzZ3NThuMURaQ1lmcm5lb25ZeW9IbHd3TXg4RFJYem5RaTNIeHduUm00c2ZxSmlNUFpzWV9WdHZ3dkQ?oc=5",
+     "metric": "afp_factcheck #12, AFP Fact Check"
+    },
+    {
+     "source": "travel",
+     "title": "Sri Lanka temporarily allows travelers to board flights without an ETA",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmV4NVVMdi1nVFYyQ0ptcnJGbVdzU3hQeW5uajNfYWJnU0hRb1ZwNGxIVHdvUmxZZWtpcEpndGxfT0EweURsX3B6SXhjTy1ueUNLdW15NXJXMkNTU3VXaFNILWttU0FjTm91cllwb2tPc0JIT2hVV09PVlFDcTY0Q1lNS3M4dzRJd19CbEd6WmpocW5reS1WN3pkeDg?oc=5",
+     "metric": "gnews_visa #20, VisasNews"
+    },
+    {
+     "source": "factcheck",
+     "title": "AFP Sri Lanka",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90bUhBYS1scXZaSjdMZDNBeVphRENSaldRal9BWXZCWm1lMHQ1ck9QMkg1THFma2xLTERYX1lZTzBqWFVpTFJUQnVvc2ZjSUFm?oc=5",
+     "metric": "afp_factcheck #33, AFP Fact Check"
+    }
+   ],
+   "keys": [
+    "sri lanka"
+   ],
+   "related_topics": [
+    "Championship"
+   ]
+  },
+  {
+   "rank": 17,
    "topic": "Día de Acción de Gracias",
-   "heat": 52.9,
+   "heat": 53.0,
    "status": "steady",
    "velocity": 0.6,
    "first_seen": "2026-11-25T08:25:28+00:00",
-   "days_trending": 3,
+   "days_trending": 4,
    "heat_yesterday": 86.7,
    "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 1.5x vs prior 4-day avg; trending in 2 regions (MX, es-wiki); wiki_es #7, 24,704 views, 1.5x vs prior-days avg; gnews_es #11, CNN en Español",
    "sources": [
@@ -2525,66 +2914,21 @@
     "accion de gracias",
     "dia de accion de gracias"
    ],
-   "related_topics": [],
-   "footage": {
-    "query": "Día de Acción de Gracias",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "hits": 192,
-      "url": "https://commons.wikimedia.org/w/index.php?search=D%C3%ADa%20de%20Acci%C3%B3n%20de%20Gracias%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:Acción_de_Gracias_desde_la_Estación_Espacial_Internacional.webm",
-       "https://commons.wikimedia.org/wiki/File:Thanksgiving_explained_by_simpleshow_foundation.webm"
-      ],
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 18,
-      "url": "https://archive.org/search?query=title%3A%28D%C3%ADa%20de%20Acci%C3%B3n%20de%20Gracias%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/bctvpa-Dia_de_Accion_de_gracias_11-21-19",
-       "https://archive.org/details/youtube-b0I9xMayAaQ"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 0,
-      "url": "https://images.nasa.gov/search?q=D%C3%ADa%20de%20Acci%C3%B3n%20de%20Gracias&page=1&media=video",
-      "examples": [],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "error": "Expecting value: line 1 column 1 (char 0)",
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=D%C3%ADa%20de%20Acci%C3%B3n%20de%20Gracias&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=D%C3%ADa%20de%20Acci%C3%B3n%20de%20Gracias&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "high",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
+   "related_topics": []
   },
   {
-   "rank": 15,
-   "topic": "Sri Lanka",
-   "heat": 52.0,
-   "status": "steady",
-   "velocity": 0.0,
-   "first_seen": "2026-11-25T23:17:50+00:00",
-   "days_trending": 4,
-   "heat_yesterday": 52.3,
-   "why_hot": "3 source(s): defense, factcheck, travel",
+   "rank": 18,
+   "topic": "Here’s What’s",
+   "heat": 51.3,
+   "status": "rising",
+   "velocity": 0.44,
+   "first_seen": "2026-11-23T01:39:56+00:00",
+   "days_trending": 5,
+   "heat_yesterday": 30.1,
+   "why_hot": "3 source(s): defense, googlenews, travel; Technology #30, 5 outlets in cluster",
    "sources": [
     "defense",
-    "factcheck",
+    "googlenews",
     "travel"
    ],
    "regions": [],
@@ -2592,24 +2936,19 @@
     "n_sources": 3,
     "n_regions": 0
    },
-   "entity": {
-    "qid": "Q854",
-    "type": "other",
-    "description": "island country in South Asia",
-    "matched_via": "wikidata search 'Sri Lanka' -> Sri Lanka",
-    "url": "https://www.wikidata.org/wiki/Q854"
-   },
+   "entity": null,
    "paradox_signals": [],
-   "best_channel": null,
+   "best_channel": "go-there-instead",
    "channel_fit": {
     "go-there-instead": {
-     "score": 0,
+     "score": 90,
      "strong": [
-      "travelers"
+      "travel",
+      "travelers",
+      "visa"
      ],
      "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
+     "angle_hint": "Travel news in 30s: what Here’s What’s means for your trip, and the smarter place or route to pick instead"
     },
     "intern-broke-it": {
      "score": 0,
@@ -2644,106 +2983,159 @@
    },
    "links": [
     {
-     "source": "factcheck",
-     "title": "Fabricated news graphic falsely claims Sri Lanka's first lady was hospitalised",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWeDhGYXNvWkJsbGZJLTRmLWdrSTNuUzZ3NThuMURaQ1lmcm5lb25ZeW9IbHd3TXg4RFJYem5RaTNIeHduUm00c2ZxSmlNUFpzWV9WdHZ3dkQ?oc=5",
-     "metric": "afp_factcheck #12, AFP Fact Check"
+     "source": "travel",
+     "title": "Under DHS and State Department rules, the U.S. allows foreign travelers who can get ESTA approval to travel without a visa: Here’s what’s required",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORVlkam1JRDJOa2JyV0xxcFlKZ09VampuejRjbXhxN3d2WXhwdjVvbkFXQS1OZ1U2Vm5vZDhLVWxLcE9neThOTFozVXpIRXZ4YnY1OVZLZ2ZuemJ2TWJNb2VCRlVOYTBnQmE1alhMQkFlMlpMSFdJTVBfSkQtQkNocTY4Vk9ZalRwUGNXVGlCTlRXVXhmR3luLTZseXVwdFhHbjVocjZXOHFUY3NOeEZxbHBsRWlXbkswc3hYbUY5bkhEbnpoaGJjRGhEQkZLV0dTbGhnOGlPcEdMcFpZMU5TbE1BRkdqOW5yMy1BWnNEdGFfYzNkRnZTNEpGMVRhZEh5ZGVvRkJR?oc=5",
+     "metric": "gnews_visa #6, El Cronista"
     },
     {
      "source": "defense",
-     "title": "U.A.P. Dona - Sri Lanka - Player profile - FIBA Asia U16 Championship for Women | FIBA Basketball Events",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnpnOFExbzJMcGRKWm9GUTlRVl96NnBDcm9VQzlnUWdvZUZabGFlQmExZC02YU4wT0IwMWhBZnRpMkM3S21oMXJsYkR3ZUtGNkR1U1kyaG9LTzJSMmg3dE5Xd1dvOUVzUi1YTk5SV2Y2dHRYQ3pYMDU3RWFmT3ZhR00zeUJMb3dkVkFVcFZ4RUlFT0NMajdnZmpxb3hibWhYdXRfWE0yaHZaZ2R2ZENqUQ?oc=5",
-     "metric": "gnews_uap #8, FIBA"
+     "title": "U.S. Forest Service Quietly Releases Several Bigfoot Files: Here’s What’s in Them",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPblhLb0JxMG93RTlOWWI0cF9FbDlqNGhTLXg4U0I1YWI0MVdxejFGeDF6RG55REtmeXhsNG94ak13QmloZENtOHlWSXVaV0MtTHItZ3drTDZLNVcxUWx3TTBwTElOSGIwWmRLeXBib2FaSjZPcTlaazVlLS02Q1BucWo4UGZBY0Fwb3pVTUk1Qlc?oc=5",
+     "metric": "gnews_declassified #18, People.com"
     },
     {
-     "source": "travel",
-     "title": "Sri Lanka temporarily allows travelers to board flights without an ETA",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmV4NVVMdi1nVFYyQ0ptcnJGbVdzU3hQeW5uajNfYWJnU0hRb1ZwNGxIVHdvUmxZZWtpcEpndGxfT0EweURsX3B6SXhjTy1ueUNLdW15NXJXMkNTU3VXaFNILWttU0FjTm91cllwb2tPc0JIT2hVV09PVlFDcTY0Q1lNS3M4dzRJd19CbEd6WmpocW5reS1WN3pkeDg?oc=5",
-     "metric": "gnews_visa #20, VisasNews"
-    },
-    {
-     "source": "factcheck",
-     "title": "AFP Sri Lanka",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90bUhBYS1scXZaSjdMZDNBeVphRENSaldRal9BWXZCWm1lMHQ1ck9QMkg1THFma2xLTERYX1lZTzBqWFVpTFJUQnVvc2ZjSUFm?oc=5",
-     "metric": "afp_factcheck #33, AFP Fact Check"
+     "source": "googlenews",
+     "title": "macOS 27.3 adds three new Mac features, here’s what’s coming",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjN3dmV4Z2NxS2U0MjVWRGNraXpMSDNsWVZPSEltbGF2R0JyYUNySjBLQXVKdGFiamRZQm5mR2x0S1VEeGtiQzdJN1lLTXF4YS11R2l1TDR4cGhCaXh4ZHItOUxwd0pmSWJ2dkxTdDE0NDlsQWlmcmpZMmlMSU5tQmliM0RMRDlGUGt5Q01qTFZyOXJEYXpLX2MxR2U0UQ?oc=5",
+     "metric": "Technology #30, 5 outlets in cluster"
     }
    ],
    "keys": [
-    "sri lanka"
+    "heres whats"
    ],
-   "related_topics": [
-    "Championship"
-   ],
-   "footage": {
-    "query": "Sri Lanka",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "hits": 3452,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Sri%20Lanka%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:Pakistan_v_Sri_Lanka_in_UAE,_2017_(1st_ODI)_October_13.ogv",
-       "https://commons.wikimedia.org/wiki/File:The_Low_Country_\"Garayak\"_dance.webm"
-      ],
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 452,
-      "url": "https://archive.org/search?query=title%3A%28Sri%20Lanka%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/wfwdvxjsy2qszulsgcrpht0tuwmxct6khjgrw56t",
-       "https://archive.org/details/PRESSTV_20230722_123200_The_Subcontinent__Israels_war_crimes_in_Sri_Lanka"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 0,
-      "url": "https://images.nasa.gov/search?q=Sri%20Lanka&page=1&media=video",
-      "examples": [],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "error": "Expecting value: line 1 column 1 (char 0)",
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Sri%20Lanka&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Sri%20Lanka&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "high",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
+   "related_topics": []
   },
   {
-   "rank": 16,
-   "topic": "Alaves",
-   "heat": 50.9,
-   "status": "new",
-   "velocity": 0.6,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; trending in 3 regions (GB, MX, US); X trend US #20, 70,339 posts; Sports #23, 5 outlets in cluster",
+   "rank": 19,
+   "topic": "Brasil",
+   "heat": 51.1,
+   "status": "steady",
+   "velocity": 1.0,
+   "first_seen": "2026-11-18T08:12:45+00:00",
+   "days_trending": 10,
+   "heat_yesterday": 66.8,
+   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 0.9x vs prior 4-day avg; Wikipedia views 8.0x vs prior 4-day avg; wiki_pt #18, 2,987 views, 0.9x vs prior-days avg; gnews_es #8, El Universal",
    "sources": [
     "googlenews",
-    "x"
+    "wikipedia"
    ],
    "regions": [
-    "GB",
+    "BR",
     "MX",
-    "US"
+    "pt-wiki"
    ],
    "broad_appeal": {
     "n_sources": 2,
     "n_regions": 3
    },
-   "entity": null,
+   "entity": {
+    "qid": "Q155",
+    "type": "other",
+    "description": "country in South America",
+    "matched_via": "wikidata search 'Brasil' -> Brazil",
+    "url": "https://www.wikidata.org/wiki/Q155"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googlenews",
+     "title": "Detienen en Querétaro a \"Chefona\", líder de organización ligada al tráfico de personas de Brasil a EU",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZWNua1Y1NzZvY1NQRWxxM0lXZDFaeE1UMHk5QkNLV3FZRHNmYkVpU2lCX1pIWVdtQ2gyT1d0OHhMaVBLSko2ZEpUTE45R1ZXSkhMTEVGVGtsWTJuTG9RNWl6Z3VpbjVOVF9UYVNjaXVOSGFRV2h0NllncVNjUmZoVlRFcGNkTGwwZDhNaEtWU1FoUHRSMnFjRE5LM0szdDZ4Q2FpazlPZWcyZWRabTAyUVpXN3JHdU8xRnhnMURPWXFnaXAyVWdiZXhmSTBSdUpsWGRWVDRMaGV2TFZDVWN2Vy1fQ3NXR21wWGc1TW5CRk5Nck5HMFV6YnM5c9IBjwJBVV95cUxQeHV3VVNCSXNQQnhlbHdzSXpWcHN0RWJPNm81R2c0WUFBcFY2ZjdwWGlobmZtdVFaQUtpcWxjbGVGSVdPWnRjME5NSlA5UGhGajBMOXBtV3M5NWU1YVlObGp5OHE5WlFBNXVTZDgtLUtyd3VWb1RYN3EyMjdQYThEa1VNX08wLTdTWUVuTDBjbHhLcVNJeFlYTDE0QUlMT3VZZ09McVRhdkkwbGtVUHlJWUxMeS03UUhSSUJtcERuVkQxaE9QZDhtbXoyMW5xb0JXS19YamtZLTQ3TGJBZnZIaTZsWW41WE5OaHZTdHNfdGxJUTc3XzF5RnliWW53bGxicHEtN0R4VEY0bzhGSE1v?oc=5",
+     "metric": "gnews_es #8, El Universal"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Brasil",
+     "url": "https://pt.wikipedia.org/wiki/Brasil",
+     "metric": "wiki_pt #18, 2,987 views, 0.9x vs prior-days avg"
+    },
+    {
+     "source": "googlenews",
+     "title": "Brasil tem Dia D de mobilização contra dengue, Zika e chikungunya neste sábado",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd084MDJ0d3BfRXdfTTVMQnpndXdHUWRlc210VHdoNEd2cFhkOTVTYzBDdDJXQ0I3OU5CcDFsckZBdWVXVUpWb3Nsdnc3VG5TeWJJdmF6aDVlZVpoN3g4YVhnWHR3OVNfVWlfVFBQNTRQUFdJb25tSndiLU12UzNDaC1iVjFRY0dvaTRkRE00RC1aQVkwZG5JQXBlVkFNekpVVEtBdzJTWEdUc1hxX3pzY0szYVFEVHBvcW1veg?oc=5",
+     "metric": "gnews_pt #31, R7"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Lista de ministros da Fazenda do Brasil",
+     "url": "https://pt.wikipedia.org/wiki/Lista_de_ministros_da_Fazenda_do_Brasil",
+     "metric": "wiki_pt #39, 1,860 views, 8.0x vs prior-days avg"
+    }
+   ],
+   "keys": [
+    "brasil"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 20,
+   "topic": "Yankees",
+   "heat": 51.0,
+   "status": "new",
+   "velocity": 0.6,
+   "first_seen": null,
+   "days_trending": 0,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #8, 12,360 posts; Sports #14, 5 outlets in cluster",
+   "sources": [
+    "googlenews",
+    "x"
+   ],
+   "regions": [
+    "US",
+    "Worldwide"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 2
+   },
+   "entity": {
+    "qid": "Q846570",
+    "type": "other",
+    "description": "citizens and nationals of the United States of America",
+    "matched_via": "wikidata search 'Yankees' -> Americans",
+    "url": "https://www.wikidata.org/wiki/Q846570"
+   },
    "paradox_signals": [],
    "best_channel": null,
    "channel_fit": {
@@ -2787,46 +3179,40 @@
    "links": [
     {
      "source": "x",
-     "title": "Alaves",
-     "url": "https://x.com/search?q=Alaves",
-     "metric": "X trend GB #5, 70,339 posts"
+     "title": "Yankees",
+     "url": "https://x.com/search?q=Yankees",
+     "metric": "X trend Worldwide #17, 12,360 posts"
     },
     {
      "source": "x",
-     "title": "Alaves",
-     "url": "https://x.com/search?q=Alaves",
-     "metric": "X trend US #20, 70,339 posts"
-    },
-    {
-     "source": "x",
-     "title": "Alavés",
-     "url": "https://x.com/search?q=Alav%C3%A9s",
-     "metric": "X trend MX #5, 69,497 posts"
+     "title": "Yankees",
+     "url": "https://x.com/search?q=Yankees",
+     "metric": "X trend US #8, 12,360 posts"
     },
     {
      "source": "googlenews",
-     "title": "CONFIRMED lineups: Real Madrid vs Alavés, 2026 La Liga",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazBWM3J4d0hwZlNfWHNidTlFNXYxazR6OUN4ZG83VVN3RlZhOG5GZVF4d0ljQjAydkNJZldacEZ0R2FTa0thV2FDZi1ET0ozbWV5NElzTFp0cTVZNzhHLTcyZ2JCd3lLMmdsbHRnQkR2NHpxOXhHZkY5X0JRUDNFTWN1WVRJSndoOVRXb2Rka0Z6LW1FQlE?oc=5",
-     "metric": "Sports #23, 5 outlets in cluster"
+     "title": "Yankees, Blue Jays \"Among The Finalists\" For Adrian Morejon",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeU9Cb1pmNGRSZ3FvUUtGZk5RWTZOWnU0SWVqT0szcVNibGpRS2w1ZnY4Mjd1NklJMzF6WVI3VWxnX29XTjdGQ1Z1QThtZlVZSlRfUGUxY3dlcl9jX3Qyd1VtTmxFdmJfa2N5RkhDYVR5RDhXczlVT2R3dXRxNEtUUHJZbmxwYWVnRnZMdlluZ0dwa0Z6bXNnZGJCUkRuZEEzMHc?oc=5",
+     "metric": "Sports #14, 5 outlets in cluster"
     }
    ],
    "keys": [
-    "alaves"
+    "yankees"
    ],
    "related_topics": [
-    "Real Madrid"
+    "Morejon"
    ]
   },
   {
-   "rank": 17,
+   "rank": 21,
    "topic": "Santiago Abascal",
-   "heat": 50.0,
+   "heat": 49.5,
    "status": "rising",
-   "velocity": 0.67,
+   "velocity": 0.53,
    "first_seen": "2026-11-27T11:24:07+00:00",
-   "days_trending": 1,
+   "days_trending": 2,
    "heat_yesterday": 27.6,
-   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 2.7x vs prior 4-day avg; wiki_es #3, 36,839 views, 2.7x vs prior-days avg; World #9, 5 outlets in cluster",
+   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 2.7x vs prior 4-day avg; wiki_es #3, 36,839 views, 2.7x vs prior-days avg; World #5, 5 outlets in cluster",
    "sources": [
     "googlenews",
     "wikipedia"
@@ -2890,7 +3276,7 @@
      "source": "googlenews",
      "title": "Santiago Abascal: Spain’s far-right kingmaker",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmlfSHdKSTdkTFh0R0VDUEpKbW1BaEY5VUo5Q0hBbFpmR3Z0WDY0QXVZejlUTnhyWjNhcDgwSW93MTVZaGd2TDZ1enpUWFlkMC1qc2dzaDBqOXZCUzRzUlU3NG9IdmItMGwzR1dDSmp0WF8wSXBrZUxQTldyNm1iQnoxVzFTdTI4TkFUYmVqTEl1M0E?oc=5",
-     "metric": "World #9, 5 outlets in cluster"
+     "metric": "World #5, 5 outlets in cluster"
     },
     {
      "source": "wikipedia",
@@ -2905,7 +3291,7 @@
    "related_topics": []
   },
   {
-   "rank": 18,
+   "rank": 22,
    "topic": "Avengers: Doomsday",
    "heat": 48.3,
    "status": "steady",
@@ -2913,7 +3299,7 @@
    "first_seen": "2026-11-19T11:24:32+00:00",
    "days_trending": 6,
    "heat_yesterday": 71.7,
-   "why_hot": "2 source(s): wikipedia, youtube; Wikipedia views 0.7x vs prior 4-day avg; 69,457 views, 0.7x vs prior 4-day avg; YouTube most popular US/overall #48: 72,156,012 views, 129h old, Marvel Entertainment",
+   "why_hot": "2 source(s): wikipedia, youtube; Wikipedia views 0.7x vs prior 4-day avg; 69,457 views, 0.7x vs prior 4-day avg; YouTube most popular US/overall #46: 72,236,423 views, 130h old, Marvel Entertainment",
    "sources": [
     "wikipedia",
     "youtube"
@@ -2978,13 +3364,13 @@
      "source": "youtube",
      "title": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
      "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-     "metric": "YouTube most popular US/overall #48: 72,156,012 views, 129h old, Marvel Entertainment"
+     "metric": "YouTube most popular US/overall #46: 72,236,423 views, 130h old, Marvel Entertainment"
     },
     {
      "source": "youtube",
      "title": "Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios",
      "url": "https://www.youtube.com/watch?v=FYHvlRJXG2A",
-     "metric": "YouTube most popular US/overall #19: 3,066,422 views, 33h old, MovieTrailers Entertainment"
+     "metric": "YouTube most popular US/overall #19: 3,073,495 views, 33h old, MovieTrailers Entertainment"
     },
     {
      "source": "wikipedia",
@@ -2996,31 +3382,31 @@
      "source": "youtube",
      "title": "AVENGERS: DOOMSDAY \"Magneto Removes Doctor Doom's Mask\" TV Spot Trailer (2026)",
      "url": "https://www.youtube.com/watch?v=dnGJmIrdbls",
-     "metric": "YouTube most popular US/overall #31: 1,808,582 views, 61h old, ONE Media +"
+     "metric": "YouTube most popular US/overall #31: 1,810,397 views, 61h old, ONE Media +"
     },
     {
      "source": "youtube",
      "title": "AVENGERS DOOMSDAY NEW FOOTAGE | Magneto vs Doom | Malachi Von Doom Explained",
      "url": "https://www.youtube.com/watch?v=j85FL_H889s",
-     "metric": "YouTube most popular US/overall #5: 130,202 views, 3h old, New Rockstars"
+     "metric": "YouTube most popular US/overall #5: 158,993 views, 3h old, New Rockstars"
     },
     {
      "source": "youtube",
      "title": "I Watched Avengers: Doomsday FINAL TRAILER in 0.25x Speed and Here's What I Found",
      "url": "https://www.youtube.com/watch?v=X-vvVENSuhk",
-     "metric": "YouTube most popular US/overall #37: 850,723 views, 33h old, The Canadian Lad"
+     "metric": "YouTube most popular US/overall #37: 854,930 views, 33h old, The Canadian Lad"
     },
     {
      "source": "youtube",
      "title": "AVENGERS DOOMSDAY Doctor Doom Wife & Son Trailer Breakdown!",
      "url": "https://www.youtube.com/watch?v=BKj8cNrWH1o",
-     "metric": "YouTube most popular US/overall #13: 488,981 views, 24h old, Emergency Awesome"
+     "metric": "YouTube most popular US/overall #13: 490,319 views, 24h old, Emergency Awesome"
     },
     {
      "source": "youtube",
      "title": "Avengers: Doomsday | Shang-Chi Struggles | Get Your Tickets at TGV Now",
      "url": "https://www.youtube.com/watch?v=m4Qr-nkJOk8",
-     "metric": "YouTube most popular US/overall #25: 120,384 views, 7h old, TGV Cinemas"
+     "metric": "YouTube most popular US/overall #25: 121,747 views, 7h old, TGV Cinemas"
     }
    ],
    "keys": [
@@ -3029,13 +3415,13 @@
    "related_topics": []
   },
   {
-   "rank": 19,
+   "rank": 23,
    "topic": "Pochettino",
-   "heat": 47.7,
-   "status": "new",
+   "heat": 47.5,
+   "status": "steady",
    "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
    "why_hot": "2 source(s): googlenews, x; X trend MX #40, 69,650 posts; Sports #11, 5 outlets in cluster",
    "sources": [
@@ -3125,13 +3511,13 @@
    ]
   },
   {
-   "rank": 20,
+   "rank": 24,
    "topic": "Haití",
-   "heat": 46.5,
-   "status": "new",
+   "heat": 47.3,
+   "status": "steady",
    "velocity": 0.0,
    "first_seen": "2026-11-19T23:25:15+00:00",
-   "days_trending": 2,
+   "days_trending": 3,
    "heat_yesterday": null,
    "why_hot": "2 source(s): factcheck, x; X trend MX #6, 19,251 posts",
    "sources": [
@@ -3191,6 +3577,18 @@
      "source": "factcheck",
      "title": "Un grupo de militares salvadoreños no arrestó a pandilleros de Haití; es una escena creada con IA",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92eFdaU01JWWRBUmt2RWNTQVhrRTFsOTJUckpjcjlBWGNCWlp0YTlLb3c5TkprX2preTlndUtsT3U3Ujg0MHNJUUtCTzZNWWVma2hCZS1R?oc=5",
+     "metric": "afp_factual_es #7, AFP Factual"
+    },
+    {
+     "source": "factcheck",
+     "title": "Un video de pandilleros capturados por militares salvadoreños en Haití fue creado con IA",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TdjdmYTJPRGxXX3I2bDFEUmtOcm4zTXJ6V2dVbmFhcElIUWZvSGF5NzFfUjBud2JxcTdRVk1NU3Y5VG5XZlVpUHFtUEoyRS1sbGlXamhR?oc=5",
+     "metric": "afp_factual_es #8, AFP Factual"
+    },
+    {
+     "source": "factcheck",
+     "title": "Video de limpieza de calles en Haití se vincula falsamente al despliegue militar de El Salvador",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aNjlaVGhRLVlyRVctT2cydVhweWJNQjhrVUVFOS1XSm51aWt5SkpNZlIyejJ6LVRIallBRHVORy1kM0Z4bVNNdXN0TVNFWGd5NVVJcTBR?oc=5",
      "metric": "afp_factual_es #9, AFP Factual"
     },
     {
@@ -3198,24 +3596,6 @@
      "title": "Haití",
      "url": "https://x.com/search?q=Hait%C3%AD",
      "metric": "X trend MX #6, 19,251 posts"
-    },
-    {
-     "source": "factcheck",
-     "title": "Un video de pandilleros capturados por militares salvadoreños en Haití fue creado con IA",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TdjdmYTJPRGxXX3I2bDFEUmtOcm4zTXJ6V2dVbmFhcElIUWZvSGF5NzFfUjBud2JxcTdRVk1NU3Y5VG5XZlVpUHFtUEoyRS1sbGlXamhR?oc=5",
-     "metric": "afp_factual_es #10, AFP Factual"
-    },
-    {
-     "source": "factcheck",
-     "title": "Video de reparto de agua en Costa de Marfil se vincula falsamente al despliegue militar en Haití",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uaHB3bHlxbzVXamFrR0J5UG1feUxJNDdhTDNTVDk5N2g1MHdSS1FtT3I1T0w0ZFVfX2diNVJGMTRmdlNxYVg2YXVzZWZjbnMtSThMRVdn?oc=5",
-     "metric": "afp_factual_es #11, AFP Factual"
-    },
-    {
-     "source": "factcheck",
-     "title": "Video de limpieza de calles en Haití se vincula falsamente al despliegue militar de El Salvador",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aNjlaVGhRLVlyRVctT2cydVhweWJNQjhrVUVFOS1XSm51aWt5SkpNZlIyejJ6LVRIallBRHVORy1kM0Z4bVNNdXN0TVNFWGd5NVVJcTBR?oc=5",
-     "metric": "afp_factual_es #13, AFP Factual"
     }
    ],
    "keys": [
@@ -3224,13 +3604,13 @@
    "related_topics": []
   },
   {
-   "rank": 21,
+   "rank": 25,
    "topic": "Ação de Graças",
    "heat": 46.5,
    "status": "rising",
    "velocity": 0.6,
    "first_seen": "2026-11-27T11:24:07+00:00",
-   "days_trending": 1,
+   "days_trending": 2,
    "heat_yesterday": 54.0,
    "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 1.3x vs prior 4-day avg; trending in 2 regions (BR, pt-wiki); wiki_pt #9, 3,935 views, 1.3x vs prior-days avg; gnews_pt #13, G1",
    "sources": [
@@ -3312,111 +3692,15 @@
    "related_topics": []
   },
   {
-   "rank": 22,
-   "topic": "El Niño",
-   "heat": 46.4,
-   "status": "steady",
-   "velocity": 0.0,
-   "first_seen": "2026-11-20T02:18:11+00:00",
-   "days_trending": 7,
-   "heat_yesterday": 40.7,
-   "why_hot": "3 source(s): googlenews, oddities, x; X news story (News); Nation #20, 5 outlets in cluster",
-   "sources": [
-    "googlenews",
-    "oddities",
-    "x"
-   ],
-   "regions": [],
-   "broad_appeal": {
-    "n_sources": 3,
-    "n_regions": 0
-   },
-   "entity": {
-    "qid": "Q3720957",
-    "type": "music_work",
-    "description": "1998 album",
-    "matched_via": "wikidata search 'El Niño' -> El Niño",
-    "url": "https://www.wikidata.org/wiki/Q3720957"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "winter"
-     ],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "winter"
-     ],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "oddities",
-     "title": "This winter's El Niño is a crystal ball for the future. We must use it as a test.",
-     "url": "https://www.livescience.com/planet-earth/weather/this-winters-el-nino-is-a-preview-of-the-2030s-we-should-use-it-as-a-test-opinion",
-     "metric": "livescience #18"
-    },
-    {
-     "source": "googlenews",
-     "title": "‘Super’ El Nino could be about to take a dramatic turn, forecaster warns",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFNIRHlyZE5wVXpjRGtGOXh3bF9DeEQ2ek1ha20zX3daRWd6Y25ST2tUQUlMUk5CUUxHTndncTNqVldPNkVOOE1sNkhNN2VkMzBVT1ZRZXJsNjlYX1VDQkdsWlNOemxLdXlvUHYyR0sxRUkwRVQxbjhKM2ptY0J0eGNxSXR6cFhuallMOXVGeE0yUQ?oc=5",
-     "metric": "Nation #20, 5 outlets in cluster"
-    },
-    {
-     "source": "x",
-     "title": "El Niño Fuels Heavy Rain, Winds, and Storms Across Southern U.S.",
-     "url": "https://x.com/i/trending/2126409897516335507",
-     "metric": "X news story (News)"
-    }
-   ],
-   "keys": [
-    "el nino"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 23,
+   "rank": 26,
    "topic": "Cleitinho",
-   "heat": 46.4,
+   "heat": 46.2,
    "status": "steady",
    "velocity": 0.6,
    "first_seen": "2026-11-27T11:24:07+00:00",
-   "days_trending": 1,
+   "days_trending": 2,
    "heat_yesterday": 46.8,
-   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 2.0x vs prior 4-day avg; trending in 2 regions (BR, pt-wiki); wiki_pt #14, 3,258 views, 2.0x vs prior-days avg; gnews_pt #8, Gazeta do Povo",
+   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 2.0x vs prior 4-day avg; trending in 2 regions (BR, pt-wiki); wiki_pt #14, 3,258 views, 2.0x vs prior-days avg; gnews_pt #9, Gazeta do Povo",
    "sources": [
     "googlenews",
     "wikipedia"
@@ -3481,7 +3765,7 @@
      "source": "googlenews",
      "title": "Almanaque: No Alvorada, Cleitinho inaugura o bolsonarismo lulista",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lZmNtSDBvN2xaNGVMT0NFQUxUV1ctbjQ1MENqb2lkOWdCT2l3bW5iY0d1TTZucXo4MjcwWm83ejJZMVlDaG9EMnZqYjdHQWI0enhSNFVOcGdqeEZZcnkxNEVENmtyTm5Yd1Zwd0l2TXhZRmVnSm5mUC1B?oc=5",
-     "metric": "gnews_pt #8, Gazeta do Povo"
+     "metric": "gnews_pt #9, Gazeta do Povo"
     },
     {
      "source": "wikipedia",
@@ -3496,94 +3780,7 @@
    "related_topics": []
   },
   {
-   "rank": 24,
-   "topic": "Carson Benge",
-   "heat": 45.9,
-   "status": "new",
-   "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googletrends, x; US: 1000+ searches; X trend US #36, 2,437 posts",
-   "sources": [
-    "googletrends",
-    "x"
-   ],
-   "regions": [
-    "US"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 1
-   },
-   "entity": {
-    "qid": "Q125182648",
-    "type": "athlete",
-    "description": "American baseball player (born 2003)",
-    "matched_via": "wikidata search 'Carson Benge' -> Carson Benge",
-    "url": "https://www.wikidata.org/wiki/Q125182648"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "googletrends",
-     "title": "carson benge",
-     "url": "https://trends.google.com/trends/explore?geo=US&q=carson%20benge",
-     "metric": "US: 1000+ searches"
-    },
-    {
-     "source": "x",
-     "title": "Carson Benge",
-     "url": "https://x.com/search?q=Carson%20Benge",
-     "metric": "X trend US #36, 2,437 posts"
-    }
-   ],
-   "keys": [
-    "carson benge"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 25,
+   "rank": 27,
    "topic": "Riemann hypothesis",
    "heat": 45.6,
    "status": "steady",
@@ -3694,13 +3891,197 @@
    "related_topics": []
   },
   {
-   "rank": 26,
-   "topic": "Ajusco",
-   "heat": 45.0,
-   "status": "new",
+   "rank": 28,
+   "topic": "El Niño",
+   "heat": 45.5,
+   "status": "steady",
    "velocity": 0.0,
+   "first_seen": "2026-11-20T02:18:11+00:00",
+   "days_trending": 7,
+   "heat_yesterday": 40.7,
+   "why_hot": "3 source(s): googlenews, oddities, x; X news story (News); Nation #22, 5 outlets in cluster",
+   "sources": [
+    "googlenews",
+    "oddities",
+    "x"
+   ],
+   "regions": [],
+   "broad_appeal": {
+    "n_sources": 3,
+    "n_regions": 0
+   },
+   "entity": {
+    "qid": "Q3720957",
+    "type": "music_work",
+    "description": "1998 album",
+    "matched_via": "wikidata search 'El Niño' -> El Niño",
+    "url": "https://www.wikidata.org/wiki/Q3720957"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "winter"
+     ],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "winter"
+     ],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "oddities",
+     "title": "This winter's El Niño is a crystal ball for the future. We must use it as a test.",
+     "url": "https://www.livescience.com/planet-earth/weather/this-winters-el-nino-is-a-preview-of-the-2030s-we-should-use-it-as-a-test-opinion",
+     "metric": "livescience #18"
+    },
+    {
+     "source": "googlenews",
+     "title": "‘Super’ El Nino could be about to take a dramatic turn, forecaster warns",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFNIRHlyZE5wVXpjRGtGOXh3bF9DeEQ2ek1ha20zX3daRWd6Y25ST2tUQUlMUk5CUUxHTndncTNqVldPNkVOOE1sNkhNN2VkMzBVT1ZRZXJsNjlYX1VDQkdsWlNOemxLdXlvUHYyR0sxRUkwRVQxbjhKM2ptY0J0eGNxSXR6cFhuallMOXVGeE0yUQ?oc=5",
+     "metric": "Nation #22, 5 outlets in cluster"
+    },
+    {
+     "source": "x",
+     "title": "El Niño Fuels Heavy Rain, Winds, and Storms Across Southern U.S.",
+     "url": "https://x.com/i/trending/2126409897516335507",
+     "metric": "X news story (News)"
+    }
+   ],
+   "keys": [
+    "el nino"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 29,
+   "topic": "Vesia",
+   "heat": 45.5,
+   "status": "new",
+   "velocity": 0.6,
    "first_seen": null,
    "days_trending": 0,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #7, 4,896 posts; Sports #20, 5 outlets in cluster",
+   "sources": [
+    "googlenews",
+    "x"
+   ],
+   "regions": [
+    "US",
+    "Worldwide"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 2
+   },
+   "entity": null,
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "Vesia",
+     "url": "https://x.com/search?q=Vesia",
+     "metric": "X trend Worldwide #28, 4,896 posts"
+    },
+    {
+     "source": "x",
+     "title": "Vesia",
+     "url": "https://x.com/search?q=Vesia",
+     "metric": "X trend US #7, 4,896 posts"
+    },
+    {
+     "source": "googlenews",
+     "title": "Mets adding lefty reliever Vesia on 3-year deal (sources)",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5d3d4alRubmZUZ1I2WmJxVG4tVHdJMXhwQ1packEtR3RDcU1OcS0waTFkSHJmWllCMG85clh3Zkh3aFVlYkdQd284bUpzcldPdkY3UjRXSFNQQzE3SEE?oc=5",
+     "metric": "Sports #20, 5 outlets in cluster"
+    }
+   ],
+   "keys": [
+    "vesia"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 30,
+   "topic": "Ajusco",
+   "heat": 45.0,
+   "status": "steady",
+   "velocity": 0.0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
    "why_hot": "2 source(s): googlenews, x; X trend MX #42, 1,887 posts; gnews_es #6, La Jornada",
    "sources": [
@@ -3781,9 +4162,9 @@
    "related_topics": []
   },
   {
-   "rank": 27,
+   "rank": 31,
    "topic": "Alejandra Guzmán",
-   "heat": 44.0,
+   "heat": 44.1,
    "status": "steady",
    "velocity": 0.0,
    "first_seen": "2026-11-28T11:23:45+00:00",
@@ -3868,15 +4249,15 @@
    "related_topics": []
   },
   {
-   "rank": 28,
+   "rank": 32,
    "topic": "Blade Runner 2099",
-   "heat": 42.7,
+   "heat": 44.0,
    "status": "steady",
    "velocity": 0.1,
    "first_seen": "2026-11-25T08:25:28+00:00",
    "days_trending": 4,
    "heat_yesterday": 44.2,
-   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 1.4x vs prior 4-day avg; 74,709 views, 1.4x vs prior 4-day avg; Entertainment #17, 5 outlets in cluster",
+   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 1.4x vs prior 4-day avg; 74,709 views, 1.4x vs prior 4-day avg; Entertainment #14, 5 outlets in cluster",
    "sources": [
     "googlenews",
     "wikipedia"
@@ -3944,7 +4325,7 @@
      "source": "googlenews",
      "title": "'Blade Runner 2099' Officially Rewrites Replicant Lore After 58 Years",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vbUdhRFVkekl3M3d5ME8xal9XQ0JxXzV5OXNKUGxNWHRXVHZDa0tHVmMwdlpyTmZWQlZfWGI0ZHJWVTVVN1piS3otRWRWNHJmSDRBUWFXWmlyelR2bkhPWjhRamRlWjV3NEF1Xw?oc=5",
-     "metric": "Entertainment #17, 5 outlets in cluster"
+     "metric": "Entertainment #14, 5 outlets in cluster"
     }
    ],
    "keys": [
@@ -3953,13 +4334,110 @@
    "related_topics": []
   },
   {
-   "rank": 29,
+   "rank": 33,
+   "topic": "Delta",
+   "heat": 43.9,
+   "status": "cooling",
+   "velocity": 0.0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): travel, x; X trend GB #28, 35,655 posts",
+   "sources": [
+    "travel",
+    "x"
+   ],
+   "regions": [
+    "GB"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": null,
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [
+      "airports"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [
+      "outage"
+     ],
+     "weak": [
+      "tech"
+     ],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "weather"
+     ],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "travel",
+     "title": "Pearl River Delta",
+     "url": "https://en.wikivoyage.org/wiki/Pearl_River_Delta",
+     "metric": "wikivoyage_top #5, 203 views"
+    },
+    {
+     "source": "x",
+     "title": "Delta",
+     "url": "https://x.com/search?q=Delta",
+     "metric": "X trend GB #28, 35,655 posts"
+    },
+    {
+     "source": "travel",
+     "title": "Delta tech outage, bad weather fuels messy Sunday at airports",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWdvcE12WnE1VnVRM01NaVBuV0hqN21jYkJFM1lfYWNHVmQ4VWRHS0tCdWlaM2hNODRoS0k1anZhZGN3QnZXSC1MY3FDNzAxaWhkSDFkMjNNVk5YR0RfSS1UaHhwOEJnbXRCYVRsWl9fUktCMTlNU1MyRHVRa3QzTVpjTGc1ZUExZEVZVGxJaDVKUndP?oc=5",
+     "metric": "gnews_airlines #17, The Points Guy"
+    }
+   ],
+   "keys": [
+    "delta"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 34,
    "topic": "Rob Lowe",
-   "heat": 42.4,
+   "heat": 42.2,
    "status": "steady",
    "velocity": 0.09,
    "first_seen": "2026-11-26T03:32:13+00:00",
-   "days_trending": 2,
+   "days_trending": 3,
    "heat_yesterday": null,
    "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 1.4x vs prior 4-day avg; 57,828 views, 1.4x vs prior 4-day avg; Entertainment #12, 5 outlets in cluster",
    "sources": [
@@ -4041,15 +4519,15 @@
    "related_topics": []
   },
   {
-   "rank": 30,
+   "rank": 35,
    "topic": "#Earthquake",
-   "heat": 41.0,
-   "status": "new",
+   "heat": 40.5,
+   "status": "steady",
    "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
-   "why_hot": "2 source(s): hackernews, x; X trend US #18, 9,654 posts; 135 pts, 70 comments, 5h old",
+   "why_hot": "2 source(s): hackernews, x; X trend US #18, 9,654 posts; 139 pts, 74 comments, 6h old",
    "sources": [
     "hackernews",
     "x"
@@ -4117,7 +4595,7 @@
      "source": "hackernews",
      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
      "url": "https://news.ycombinator.com/item?id=50680175",
-     "metric": "135 pts, 70 comments, 5h old"
+     "metric": "139 pts, 74 comments, 6h old"
     },
     {
      "source": "x",
@@ -4134,9 +4612,189 @@
    ]
   },
   {
-   "rank": 31,
+   "rank": 36,
+   "topic": "Bronson Reed",
+   "heat": 39.9,
+   "status": "steady",
+   "velocity": 0.0,
+   "first_seen": "2026-11-28T11:23:45+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googlenews, googletrends; MX: 5000+ searches; Top #26, 5 outlets in cluster",
+   "sources": [
+    "googlenews",
+    "googletrends"
+   ],
+   "regions": [
+    "MX"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": {
+    "qid": "Q21642629",
+    "type": "athlete",
+    "description": "Australian professional wrestler (1988-2026)",
+    "matched_via": "wikidata search 'Bronson Reed' -> Bronson Reed",
+    "url": "https://www.wikidata.org/wiki/Q21642629"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googletrends",
+     "title": "bronson reed luchador wwe",
+     "url": "https://trends.google.com/trends/explore?geo=MX&q=bronson%20reed%20luchador%20wwe",
+     "metric": "MX: 5000+ searches"
+    },
+    {
+     "source": "googlenews",
+     "title": "WWE wrestler Bronson Reed dies at 38",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ3B3OU94NldWQnpsOExGSGhKVHZGbUxhVS1wUEJwMWFzeDdRQ1EyOWtRVEdxZFBZaTBTZVVwTDVONG9qbnJpVk90bWJjS3hudFdNRXU5MGppaDBVZXJDcm9Bel92UUN6UDI4UEFCYjBSX3c3M19zNTZsU1djVmpiNGJOMnJtb2hoWGc?oc=5",
+     "metric": "Top #26, 5 outlets in cluster"
+    }
+   ],
+   "keys": [
+    "bronson reed"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 37,
+   "topic": "Hamas",
+   "heat": 39.3,
+   "status": "steady",
+   "velocity": 0.0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): factcheck, x; X trend MX #49, 67,644 posts",
+   "sources": [
+    "factcheck",
+    "x"
+   ],
+   "regions": [
+    "MX"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": {
+    "qid": "Q38799",
+    "type": "other",
+    "description": "Palestinian Islamist political and military organization",
+    "matched_via": "wikidata search 'Hamas' -> Hamas",
+    "url": "https://www.wikidata.org/wiki/Q38799"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "Hamas",
+     "url": "https://x.com/search?q=Hamas",
+     "metric": "X trend MX #49, 67,644 posts"
+    },
+    {
+     "source": "factcheck",
+     "title": "Fact Check: Filming of movie shared to claim Israel-Hamas conflict is staged",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOWY2bmo4SzlPUkpRR0NKX1RxcGtzbzRDSkpQZUhTeDVkTUpONi1RYUNoQ012ZG9yTWlpR3VjR21aZjhja29aUFZKdS1kVUZsX0dpS1hvQmR5dWNhbk5qMWhZUXhoSEdRWmlTTXpvSWJEcHJzOV9vZ2FIRE9mb2ZRS09iZmNXM0pfcmZZUmZaYjFvWl9HdmdtYjBSeTlsSUF1b1FmdTNiSVo?oc=5",
+     "metric": "reuters_factcheck #31, Reuters"
+    },
+    {
+     "source": "factcheck",
+     "title": "What’s known about reports that Hamas ‘beheaded babies’",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0I2NG5CR2dCWkRsdENGUXVwODU0MzZqcmphWnY0dDQxemE5RkROTDlzR0NqUkpsOE82aWUxZXNSSDhDN05zQUpFY3QtUHd5QjVfb0tySXc2WWdkUkQxM1VKV0RETFNuYzdld2d5dV9GTnpXZXdEMlVRbjFwLU1RNG9sekJiS0hUNmN2bFZnck1wdF9GZ3k5UWdB?oc=5",
+     "metric": "politifact #40, PolitiFact"
+    }
+   ],
+   "keys": [
+    "hamas"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 38,
    "topic": "The Hunger Games: Sunrise on the Reaping",
-   "heat": 39.1,
+   "heat": 39.2,
    "status": "steady",
    "velocity": 0.0,
    "first_seen": "2026-11-18T07:18:51+00:00",
@@ -4221,9 +4879,9 @@
    "related_topics": []
   },
   {
-   "rank": 32,
+   "rank": 39,
    "topic": "Aaron Rodgers",
-   "heat": 38.0,
+   "heat": 38.2,
    "status": "cooling",
    "velocity": 0.1,
    "first_seen": "2026-11-25T23:17:50+00:00",
@@ -4298,6 +4956,12 @@
      "title": "Mark Madden’s Hot Take: Steelers shed Aaron Rodgers, reclaim their offensive identity",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9oaEpySzBkMk5rSGV0cE1iVEdnVnBXTmNCMTExMFBpcjY4d2hQNmNNY2tZRkszV0tRbXNWQzZEZ1RvUjBsc2otT0IyLUJBTWVGZnNXdUhvSFNsRzFwN01fSzJ3ZDVsejRtNGd5QWVzdk5jQVc3ZnpjbWpXRWlNOVY4SEhtN1hJUXlKMTgyMUNlUjB5U1FTZWpWcEM1WkpxZ1JlQnNEa2V3YUYzeU9EUw?oc=5",
      "metric": "Top #29, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "Steelers Upset Broncos Without Aaron Rodgers, Box Score Stats, Highlights for Nix, DK, Rudolph, More",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT0FNaVNxMlZkR195ZGdWSTMxYXpITWZTd0pzbXVFYUFEYWhzZDBueXFQOFdmdjd0SkNyRHVBRmQxel9rbC0wSzFmNmdfR054OU1JYkhRbGpsUGdDUTd0c1dlNkVqaFlpNXlyaTl5LWFBZWVPQmxyMkNuVnpxajQtTEFBaHJJYzhZNk5vVWlpUVBxUTNoNzhpVzFDUXZlRUJnazZXWVowTmprdE5kUFVlZS1OUDQyMkNCTnIyMEYyYVlPb0lObkItZVFXcVRHWlNuSWc?oc=5",
+     "metric": "Sports #15, 1 outlets in cluster"
     }
    ],
    "keys": [
@@ -4306,108 +4970,13 @@
    "related_topics": []
   },
   {
-   "rank": 33,
-   "topic": "Qatar",
-   "heat": 37.4,
-   "status": "new",
-   "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; X trend MX #30, 34,569 posts; Top #28, 5 outlets in cluster",
-   "sources": [
-    "googlenews",
-    "x"
-   ],
-   "regions": [
-    "MX"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 1
-   },
-   "entity": {
-    "qid": "Q846",
-    "type": "other",
-    "description": "country in West Asia",
-    "matched_via": "wikidata search 'Qatar' -> Qatar",
-    "url": "https://www.wikidata.org/wiki/Q846"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "x",
-     "title": "Qatar",
-     "url": "https://x.com/search?q=Qatar",
-     "metric": "X trend MX #30, 34,569 posts"
-    },
-    {
-     "source": "googlenews",
-     "title": "‘It’s been a while’ – George Russell hails ‘absolutely brilliant’ Mercedes in Qatar Qualifying",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM0ZwV0l5bkswdXFSTHVBUlZMRzZBRUYtR0hhUXBhT09HNlNiY1Y5NGN3cDhOb3FOdGVSQUwtOVBtZ09GdUR6YmZtdlkzSXdRQl9EN2xQZkY3V0FVZVBod292U3h0X24tWml2dkx0czRXZ1hld2J5XzNUUnZmTG1ZMzVNMW5vTVpnZC1ITk9vVmt4M3FuZVpKYXlkQlZQT1Y4Ni12MlVRNVNpY0RFVU9uVjJMWWJ1RmVDd0hwNWQ1RndZVmpGbHpiSjdMSGEtWWNZTTZaRlV3UlBOTUN1LWFF?oc=5",
-     "metric": "Top #28, 5 outlets in cluster"
-    },
-    {
-     "source": "googlenews",
-     "title": "EN VIVO: Sigue la clasificación para el GP de Qatar",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGt4ZkxaQm83WDB6c1hJUkJ4VGRnN1ZnWDZYZEFadGFaeldjdUtxT2RRNjR1R0IzdnJUSU5KTzVOQVAtRFVaN3JHbWoydnhkeUZpT2lhRVBVQ2RqeU93M1ptRGNXOHJtZmxOTklHS2FHM1ZudHhfQVhnc2k0czdqR1IxWHlGcVlUNkRWMV9ZX0NpZE9STEI4WnJKQmI4RGJYMklqeTFfWGJGQVRPdVZv?oc=5",
-     "metric": "gnews_es #30, ESPN México"
-    }
-   ],
-   "keys": [
-    "qatar"
-   ],
-   "related_topics": [
-    "EN VIVO"
-   ]
-  },
-  {
-   "rank": 34,
+   "rank": 40,
    "topic": "Vito",
-   "heat": 36.9,
-   "status": "new",
+   "heat": 37.1,
+   "status": "steady",
    "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2026-11-28T23:19:34+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
    "why_hot": "2 source(s): travel, x; X trend GB #12, 11,602 posts",
    "sources": [
@@ -4482,530 +5051,11 @@
      "source": "travel",
      "title": "San Vito dei Normanni introduces a tourist tax",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFBrMkkyWUx5N0hxWXNyaURaZEJNcXZjM3drVFE4ODl2UjFtWXEwSjIzWWtWdWFsZGVFajNhajg5NHBoYk5rbTU2VjJqU2NPSlFWbjg3SVZzUWFmZmtnZUYtNFJhWHM1UGZRMjJnWldjbEhDUV9URmMzRXRreHJtNFFJYjUxal80cnNTdmVZNk5Bd21qdS1CRnFibw?oc=5",
-     "metric": "gnews_overtourism #11, inITALY"
+     "metric": "gnews_overtourism #10, inITALY"
     }
    ],
    "keys": [
     "vito"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 35,
-   "topic": "Brasil",
-   "heat": 35.3,
-   "status": "cooling",
-   "velocity": 1.0,
-   "first_seen": "2026-11-18T08:12:45+00:00",
-   "days_trending": 10,
-   "heat_yesterday": 66.8,
-   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 0.9x vs prior 4-day avg; Wikipedia views 8.0x vs prior 4-day avg; wiki_pt #18, 2,987 views, 0.9x vs prior-days avg; gnews_pt #31, R7",
-   "sources": [
-    "googlenews",
-    "wikipedia"
-   ],
-   "regions": [
-    "BR",
-    "pt-wiki"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 2
-   },
-   "entity": {
-    "qid": "Q155",
-    "type": "other",
-    "description": "country in South America",
-    "matched_via": "wikidata search 'Brasil' -> Brazil",
-    "url": "https://www.wikidata.org/wiki/Q155"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "wikipedia",
-     "title": "Brasil",
-     "url": "https://pt.wikipedia.org/wiki/Brasil",
-     "metric": "wiki_pt #18, 2,987 views, 0.9x vs prior-days avg"
-    },
-    {
-     "source": "googlenews",
-     "title": "Brasil tem Dia D de mobilização contra dengue, Zika e chikungunya neste sábado",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd084MDJ0d3BfRXdfTTVMQnpndXdHUWRlc210VHdoNEd2cFhkOTVTYzBDdDJXQ0I3OU5CcDFsckZBdWVXVUpWb3Nsdnc3VG5TeWJJdmF6aDVlZVpoN3g4YVhnWHR3OVNfVWlfVFBQNTRQUFdJb25tSndiLU12UzNDaC1iVjFRY0dvaTRkRE00RC1aQVkwZG5JQXBlVkFNekpVVEtBdzJTWEdUc1hxX3pzY0szYVFEVHBvcW1veg?oc=5",
-     "metric": "gnews_pt #31, R7"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Lista de ministros da Fazenda do Brasil",
-     "url": "https://pt.wikipedia.org/wiki/Lista_de_ministros_da_Fazenda_do_Brasil",
-     "metric": "wiki_pt #39, 1,860 views, 8.0x vs prior-days avg"
-    }
-   ],
-   "keys": [
-    "brasil"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 36,
-   "topic": "Joe Milton",
-   "heat": 35.2,
-   "status": "cooling",
-   "velocity": 1.0,
-   "first_seen": "2026-11-26T23:16:29+00:00",
-   "days_trending": 3,
-   "heat_yesterday": 100.0,
-   "why_hot": "1 source(s): wikipedia; Wikipedia views 17.4x vs prior 4-day avg; 385,182 views, 17.4x vs prior 4-day avg",
-   "sources": [
-    "wikipedia"
-   ],
-   "regions": [],
-   "broad_appeal": {
-    "n_sources": 1,
-    "n_regions": 0
-   },
-   "entity": {
-    "qid": "Q99399800",
-    "type": "athlete",
-    "description": "American football player (born 2000)",
-    "matched_via": "wikipedia article",
-    "url": "https://www.wikidata.org/wiki/Q99399800"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "wikipedia",
-     "title": "Joe Milton",
-     "url": "https://en.wikipedia.org/wiki/Joe_Milton",
-     "metric": "385,182 views, 17.4x vs prior 4-day avg"
-    }
-   ],
-   "keys": [
-    "joe milton"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 37,
-   "topic": "Mason Rudolph (American football)",
-   "heat": 34.9,
-   "status": "steady",
-   "velocity": 1.0,
-   "first_seen": "2026-11-27T23:20:22+00:00",
-   "days_trending": 2,
-   "heat_yesterday": 66.0,
-   "why_hot": "1 source(s): wikipedia; Wikipedia views 6.6x vs prior 4-day avg; 117,924 views, 6.6x vs prior 4-day avg",
-   "sources": [
-    "wikipedia"
-   ],
-   "regions": [],
-   "broad_appeal": {
-    "n_sources": 1,
-    "n_regions": 0
-   },
-   "entity": {
-    "qid": "Q19666923",
-    "type": "athlete",
-    "description": "American football player (born 1995)",
-    "matched_via": "wikipedia article",
-    "url": "https://www.wikidata.org/wiki/Q19666923"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "wikipedia",
-     "title": "Mason Rudolph (American football)",
-     "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)",
-     "metric": "117,924 views, 6.6x vs prior 4-day avg"
-    }
-   ],
-   "keys": [
-    "mason rudolph",
-    "mason rudolph american football"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 38,
-   "topic": "Hamas",
-   "heat": 34.7,
-   "status": "new",
-   "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): factcheck, x; X trend MX #49, 67,644 posts",
-   "sources": [
-    "factcheck",
-    "x"
-   ],
-   "regions": [
-    "MX"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 1
-   },
-   "entity": {
-    "qid": "Q38799",
-    "type": "other",
-    "description": "Palestinian Islamist political and military organization",
-    "matched_via": "wikidata search 'Hamas' -> Hamas",
-    "url": "https://www.wikidata.org/wiki/Q38799"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "x",
-     "title": "Hamas",
-     "url": "https://x.com/search?q=Hamas",
-     "metric": "X trend MX #49, 67,644 posts"
-    },
-    {
-     "source": "factcheck",
-     "title": "What’s known about reports that Hamas ‘beheaded babies’",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0I2NG5CR2dCWkRsdENGUXVwODU0MzZqcmphWnY0dDQxemE5RkROTDlzR0NqUkpsOE82aWUxZXNSSDhDN05zQUpFY3QtUHd5QjVfb0tySXc2WWdkUkQxM1VKV0RETFNuYzdld2d5dV9GTnpXZXdEMlVRbjFwLU1RNG9sekJiS0hUNmN2bFZnck1wdF9GZ3k5UWdB?oc=5",
-     "metric": "politifact #40, PolitiFact"
-    }
-   ],
-   "keys": [
-    "hamas"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 39,
-   "topic": "Donald Trump",
-   "heat": 34.7,
-   "status": "steady",
-   "velocity": 0.0,
-   "first_seen": "2026-11-18T18:00:24+00:00",
-   "days_trending": 6,
-   "heat_yesterday": 27.3,
-   "why_hot": "2 source(s): factcheck, googlenews; Business #11, 5 outlets in cluster",
-   "sources": [
-    "factcheck",
-    "googlenews"
-   ],
-   "regions": [],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 0
-   },
-   "entity": {
-    "qid": "Q22686",
-    "type": "actor",
-    "description": "President of the United States (2017–2021; since 2025)",
-    "matched_via": "wikidata search 'Donald Trump' -> Donald Trump",
-    "url": "https://www.wikidata.org/wiki/Q22686"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "googlenews",
-     "title": "For the First Time in 4 Years, Up to 35 Million Social Security Retirees Will Receive a Rare \"Bonus,\" Courtesy of President Donald Trump",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRXY0WG1zei00amlNMlBsOFJJUTVwNXJ3aGUwLUNaczBiVnRhMXJIbVpqUUlhX2xpckV2VW10enhveXZtRHk4bEtubnZLcnQ4TzVqVzhIZWkybTZKZjVvMFFaVVFoOC0tRHpMSV9SYXBud1lZWmIteGpmMTFyVDNKcURFSG1faXBfUWlBZU1UaHVsdV8xMEtRUEdjYVppMmJxakRpWTMtSWZFQl9lNFlvX2RLNVBUbFcxdGlSTlBwbl90NWlMVzYwN0VrNTh6V1lmUElhM2VlUjJjdHBNZVE?oc=5",
-     "metric": "Business #11, 5 outlets in cluster"
-    },
-    {
-     "source": "factcheck",
-     "title": "No, the economy didn’t suddenly get strong under Donald Trump",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUEwc1U3VkpiOUtyWVpiMXB4SFIzV3dvS0U3aEFRcGNzVDk0VUo5YnNtbjNQaFlYV0tESDhSUUw0alFjeWs5eGhwN1diNUNzSUhGRDBuMzZyd2N0M0NPb2Q5R01MVW9hRF93X2tTY0o3QThjSHdicFgydHJudExpbllkVXpXbmd1bVBQbHBBaTY0bVJTc3RLYlU2OVJGS21Cb3F0bDBTWUNBNFFBOEE?oc=5",
-     "metric": "politifact #24, PolitiFact"
-    },
-    {
-     "source": "factcheck",
-     "title": "Donald Trump exaggerates 401(k) gains during his second term",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMXhDbllnOTh1NFdsY1ItNmxYZ0RtNjVDX0h6bExCOWdlRWRISU9mdlFtR1FQeThPVFVhZWdVWWhaRW9xelpyaGZ4R0NQcGx6emhfSWFjM2E1SFctY1hUNjRhS21paWxFbmFpR3BhNGhxUVQ2MkZQNWtzZVlJdi1PX1hqanA1OC10ZWhwZGFTMHM3eHZ3US1udWFCMWJtQQ?oc=5",
-     "metric": "politifact #32, PolitiFact"
-    }
-   ],
-   "keys": [
-    "donald trump"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 40,
-   "topic": "Katy Perry",
-   "heat": 34.6,
-   "status": "new",
-   "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; X news story (News); gnews_es #24, Infobae",
-   "sources": [
-    "googlenews",
-    "x"
-   ],
-   "regions": [
-    "MX"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 1
-   },
-   "entity": {
-    "qid": "Q42493",
-    "type": "actor",
-    "description": "American singer (born 1984)",
-    "matched_via": "wikidata search 'Katy Perry' -> Katy Perry",
-    "url": "https://www.wikidata.org/wiki/Q42493"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "venice",
-      "paris"
-     ],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "googlenews",
-     "title": "El viaje de lujo de Katy Perry y Justin Trudeau en el Orient Express: un vagón privado de 80.000 libras, caviar y champán a bordo",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVzFCS1ZYNUhWbndYQTlZOU9SLTZJcUZjS1VHMzBFeHNWQkNPMDlqTUtnc3I5My1CM0xkVVR5cDhnalVBVExibU8wdmZCQk5YdXg1T2Mxa0NaaEpZbWVKMEFIcjQ3MTN4b2UyWHFzYlc1UVdsU2NMMmFkWjZZZUZGYmFnV2NHM01GNXFzeTNmd0VnVzBxU1AzX0xEX1NpZjR3VmM5cUg3VlpuTmZ0WWJjWWVKbXJ2OUt2ZjJzczVxSlF1UFd3TDZINGNNemU0VWM4R05xbk1YOGszaTlmeXBtWFZSN3JPdjM3Y05pY203S2tPM1ZLU0xLdlJNSFo0SnJkeXhJN1Y2eXJrQdIBpAJBVV95cUxNTm14YlpxUU4tYTg1R2FzRWxyS1YtMnV5SGNRQkphZUNIMy11MG42WkJJZjE3UzdHVWp4eFpmN0hMV2ZvT19QMGswUVhaRV83YjJVLWpySXpHTWNFOFJuRzhtUFMzd19raHNyTmNJeDlaZTZtRU5MVFBxSnV3Z3RRN1dKSXF0eTRjVm9oT1c2c3IzQzE1Y29LcWNISlpmN0J2NktQajJNVjNpNl9UdlBtWjVDQUJfUlJQRTNtQXZ3bXVzZGxqWG15VGs3ODNLVzk1eWRXRHZadnZMV1B1QzRSbmV1eFQ3cS1sYnFmamFMbGg4dXVvX1ctMW1jcHJuY0hIdHpyS1NDRTNOWkJYUjBaZ2xuZWVUVUx1SkcyUkROZkQtdkJY?oc=5",
-     "metric": "gnews_es #24, Infobae"
-    },
-    {
-     "source": "x",
-     "title": "Trudeau and Katy Perry's Lavish Orient Express Journey Sparks Online Debate",
-     "url": "https://x.com/i/trending/2126465837066506285",
-     "metric": "X news story (News)"
-    }
-   ],
-   "keys": [
-    "katy perry"
    ],
    "related_topics": []
   }
@@ -5106,7 +5156,7 @@
       "hits": 22,
       "url": "https://archive.org/search?query=title%3A%28The%20Game%20Awards%202026%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/youtube-r1Jc8Ncx4hg",
+       "https://archive.org/details/youtube-9DKe5Wu3lRk",
        "https://archive.org/details/youtube-MNZlf5OiF7o"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
@@ -5442,8 +5492,8 @@
       "hits": 125,
       "url": "https://archive.org/search?query=title%3A%28Avengers%20Doomsday%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/httpsen.wikipedia.orgwikiavengers_doomsday_20261106",
-       "https://archive.org/details/az_recorder_20260730_173739"
+       "https://archive.org/details/httpsen.wikipedia.orgwikiavengers_doomsday_20261113",
+       "https://archive.org/details/httpsen.wikipedia.orgwikiavengers_doomsday_20261106"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -5673,8 +5723,8 @@
       "hits": 102,
       "url": "https://archive.org/search?query=title%3A%28Behemoth%21%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/sunken-depths-03-surging-behemoth",
-       "https://archive.org/details/twitter-1357305906346799105"
+       "https://archive.org/details/behemoth-opvs-contra-cvltvram-live-atop-the-palace-of-culture-720-p-hd",
+       "https://archive.org/details/sinema-trailer_the-giant-behemoth"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -5900,8 +5950,8 @@
       "hits": 427,
       "url": "https://commons.wikimedia.org/w/index.php?search=New%20Year%20s%20Day%20filetype%3Avideo&ns6=1",
       "examples": [
-       "https://commons.wikimedia.org/wiki/File:Northern_Lights_to_Ring_in_the_New_Year_(CIRA_2025-01-02_-_nolabels).webm",
-       "https://commons.wikimedia.org/wiki/File:Northern_Lights_to_Ring_in_the_New_Year_(CIRA_2025-01-02_-_labels).webm"
+       "https://commons.wikimedia.org/wiki/File:Northern_Lights_to_Ring_in_the_New_Year_(CIRA_2025-01-02_-_labels).webm",
+       "https://commons.wikimedia.org/wiki/File:Northern_Lights_to_Ring_in_the_New_Year_(CIRA_2025-01-02_-_nolabels).webm"
       ],
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
@@ -6496,8 +6546,8 @@
       "hits": 430,
       "url": "https://archive.org/search?query=title%3A%28Martin%20Luther%20King%20Jr.%20Day%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/2017_Martin_Luther_King_Jr_Day_Celebration_Missoula_Montana",
-       "https://archive.org/details/CSPAN_20210118_223300_Vice_President-Elect_Harris_Delivers_Remarks_on_Martin_Luther_King_Jr._Day"
+       "https://archive.org/details/cormd-The_50th_Annual_Dr_Martin_Luther_King_Jr_Day_Celebration_-_2022_Celebration_Highlights",
+       "https://archive.org/details/csf15mi-The_Global_Impact_of_Dr_Martin_Luther_King_Jr_MLK_Day_2023"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -8477,9 +8527,22 @@
  "channel_picks": {
   "go-there-instead": [
    {
-    "rank": 34,
+    "rank": 18,
+    "topic": "Here’s What’s",
+    "heat": 51.3,
+    "fit": 90,
+    "strong": [
+     "travel",
+     "travelers",
+     "visa"
+    ],
+    "angle_hint": "Travel news in 30s: what Here’s What’s means for your trip, and the smarter place or route to pick instead",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORVlkam1JRDJOa2JyV0xxcFlKZ09VampuejRjbXhxN3d2WXhwdjVvbkFXQS1OZ1U2Vm5vZDhLVWxLcE9neThOTFozVXpIRXZ4YnY1OVZLZ2ZuemJ2TWJNb2VCRlVOYTBnQmE1alhMQkFlMlpMSFdJTVBfSkQtQkNocTY4Vk9ZalRwUGNXVGlCTlRXVXhmR3luLTZseXVwdFhHbjVocjZXOHFUY3NOeEZxbHBsRWlXbkswc3hYbUY5bkhEbnpoaGJjRGhEQkZLV0dTbGhnOGlPcEdMcFpZMU5TbE1BRkdqOW5yMy1BWnNEdGFfYzNkRnZTNEpGMVRhZEh5ZGVvRkJR?oc=5"
+   },
+   {
+    "rank": 40,
     "topic": "Vito",
-    "heat": 36.9,
+    "heat": 37.1,
     "fit": 90,
     "strong": [
      "tourist",
@@ -8489,9 +8552,9 @@
     "url": "https://x.com/search?q=Vito"
    },
    {
-    "rank": 75,
+    "rank": 79,
     "topic": "Reagan National Airport",
-    "heat": 26.7,
+    "heat": 26.5,
     "fit": 90,
     "strong": [
      "airlines",
@@ -8501,9 +8564,21 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1JBQ1NyNU5ldGtkRDVpMDY4QmQtU2s0T1Q4VnJMS01IQUtIa2Qtd01BMVNaVktUY3g2Qml2bnY4WmlXdVc4YUEyMkh5ekxyZWhsVjVPbU54X3B2OUwwOFRia3pwTmNDRGRyRFExdzc5Y0lQWXNWM3ZhTjJCY1FHdEVRSmhJSUVBZlpQSHBiT290akFrTjRXWElEeWVmQQ?oc=5"
    },
    {
-    "rank": 106,
+    "rank": 116,
+    "topic": "Sadiq Khan",
+    "heat": 20.9,
+    "fit": 90,
+    "strong": [
+     "tourist",
+     "tourist tax"
+    ],
+    "angle_hint": "Skip Sadiq Khan: the less-crowded alternative to go to instead (and why now)",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1VZcGhEcF9FWUgwcTVPMkJwaXpEUVFiVDBVMEhsdXBOZUZfT2pjSWtBWEEySEpsQ1pGSVFsbURkdHJMR1c1VVB0UWJiZ2EyQVBmLU1VaHJXY3p2SmpIY3ZValJuV0JjSDNneEJYQnh1bk5fei1yUEpiLXJ6YnZ2Z0wycjZidlMwS1Nz0gGQAUFVX3lxTE5EUEhscjA3LV83T2VFUVBFdV9BUXR5eUFOeXhPUENNVFFYOWdPTE53UnljOVllNnlKZE9qaXJsOS1rTWNBU0JVbGlzdHJOMHIwWTNwbTNQOVhlN0hSMHFlZmxNOWVUX0lTVkhaZlJURkNkVXZGRldDUVFSMmUwT2Q3MzNxRWplbHlva1JmbWpsUw?oc=5"
+   },
+   {
+    "rank": 127,
     "topic": "Air India",
-    "heat": 22.4,
+    "heat": 20.3,
     "fit": 90,
     "strong": [
      "airport",
@@ -8511,28 +8586,6 @@
     ],
     "angle_hint": "Travel news in 30s: what Air India means for your trip, and the smarter place or route to pick instead",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNEIwaXdWTE1CNjFrNzdwNzJyR0lQNlZ4UFhhUnFubkhndElEaGE4aUhqQU5JRWJud0hDa2VlQ25ON1g2cFJOYjlvdm9XRWhVeUlvNkZ4WDREaDc2T3ZVQnFJemx1YnZFU2I2dGpWZUxpRV9wWGpLUXhR?oc=5"
-   },
-   {
-    "rank": 269,
-    "topic": "Thanksgiving travelers could face weather delays as over 150,000 remain without power",
-    "heat": 15.6,
-    "fit": 53,
-    "strong": [
-     "travelers"
-    ],
-    "angle_hint": "Skip X, go to Y: the travel angle on Thanksgiving travelers could face weather delays as over 150,000 remain without power",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONVg4M3E3NzRselhVaFUtak9QRWo4WHJtcDgxSW5kckJCd2t4cTNRLVNqNUdzenJxbTRTZXA4OHNMZG81ZFZ6VGtSZ3BuUHdLRFlkeFEzVmJFaEJYUnV5ejZWekVQZ1dmSk4xNTRsX1VTNDAxamhCZVUyQmtGSU80eW1BYzMtWTkyTDdhNXZjeVBkX1lOTkZKVDRkZFhQRWxfNWNycFlpdzE5RENKQzZF?oc=5"
-   },
-   {
-    "rank": 287,
-    "topic": "Anker’s 100W universal travel charger is down to $60, its lowest price yet",
-    "heat": 15.3,
-    "fit": 45,
-    "strong": [
-     "travel"
-    ],
-    "angle_hint": "Skip X, go to Y: the travel angle on Anker’s 100W universal travel charger is down to $60, its lowest price yet",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWjA4cXd3bEEtTW9XQjYxb2R3dWZVMm5feHcyTHdZbXluWk5jdUNJZ1R5ZXEtb2E1d1dEc3lCby1MWHZkRG1ibWU2LUhDYzI1ODJncHNjX25kdnI0LTRjRkx4YTNmNG5vUzZJU0hWUUwwMGZrdE1xYnlydVFsejJXTGx3dHV4aEZjUDloUkFoLUNEOFFfWmppOHh1T2czMm56?oc=5"
    }
   ],
   "intern-broke-it": [
@@ -8546,22 +8599,10 @@
      "gemini"
     ],
     "angle_hint": "Skit: the intern lets the AI handle Google... what could go wrong",
-    "url": "https://en.wikipedia.org/wiki/Google"
+    "url": "https://news.ycombinator.com/item?id=50672565"
    },
    {
-    "rank": 7,
-    "topic": "Delta",
-    "heat": 71.2,
-    "fit": 98,
-    "strong": [
-     "ai",
-     "outage"
-    ],
-    "angle_hint": "Skit: the intern pushed one tiny change and caused Delta",
-    "url": "https://en.wikivoyage.org/wiki/Pearl_River_Delta"
-   },
-   {
-    "rank": 25,
+    "rank": 27,
     "topic": "Riemann hypothesis",
     "heat": 45.6,
     "fit": 90,
@@ -8585,7 +8626,7 @@
     "url": "https://x.com/i/trending/2126763159004553628"
    },
    {
-    "rank": 181,
+    "rank": 180,
     "topic": "Jensen Huang",
     "heat": 17.9,
     "fit": 53,
@@ -8594,27 +8635,38 @@
     ],
     "angle_hint": "Skit: the intern lets the AI handle Jensen Huang... what could go wrong",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVlk1RkVxVXRmcWdHb2RrZ1p5MnQ1aDRjbjFQdzU1R2RkQ0tudVR5ell5bDRjQmhyemstbXFJanlsRXIxUl9SYXR5UGw1SXprUE1YOFV5SHhFeW9QS0NZQzVxM1Z5cmJWSExXUHFWbE4zcDBWYk1CRjdyaXJWdmdnaU1wbWJ4aEQyNWVyUUhVT3FWQQ?oc=5"
+   },
+   {
+    "rank": 195,
+    "topic": "Fact Check: Fake letter calls for Nvidia board’s resignation over Huang exit",
+    "heat": 17.5,
+    "fit": 45,
+    "strong": [
+     "nvidia"
+    ],
+    "angle_hint": "Skit: the intern lets the AI handle Fact Check: Fake letter calls for Nvidia board’s resignation over Huang exit... what could go wrong",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLVBNaVRTSjBCZVJScEswNTdkT2JUTUFPMDFqVEFDWU1uM1JwaXFUMGtDMzV1S2hiUWVFLVFKajV1cUZsLXBHT2NwRGVqTmdKWDNSU3p5bzhIRWkxSkJkdzZzcE1rMmhBbnlXbHJvQ1VaWE9UN1JSWWRjSTk4dDVmc3FlZHprQTlxd2R0YkVzTWh1U3ctTGxyR2hQTGlpTnRXcENoZXBZNmhDdw?oc=5"
    }
   ],
   "plan-not-panic": [
    {
-    "rank": 6,
-    "topic": "#California",
-    "heat": 71.5,
-    "fit": 100,
+    "rank": 4,
+    "topic": "California",
+    "heat": 85.0,
+    "fit": 90,
     "strong": [
      "flood",
      "flooding",
      "earthquake",
      "tsunami"
     ],
-    "angle_hint": "Calm 60-second checklist: what #California means for your home and the 3 things to do before it hits",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlUwT1ZBd0tveXJnaFl5LXV2cmxHenVUVE12dExHVy1iMWQ4a1BGWTUwV25wMHQtV2xHcXpsS0lSOHBRQjBsT3ExQlZSWDVqcGszZEhkTEFKMjNxZUNJeC1rRVhaWElsbTZ4eDdEbVl0Mzg4SmdNRFNrdGItMUJLVi1sRkRteUZacHh3STY1YV9DbVlFbUhmbmhwN19aSUZvSlZLR3NKM054STN0REhmOA?oc=5"
+    "angle_hint": "Calm 60-second checklist: what California means for your home and the 3 things to do before it hits",
+    "url": "https://trends.google.com/trends/explore?geo=MX&q=california"
    },
    {
-    "rank": 30,
+    "rank": 35,
     "topic": "#Earthquake",
-    "heat": 41.0,
+    "heat": 40.5,
     "fit": 45,
     "strong": [
      "earthquake"
@@ -8623,9 +8675,9 @@
     "url": "https://news.ycombinator.com/item?id=50680175"
    },
    {
-    "rank": 229,
+    "rank": 222,
     "topic": "Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds",
-    "heat": 16.6,
+    "heat": 16.7,
     "fit": 90,
     "strong": [
      "measles",
@@ -8635,7 +8687,18 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2MtOVVfTzdhZmJEcVhnalp2NndsOFQya3ZobTFEN2RIcVVjbGpoWE52MXpIMVlTdXNqaHh2TVVvTkZnOFlPUDJjNVg5c3A4a2xBRlh0WDZacm5fSngtbmM5Vk51cmNGSmx5WHoxZm5ZSzlQZS14YWlJZlRqSTF1aFZ6OENkM3NOeTAyRnliaUx0amJieGdHcWx0Rk90MHhtMC1vMVczVzA0QjBUeENFX1pOdTZuOXM?oc=5"
    },
    {
-    "rank": 241,
+    "rank": 224,
+    "topic": "Fact Check: Mass blackout warning attributed online to Britain's National Grid is fake",
+    "heat": 16.7,
+    "fit": 45,
+    "strong": [
+     "blackout"
+    ],
+    "angle_hint": "If Fact Check: Mass blackout warning attributed online to Britain's National Grid is fake happened to you tonight: the no-panic outage kit (light, heat/cool, water, phone power)",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlRlODhOb1h4YzVOcEZrb0VlWU1jUHI3VEE1VHFNMkU2WkxyRUV2OHlHdHJmUHNOQ3k0cmtrbnYta09FeEpfX0ZXaFR4QVY5SjRVaEtOdVhyLUlWenVTZzZtY2Vic3VRaWZEZzFIX1JXQVc0LWpSWGdGUFhQMzhrTXpfNFB6R2tfdGZYZTlhY2k2Rjl1VVNfVlNrbFJqTWxfeHF3eU1ZOFpJbTgzUmFiQ3pJQlZpa3Z2?oc=5"
+   },
+   {
+    "rank": 235,
     "topic": "Measles Is a Growing Risk for Adults in the United States",
     "heat": 16.3,
     "fit": 45,
@@ -8644,45 +8707,11 @@
     ],
     "angle_hint": "Measles Is a Growing Risk for Adults in the United States: what to check in your pantry/fridge today and when to actually worry",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGtaQzBHT0syWURzekZ3WkxPWEVlcXFlZXRGVXZHNGh1akRVTlA4c2dxNHlJbzNNWnBIekU5Wi1VRkhOUEhNU0lPNmRsVnE2TXJIVURzYkFWektCTk1fVXMwQmFBMmdpUXdUcndKemV5R2g4eXBRVmRzSnN6S0c3QjRVN28?oc=5"
-   },
-   {
-    "rank": 257,
-    "topic": "The perfect storm behind Congo’s deadliest Ebola outbreak",
-    "heat": 15.9,
-    "fit": 53,
-    "strong": [
-     "outbreak"
-    ],
-    "angle_hint": "The perfect storm behind Congo’s deadliest Ebola outbreak: what to check in your pantry/fridge today and when to actually worry",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTNUdFlFOFpmcERYdUpJUW9TeUZjU0VuM29ZM1Yxc2htaWV0N1o3RUYwSkp1SU5NOGwxVGM1amFOSW16TmpqaXV5ZV9vcmJlY19jX24tSUpicUNwMUkwU0RSUXNkN21OTjAtZWFKdGxLemhVcTVFM0ZYaDE0MHFGNDl5UXU5UldIZ0ZLSTdyajNZSnpZM0hFeDI3d19uX2c5MWVnU21HWEFmY0NHSHJlQdIBtgFBVV95cUxPRklkR0pyNzlaWmdjWlQ0WHRZZHRTSU5ZVHhZN0hvUzhXMktRbVhYRGJVc092bm9yV28wSGFsR2dxT2Y2am0yQ0xpZTdJZXFNSk1HbW04YnRYQ3M1TWhGV0FuUzZuM0x4Z3pyanpLMVVMdHVaanZOYTNtS2ZYc0pYZ0s3eGVqWWdwcDFLNDJWT21sd01kRDgtX05CaGdFQm1LZG9laHJVUUxudmNpa2xzY1Z1aE1iUQ?oc=5"
    }
   ],
   "silver-paradox": [
    {
-    "rank": 61,
-    "topic": "World War II",
-    "heat": 29.1,
-    "fit": 45,
-    "strong": [
-     "world war ii"
-    ],
-    "angle_hint": "Long-form doc angle: the bigger story behind World War II",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0JubW1DTGMxaE1uZzhIb2lyUjFOdmdmc3VBM2VFeTQyNGZfcWpYNVlDa1JXRENfb0dGci1fY1JOQ3M5djdPazRidXNPazdGcm0xZlc0WVNBUmVfQ2t2WnBENXBRMlVkb3p0bWxyV21BYXB6YUItUFJYRHo0a2ppYldhVDdBQkJuZ2V1OUNsZmVTS2ZjSEg5aGtMbHBmWEZsNmhrUw?oc=5"
-   },
-   {
-    "rank": 88,
-    "topic": "UFO Files",
-    "heat": 25.3,
-    "fit": 90,
-    "strong": [
-     "ufo",
-     "declassified"
-    ],
-    "angle_hint": "Documentary: what really happened with UFO Files, and what's still unresolved",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BLVM0NUkyV3pwSlZlbmphYlJBOHJTRmxZTG5NcVJfck5mMDI2cVZaUHUxRUcwNHlEMzVNdXhFMnpSTHVyNnZIQlgtUWVUeXphUjVVZDJBWFB4MW50dmxlM2NOdGJITnpsTGN4RA?oc=5"
-   },
-   {
-    "rank": 374,
+    "rank": 369,
     "topic": "'I would love to discover Attila's grave': Live Science readers weigh in on which archaeological discoveries they would want to find",
     "heat": 13.7,
     "fit": 45,
@@ -8693,7 +8722,18 @@
     "url": "https://www.livescience.com/archaeology/i-would-love-to-discover-attilas-grave-live-science-readers-weigh-in-on-which-archaeological-discoveries-they-would-want-to-find"
    },
    {
-    "rank": 437,
+    "rank": 419,
+    "topic": "What is Paranormal Date and Conspiracy Date?",
+    "heat": 12.8,
+    "fit": 45,
+    "strong": [
+     "conspiracy"
+    ],
+    "angle_hint": "The paradox of What is Paranormal Date and Conspiracy Date?: evidence, explanations, and what doesn't add up",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTDl6NXhmQWZCVUR5NDdITUJlQ3ZHNTU3X0kyRjdRNTlQeTZfVml5UEJDbVpFN0xDcnZxeEdxSE1IZkJpeWh2SkJYZ0NBeGFzYm9FbXpJZDJMa29hcmJObzZuelFpYnFVSEJLNU9UWmlRNi1PVTl5TktsZEN1S1p4Rlhub3Jza1dUQXZTT0RZazNONDdmNC1MRXhiQjJQVm5wczk3ODJ1UmZ1R1hp?oc=5"
+   },
+   {
+    "rank": 436,
     "topic": "Ancient 'supermountains' under Antarctica supercharged complex life on Earth, study claims ‪—‬ but not everyone agrees",
     "heat": 12.4,
     "fit": 45,
@@ -8704,20 +8744,31 @@
     "url": "https://www.livescience.com/planet-earth/antarctica/ancient-supermountains-under-antarctica-supercharged-complex-life-on-earth-study-claims-but-not-everyone-agrees"
    },
    {
-    "rank": 495,
+    "rank": 481,
     "topic": "The iPhone Battery Conspiracy",
-    "heat": 11.3,
+    "heat": 11.5,
     "fit": 45,
     "strong": [
      "conspiracy"
     ],
     "angle_hint": "The paradox of The iPhone Battery Conspiracy: evidence, explanations, and what doesn't add up",
     "url": "https://www.youtube.com/watch?v=grBaH7LMnEY"
+   },
+   {
+    "rank": 557,
+    "topic": "Pentagon UFO",
+    "heat": 10.7,
+    "fit": 45,
+    "strong": [
+     "ufo"
+    ],
+    "angle_hint": "The paradox of Pentagon UFO: evidence, explanations, and what doesn't add up",
+    "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
    }
   ],
   "chess-blunder-club": [
    {
-    "rank": 80,
+    "rank": 83,
     "topic": "Gukesh and Sindarov",
     "heat": 26.1,
     "fit": 90,
@@ -8733,7 +8784,7 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlF1RGhsRUJ2NEVNVHl5Q1ZOVmpJWTlWSXJXZUZiel85emxMRzloX0JSYW9ZWm5DS3Z1ektyNkNxZHlFRDZoeks1eTNDMVU2SzZPeHpac1VjZzVvZFZBNHUxU3EySWI4ZUlOUldaRWpDVXd3TVUzREktM0VLbS1xb21CSE5rbTI5TE00MnFfRFA5RnhMVWJEMC0yUF9tSUE?oc=5"
    },
    {
-    "rank": 498,
+    "rank": 497,
     "topic": "World Chess Championship",
     "heat": 11.2,
     "fit": 90,
@@ -8747,7 +8798,7 @@
     "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
    },
    {
-    "rank": 499,
+    "rank": 498,
     "topic": "Javokhir Sindarov",
     "heat": 11.2,
     "fit": 45,
@@ -8763,11 +8814,8 @@
     "heat": 11.1,
     "fit": 90,
     "strong": [
-     "chess",
      "magnus carlsen",
-     "carlsen",
-     "firouzja",
-     "total chess"
+     "carlsen"
     ],
     "angle_hint": "Chess blunder angle on Magnus Carlsen (EN + PT versions; PT does better)",
     "url": "https://en.wikipedia.org/wiki/Magnus_Carlsen"
@@ -8786,23 +8834,47 @@
   ],
   "military-unclassified": [
    {
-    "rank": 88,
-    "topic": "UFO Files",
-    "heat": 25.3,
+    "rank": 9,
+    "topic": "Air Force",
+    "heat": 63.3,
     "fit": 100,
     "strong": [
-     "military",
-     "pentagon",
+     "uap",
      "ufo",
-     "unidentified aerial",
-     "pentagon ufo",
-     "declassified"
+     "stealth bomber",
+     "b-21",
+     "us air force",
+     "u.s. air force"
     ],
-    "angle_hint": "Declassified files on UFO Files: what the Pentagon, Navy, or CIA actually released, and what is still withheld",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BLVM0NUkyV3pwSlZlbmphYlJBOHJTRmxZTG5NcVJfck5mMDI2cVZaUHUxRUcwNHlEMzVNdXhFMnpSTHVyNnZIQlgtUWVUeXphUjVVZDJBWFB4MW50dmxlM2NOdGJITnpsTGN4RA?oc=5"
+    "angle_hint": "Declassified files on Air Force: what the Pentagon, Navy, or CIA actually released, and what is still withheld",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXFOcWQyc1dkZHZHeDd3WHh3TlFkRlc4RjFCdnhfUU8xM2FGR21wcGcwbTRza0F4ZF9PVHhsc3hFa0lMc3FoWlIzY0EzcHlacUEtWVFHcGFnUUJNOFMxb0xSV09ZSnJIdFdYMEdLN2ZQT1lMNXV2d2M0X1VfanFGNF8tSnJtVmRqOFdxUVhBNVg3MFFndlNmWkhmZkM?oc=5"
    },
    {
-    "rank": 335,
+    "rank": 92,
+    "topic": "Middle East",
+    "heat": 25.3,
+    "fit": 90,
+    "strong": [
+     "military",
+     "uap"
+    ],
+    "angle_hint": "Declassified files on Middle East: what the Pentagon, Navy, or CIA actually released, and what is still withheld",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdEYtbXMyTFk3Q0h2RXZVWU9adFd3UTFRYVIwTmN6SzF6ZVVCeDZ1QkNqVWNfdkdYRlN2T2V6NlhJcExtWlM3NHBhMF9EUmd1VzRoVlhyc0ZUUzRMMlZUY0xiQ001OGJzRm9xajNRVUE1OUNsNktkWUhUNXMyb1hqakVaT25lNll4ZkhUS3NybFgwd1doRm9RbHU5dUVmdzNVbERwaGVuVTZ4UDk3dE9iMmtKaUJGdXpUa1c5ZG90QXN1WWFyN2dTTWRHNllhUnM1NkZwTmlWc3UzY2h5elBPOWFXeWRuWW15N3dQamVlUlJqRUhHYVNZSmtyaw?oc=5"
+   },
+   {
+    "rank": 123,
+    "topic": "Pentagon Releases Eighth Batch",
+    "heat": 20.4,
+    "fit": 98,
+    "strong": [
+     "pentagon",
+     "ufo"
+    ],
+    "angle_hint": "Declassified files on Pentagon Releases Eighth Batch: what the Pentagon, Navy, or CIA actually released, and what is still withheld",
+    "url": "https://x.com/i/trending/2126679676907082129"
+   },
+   {
+    "rank": 326,
     "topic": "DARPA is assessing Microsoft's controversial quantum computing technology. What will happen if the Majorana 2 platform is vindicated?",
     "heat": 14.5,
     "fit": 45,
@@ -8813,7 +8885,7 @@
     "url": "https://www.livescience.com/technology/quantum/darpa-is-assessing-microsofts-controversial-quantum-computing-technology-what-will-happen-if-the-majorana-2-platform-is-vindicated"
    },
    {
-    "rank": 511,
+    "rank": 510,
     "topic": "Lockheed Martin F-35 Lightning II",
     "heat": 11.2,
     "fit": 90,
@@ -8823,29 +8895,6 @@
     ],
     "angle_hint": "Military engineering explainer: how Lockheed Martin F-35 Lightning II works, and the part that was classified until recently",
     "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
-   },
-   {
-    "rank": 520,
-    "topic": "Lockheed SR-71 Blackbird",
-    "heat": 11.1,
-    "fit": 45,
-    "strong": [
-     "sr-71"
-    ],
-    "angle_hint": "Military engineering explainer: how Lockheed SR-71 Blackbird works, and the part that was classified until recently",
-    "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
-   },
-   {
-    "rank": 521,
-    "topic": "United States Navy SEALs",
-    "heat": 11.1,
-    "fit": 98,
-    "strong": [
-     "navy seals",
-     "united states navy"
-    ],
-    "angle_hint": "The declassified story of United States Navy SEALs: what was acknowledged, and what stayed secret",
-    "url": "https://en.wikipedia.org/wiki/United_States_Navy_SEALs"
    }
   ]
  },
@@ -9206,8 +9255,8 @@
     "metric": "gnews_xadrez_pt #3, World Chess"
    },
    {
-    "title": "World Championship: Game 4 ends in a draw",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91SUFvWGlZU1liUm50RzlNSWVQak5nSFB4Sm1xVm1FTXZnZUlhSUg5WUo3Vl9HVENqTkowMGQtR19OZXh0VWFfdnh0em9iVGM0bUotNkNUYjNtazJ0VXB1dFhFeG9uRkYwVVE?oc=5",
+    "title": "London Chess Classic: Aronian defeats Adams, becomes sole leader",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RT21MUDk1Tm40RW1sOEtHZEtnV0wyNnV0QWM4dEVtTUotaEJPX3ZCd0RtVDUtN09ucnJCbHFlSU5IT0xTaU9EWF9sNjF6aFQzdHFtSlZpNTJJUF9TLWI5TzJRajIxQTRw?oc=5",
     "feed": "gnews_chess_en",
     "lang": "en",
     "published": null,
@@ -9400,6 +9449,14 @@
     "metric": "gnews_weapons_tech #1, Breaking Defense"
    },
    {
+    "title": "Pentagon UAP files part 8: Radar track analysis and more",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
+    "feed": "gnews_uap",
+    "lang": "en",
+    "published": null,
+    "metric": "gnews_uap #1, EarthSky"
+   },
+   {
     "title": "3rd Special Forces Group validates command and control systems during XVIII Airborne Corps Warfighter Exercise",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSFkwb0NxRE5jVmctMDZMYzJwRWxYLU5FV2I2V0ZwbDBrVVJYWUphREdza2dIQTlVSDF5enpIU3czSFlBcHB6TUl5dkg3eXBTanc3TEJQZFZPOFFBSGVBTW1tX09MVTFXVlNwM2ZIcWxhYThyUEZsTi1qU3RMVVlFTnE2NVEtMzU1SkdxdGJJWUtuNUV4czhzeTRXNlV0bFJNazFlUC1TSlp2YUpEMVlrZUtvTTdnTlY5WURZa2J0MkJYYWtJbHBiNUFXOG9pUjdzdnRxbGVnVFpuV0JxOC000gHkAUFVX3lxTE1VSDV5OTlMaHUtMmRCdkFMdVY5T1lkU0Rxc2EwaXhHUzdTeWxabVRMSmVIMjBBdHVjVGh4ZzFJZFF4QzRhNXROT09Wb2F4RDN2OHBwWnVCbDlkM1dlOUt2LVlobDlGbTEtTGI2aFg3WGdIT3lxekpPMFNRSUYtVjRhZnBMcmhZcEtRcW5uUzJzMzktLWlHUGpndG9HY3Rvc2dkWkRuZ01PX2ZIOC1Eb2dpdWI5ZEt4cFJURVlTUWpYLUFzWW5ENjhldFBPYzQyZDI4cTRNMnlrWkpxelc1RWx3Z19jRg?oc=5",
     "feed": "gnews_sof",
@@ -9416,6 +9473,22 @@
     "metric": "gnews_weapons_tech #2, Al Jazeera"
    },
    {
+    "title": "CIA, ODNI unclassified intelligence system hacked",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVER3d3hQMTJPOGhRMkRKQlpQS0xscExJXzR3WU9ZTEpabG1zLVRRSUMtTEdCalMxUmhZNlFha04xaGlMald2ZVM3LVp1bk1ieWpzaHZvaGctbndNZnFRTlFlYW5vNDU2RzlQQV9VQ1BVZjFtY2dGVXZ0VXVkdmQyR0FRSE9SMjVhUkpHQmlOYUI0aFdxUG5GSFJEdmoyTjVVYTNvZw?oc=5",
+    "feed": "gnews_declassified",
+    "lang": "en",
+    "published": null,
+    "metric": "gnews_declassified #1, Nextgov/FCW"
+   },
+   {
+    "title": "Secret Pentagon UFO hunt drew blueprints for hidden Nevada bunker to store ‘exotic’ materials",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNXNLNWFEMVZEY2JmMGk3bUhDcThxbW95Y0tGLVlaZU9sMlREdEJrcmNaTmdOclhpcFJ0RGlwbkZxWXlpajJLbjFBcUFraGFVZG8tYkdGR2Q0SHlmTHVFYTN0Qy1XQlVpalVCQ2pRZmg0QkU5SmVNREJfSURaTGtZbml2TzdiVWZrU0hFMkdvSnNEM2laYzA2aHdycmdLdlJOR1hUSEFVVUs4Q000WWROVtIBtgFBVV95cUxQb2wweUdfUHFhc1VRY2xwUjhYLXVUN3VYdUpKdUdjMjJxeDB1RThvWjJEaC1YMzVDNXU5aFlienFpUkV3MzEzYzNhNzNTM0FhbGRzMWZKa3FRd2ZlNGxsQXExeEQ0aXgycGlpbWJDTHQ0dFBFcHFWNHBEeE1VVUdyekZBRjBIalVKZjk4aVk3dWZuYlZvZVFiZmpsNXhsZ2xsUURKOFFDckRVb0dvQ0txTkY4aGZBZw?oc=5",
+    "feed": "gnews_uap",
+    "lang": "en",
+    "published": null,
+    "metric": "gnews_uap #2, Fox News"
+   },
+   {
     "title": "W. Va. special operations sustainment unit strengthens readiness through partnership with active-duty sponsor",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOTBFOS16bkNmMklvaFJOWWRpVnY4bXhZLV81TGFhd3RzSWNoeVR2YWVwNHVFTERJZGMxSHVhNTRoTnFMRDZueGpQOGxGUEs0dUZGdjNkSk1hRGpOLTNDWVlxWkk0LWdPLUtPYWQ1emwzeXE3REpKZnpVUlplRDVKVnVRS0IxQ3hYWWRuWUw1MGRjdDJqZURWY1ZmZzdhSVdSaFVCWjY2NFVRSVAybXBZeldwN1U0Xy1kWWJFQ1NHcXpCbXAzNGZCaWJBSGxJTER5Y2djWGl4MUFacXZP?oc=5",
     "feed": "gnews_sof",
@@ -9430,30 +9503,6 @@
     "lang": "en",
     "published": null,
     "metric": "gnews_weapons_tech #3, Defense News"
-   },
-   {
-    "title": "Which World War II naval units were predecessors of the U.S. Navy SEALs?",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0JubW1DTGMxaE1uZzhIb2lyUjFOdmdmc3VBM2VFeTQyNGZfcWpYNVlDa1JXRENfb0dGci1fY1JOQ3M5djdPazRidXNPazdGcm0xZlc0WVNBUmVfQ2t2WnBENXBRMlVkb3p0bWxyV21BYXB6YUItUFJYRHo0a2ppYldhVDdBQkJuZ2V1OUNsZmVTS2ZjSEg5aGtMbHBmWEZsNmhrUw?oc=5",
-    "feed": "gnews_sof",
-    "lang": "en",
-    "published": null,
-    "metric": "gnews_sof #4, Britannica"
-   },
-   {
-    "title": "Northrop Grumman B-21 Raider completes first weapons release test",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnJwNGJTOWhvb01oT3VSTVdRZTJwaEpsUlVmLVgzN0lJbzdfS2Vod3RvWTZRVjRuUnp5cVc1RV9sdktINWY2RDBWQW1FNHBjMEhXTXFwQUpyY1p6QW9LZlFRNjU3ZkxUX1liZkk3anJRNG5FcXJnbE55TnEyQkdadmVIbDNKUmVqbDYxak1ZU2cwRFc2cERVajliQjUxaTFOcTlOV1REUW1nQnRKMndfaFo5UTlpSHdVYXRmMmh3?oc=5",
-    "feed": "gnews_weapons_tech",
-    "lang": "en",
-    "published": null,
-    "metric": "gnews_weapons_tech #4, Aerospace Testing International"
-   },
-   {
-    "title": "U.S., U.K. special operations forces strengthen interoperability during deep-area operations exercise",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV1JCUVVaU05obHVaQlQtdzRTZUl3dENWN2lNYmNxSFVBMS1qTTM0VWZBTGFCZi1RQl9pamkyU1Q2ckRxbWl2X1c4OUFNRG4wbk5seFRhT3ZDNnhsUnBlOTJUd0tBZy1LMXlPcUI4ZHFVakxDYTJVbk5PWjVQajVwb0Y2SGdpQkVFM21fRDVzblhZWWM4bDktM3AwZ2I0cHpVOUx1VjhqOEEzNVUxaW9KeHYyMHJYU3dGYlY0eDRJa3pfTjdZdWkxWUpscTV4b3BXM0E?oc=5",
-    "feed": "gnews_sof",
-    "lang": "en",
-    "published": null,
-    "metric": "gnews_sof #5, DVIDS"
    }
   ]
  },
@@ -9942,7 +9991,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2026-11-28T14:05:09+00:00",
-   "metric": "spaceflight_news #3, 9h old, Spaceflight Now",
+   "metric": "spaceflight_news #3, 10h old, Spaceflight Now",
    "group": "space"
   },
   {
@@ -10014,7 +10063,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2026-11-28T06:00:22+00:00",
-   "metric": "spaceflight_news #5, 17h old, European Spaceflight",
+   "metric": "spaceflight_news #5, 18h old, European Spaceflight",
    "group": "space"
   },
   {
@@ -10104,7 +10153,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2026-11-27T14:52:40+00:00",
-   "metric": "spaceflight_news #9, 32h old, NASASpaceflight",
+   "metric": "spaceflight_news #9, 33h old, NASASpaceflight",
    "group": "space"
   },
   {
@@ -10203,7 +10252,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2026-11-26T17:53:00+00:00",
-   "metric": "spaceflight_news #15, 53h old, SpaceNews",
+   "metric": "spaceflight_news #15, 54h old, SpaceNews",
    "group": "space"
   },
   {
@@ -10293,7 +10342,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2026-11-25T18:51:13+00:00",
-   "metric": "spaceflight_news #22, 76h old, European Spaceflight",
+   "metric": "spaceflight_news #22, 77h old, European Spaceflight",
    "group": "space"
   },
   {
