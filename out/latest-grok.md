@@ -1,166 +1,166 @@
-# X trends + cross-source radar: 2026-11-30 03:09 AM ET
+# X trends + cross-source radar: 2026-11-30 06:24 AM ET
 
-Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status: ok - snapshot captured 2026-11-29T23:24:20+00:00 (9h ago)
+Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status: ok - snapshot captured 2026-11-30T11:24:04+00:00 (0h ago)
 
 ## X trends: US
 
-1. [Mac Jones](https://x.com/search?q=Mac%20Jones)
-2. [#akofocus](https://x.com/search?q=%23akofocus)
-3. [Ravens](https://x.com/search?q=Ravens)
-4. [Josh Johnson](https://x.com/search?q=Josh%20Johnson)
-5. [Spain](https://x.com/search?q=Spain)
-6. [Giants](https://x.com/search?q=Giants)
-7. [Blough](https://x.com/search?q=Blough)
-8. [Arraez](https://x.com/search?q=Arraez)
-9. [Colts](https://x.com/search?q=Colts)
-10. [Seahawks](https://x.com/search?q=Seahawks)
-11. [Lenoir](https://x.com/search?q=Lenoir)
-12. [Cardinals](https://x.com/search?q=Cardinals)
-13. [España](https://x.com/search?q=Espa%C3%B1a)
-14. [Penix](https://x.com/search?q=Penix)
-15. [Purdy](https://x.com/search?q=Purdy)
-16. [Texans](https://x.com/search?q=Texans)
-17. [Darnold](https://x.com/search?q=Darnold)
-18. [#FTTB](https://x.com/search?q=%23FTTB)
-19. [Kellen Moore](https://x.com/search?q=Kellen%20Moore)
-20. [Falcons](https://x.com/search?q=Falcons)
-21. [#SEAvsSF](https://x.com/search?q=%23SEAvsSF)
-22. [Tommy DeVito](https://x.com/search?q=Tommy%20DeVito)
-23. [Xavier Gipson](https://x.com/search?q=Xavier%20Gipson)
-24. [Pedro Sánchez](https://x.com/search?q=Pedro%20S%C3%A1nchez)
-25. [Saints](https://x.com/search?q=Saints)
+1. [Good Monday](https://x.com/search?q=Good%20Monday)
+2. [Spain](https://x.com/search?q=Spain)
+3. [Watson](https://x.com/search?q=Watson)
+4. [Browns](https://x.com/search?q=Browns)
+5. [Raiders](https://x.com/search?q=Raiders)
+6. [#CyberMonday](https://x.com/search?q=%23CyberMonday)
+7. [Mendoza](https://x.com/search?q=Mendoza)
+8. [Shedeur](https://x.com/search?q=Shedeur)
+9. [#TheGildedAge](https://x.com/search?q=%23TheGildedAge)
+10. [Padres](https://x.com/search?q=Padres)
+11. [Trent](https://x.com/search?q=Trent)
+12. [Pedro Sánchez](https://x.com/search?q=Pedro%20S%C3%A1nchez)
+13. [Gizelle](https://x.com/search?q=Gizelle)
+14. [Franco](https://x.com/search?q=Franco)
+15. [#DawgPound](https://x.com/search?q=%23DawgPound)
+16. [#RHOP](https://x.com/search?q=%23RHOP)
+17. [Emmanwori](https://x.com/search?q=Emmanwori)
+18. [Chivas](https://x.com/search?q=Chivas)
+19. [Spaniards](https://x.com/search?q=Spaniards)
+20. [Aleutian Islands](https://x.com/search?q=Aleutian%20Islands)
+21. [RSA-2048](https://x.com/search?q=RSA-2048)
+22. [Deebo](https://x.com/search?q=Deebo)
+23. [Ben Stiller](https://x.com/search?q=Ben%20Stiller)
+24. [Monken](https://x.com/search?q=Monken)
+25. [#BaddiesUSAChapter3](https://x.com/search?q=%23BaddiesUSAChapter3)
 
 ## X trends: Worldwide
 
-1. [España](https://x.com/search?q=Espa%C3%B1a)
-2. [Corinthians](https://x.com/search?q=Corinthians)
-3. [Pedro Sánchez](https://x.com/search?q=Pedro%20S%C3%A1nchez)
-4. [PSOE](https://x.com/search?q=PSOE)
-5. [#Elecciones29N](https://x.com/search?q=%23Elecciones29N)
-6. [Spain](https://x.com/search?q=Spain)
-7. [Mac Jones](https://x.com/search?q=Mac%20Jones)
-8. [Arsenal](https://x.com/search?q=Arsenal)
-9. [#akofocus](https://x.com/search?q=%23akofocus)
-10. [Ravens](https://x.com/search?q=Ravens)
-11. [Balbuena](https://x.com/search?q=Balbuena)
-12. [GOT7](https://x.com/search?q=GOT7)
-13. [Giants](https://x.com/search?q=Giants)
-14. [gremio](https://x.com/search?q=gremio)
-15. [Bragantino](https://x.com/search?q=Bragantino)
-16. [Irene Montero](https://x.com/search?q=Irene%20Montero)
-17. [PP y Vox](https://x.com/search?q=PP%20y%20Vox)
-18. [Cuba](https://x.com/search?q=Cuba)
-19. [Josh Johnson](https://x.com/search?q=Josh%20Johnson)
-20. [#MarkTuan](https://x.com/search?q=%23MarkTuan)
-21. [Marruecos](https://x.com/search?q=Marruecos)
-22. [Colts](https://x.com/search?q=Colts)
-23. [Palestina](https://x.com/search?q=Palestina)
-24. [Arraez](https://x.com/search?q=Arraez)
-25. [Seahawks](https://x.com/search?q=Seahawks)
+1. [#EBiDANフェス](https://x.com/search?q=%23EBiDAN%E3%83%95%E3%82%A7%E3%82%B9)
+2. [#CDTVライブライブ](https://x.com/search?q=%23CDTV%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%82%A4%E3%83%96)
+3. [#アイスLOVEだね](https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%82%B9LOVE%E3%81%A0%E3%81%AD)
+4. [#今世紀最大のキミは都市伝説](https://x.com/search?q=%23%E4%BB%8A%E4%B8%96%E7%B4%80%E6%9C%80%E5%A4%A7%E3%81%AE%E3%82%AD%E3%83%9F%E3%81%AF%E9%83%BD%E5%B8%82%E4%BC%9D%E8%AA%AC)
+5. [#今月描いた絵を晒そう](https://x.com/search?q=%23%E4%BB%8A%E6%9C%88%E6%8F%8F%E3%81%84%E3%81%9F%E7%B5%B5%E3%82%92%E6%99%92%E3%81%9D%E3%81%86)
+6. [DUSTBIA BDNLT TEASER OUT](https://x.com/search?q=DUSTBIA%20BDNLT%20TEASER%20OUT)
+7. [ガチ夢中](https://x.com/search?q=%E3%82%AC%E3%83%81%E5%A4%A2%E4%B8%AD)
+8. [ラブリーズン1位](https://x.com/search?q=%E3%83%A9%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%B31%E4%BD%8D)
+9. [ICEx](https://x.com/search?q=ICEx)
+10. [千葉LOOK](https://x.com/search?q=%E5%8D%83%E8%91%89LOOK)
+11. [悪口ガチャ](https://x.com/search?q=%E6%82%AA%E5%8F%A3%E3%82%AC%E3%83%81%E3%83%A3)
+12. [自己紹介タイム](https://x.com/search?q=%E8%87%AA%E5%B7%B1%E7%B4%B9%E4%BB%8B%E3%82%BF%E3%82%A4%E3%83%A0)
+13. [YOURTUBER Q13](https://x.com/search?q=YOURTUBER%20Q13)
+14. [PRETEND MV TEASER](https://x.com/search?q=PRETEND%20MV%20TEASER)
+15. [Concealer](https://x.com/search?q=Concealer)
+16. [スウィングさん](https://x.com/search?q=%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%95%E3%82%93)
+17. [エバース](https://x.com/search?q=%E3%82%A8%E3%83%90%E3%83%BC%E3%82%B9)
+18. [Ekrem İmamoğlu](https://x.com/search?q=Ekrem%20%C4%B0mamo%C4%9Flu)
+19. [がしゅー](https://x.com/search?q=%E3%81%8C%E3%81%97%E3%82%85%E3%83%BC)
+20. [スタンドマイク](https://x.com/search?q=%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%83%9E%E3%82%A4%E3%82%AF)
+21. [PSOE](https://x.com/search?q=PSOE)
+22. [私のスーツケース](https://x.com/search?q=%E7%A7%81%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%84%E3%82%B1%E3%83%BC%E3%82%B9)
+23. [げんじぶ1位](https://x.com/search?q=%E3%81%92%E3%82%93%E3%81%98%E3%81%B61%E4%BD%8D)
+24. [大宮マルイ](https://x.com/search?q=%E5%A4%A7%E5%AE%AE%E3%83%9E%E3%83%AB%E3%82%A4)
+25. [エビライ](https://x.com/search?q=%E3%82%A8%E3%83%93%E3%83%A9%E3%82%A4)
 
 ## X trends: MX
 
 1. [España](https://x.com/search?q=Espa%C3%B1a)
-2. [#CocaColaFlowFest](https://x.com/search?q=%23CocaColaFlowFest)
-3. [AARON X COCA COLA](https://x.com/search?q=AARON%20X%20COCA%20COLA)
-4. [Pedro Sánchez](https://x.com/search?q=Pedro%20S%C3%A1nchez)
-5. [#RegresaJardine](https://x.com/search?q=%23RegresaJardine)
-6. [Alberto Núñez Feijóo](https://x.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o)
-7. [Partido Popular](https://x.com/search?q=Partido%20Popular)
-8. [PP y Vox](https://x.com/search?q=PP%20y%20Vox)
-9. [PSOE](https://x.com/search?q=PSOE)
-10. [GOT7](https://x.com/search?q=GOT7)
-11. [Cuba](https://x.com/search?q=Cuba)
-12. [Irene Montero](https://x.com/search?q=Irene%20Montero)
-13. [Mark](https://x.com/search?q=Mark)
-14. [Marruecos](https://x.com/search?q=Marruecos)
-15. [Palestina](https://x.com/search?q=Palestina)
-16. [Mercurials](https://x.com/search?q=Mercurials)
-17. [El PP](https://x.com/search?q=El%20PP)
-18. [Mac Jones](https://x.com/search?q=Mac%20Jones)
-19. [#EleccionesGenerales29N](https://x.com/search?q=%23EleccionesGenerales29N)
-20. [Nicaragua](https://x.com/search?q=Nicaragua)
-21. [Vivienda](https://x.com/search?q=Vivienda)
-22. [#Seahawks](https://x.com/search?q=%23Seahawks)
-23. [Festival](https://x.com/search?q=Festival)
-24. [Corea del Norte](https://x.com/search?q=Corea%20del%20Norte)
-25. [Lula](https://x.com/search?q=Lula)
+2. [Chivas](https://x.com/search?q=Chivas)
+3. [Chivas](https://x.com/search?q=Chivas)
+4. [#EliminaciónVIP](https://x.com/search?q=%23Eliminaci%C3%B3nVIP)
+5. [Romo](https://x.com/search?q=Romo)
+6. [Pedro Sánchez](https://x.com/search?q=Pedro%20S%C3%A1nchez)
+7. [América](https://x.com/search?q=Am%C3%A9rica)
+8. [Almada](https://x.com/search?q=Almada)
+9. [#cocacolaflowfest](https://x.com/search?q=%23cocacolaflowfest)
+10. [Piovi](https://x.com/search?q=Piovi)
+11. [PSOE](https://x.com/search?q=PSOE)
+12. [#CelesteOEsmeralda](https://x.com/search?q=%23CelesteOEsmeralda)
+13. [AARON X COCA COLA](https://x.com/search?q=AARON%20X%20COCA%20COLA)
+14. [Milito](https://x.com/search?q=Milito)
+15. [Camberos](https://x.com/search?q=Camberos)
+16. [Sandoval](https://x.com/search?q=Sandoval)
+17. [Alberto Núñez Feijóo](https://x.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o)
+18. [xcry x coca zero ff](https://x.com/search?q=xcry%20x%20coca%20zero%20ff)
+19. [Nestlé](https://x.com/search?q=Nestl%C3%A9)
+20. [Partido Popular](https://x.com/search?q=Partido%20Popular)
+21. [#RegresaJardine](https://x.com/search?q=%23RegresaJardine)
+22. [PP y Vox](https://x.com/search?q=PP%20y%20Vox)
+23. [Kali Uchis](https://x.com/search?q=Kali%20Uchis)
+24. [Afganistán](https://x.com/search?q=Afganist%C3%A1n)
+25. [SEPÚLVEDA](https://x.com/search?q=SEP%C3%9ALVEDA)
 
 ## X trends: GB
 
-1. [Spain](https://x.com/search?q=Spain)
-2. [Arsenal](https://x.com/search?q=Arsenal)
-3. [#ImACelebity](https://x.com/search?q=%23ImACelebity)
-4. [Man City](https://x.com/search?q=Man%20City)
-5. [Gyokeres](https://x.com/search?q=Gyokeres)
-6. [#ARSMCI](https://x.com/search?q=%23ARSMCI)
-7. [PGMOL](https://x.com/search?q=PGMOL)
-8. [Darren England](https://x.com/search?q=Darren%20England)
-9. [Schindler](https://x.com/search?q=Schindler)
-10. [Gabriel](https://x.com/search?q=Gabriel)
-11. [Sanchez](https://x.com/search?q=Sanchez)
-12. [Donnarumma](https://x.com/search?q=Donnarumma)
-13. [People's Party](https://x.com/search?q=People%27s%20Party)
-14. [Timber](https://x.com/search?q=Timber)
-15. [Sharky](https://x.com/search?q=Sharky)
-16. [Howard Webb](https://x.com/search?q=Howard%20Webb)
-17. [Franco](https://x.com/search?q=Franco)
-18. [Doets](https://x.com/search?q=Doets)
-19. [Manchester City](https://x.com/search?q=Manchester%20City)
-20. [#thewitchfarm](https://x.com/search?q=%23thewitchfarm)
-21. [#MOTD](https://x.com/search?q=%23MOTD)
-22. [Ceuta](https://x.com/search?q=Ceuta)
-23. [Dowman](https://x.com/search?q=Dowman)
-24. [Merino](https://x.com/search?q=Merino)
-25. [Havertz](https://x.com/search?q=Havertz)
+1. [Arsenal](https://x.com/search?q=Arsenal)
+2. [Spain](https://x.com/search?q=Spain)
+3. [#ARSMCI](https://x.com/search?q=%23ARSMCI)
+4. [St Andrew](https://x.com/search?q=St%20Andrew)
+5. [Merino](https://x.com/search?q=Merino)
+6. [The BBC](https://x.com/search?q=The%20BBC)
+7. [Frimpong](https://x.com/search?q=Frimpong)
+8. [Donnarumma](https://x.com/search?q=Donnarumma)
+9. [Gyokeres](https://x.com/search?q=Gyokeres)
+10. [Man City](https://x.com/search?q=Man%20City)
+11. [Timber](https://x.com/search?q=Timber)
+12. [Darren England](https://x.com/search?q=Darren%20England)
+13. [#popmaster](https://x.com/search?q=%23popmaster)
+14. [Gabriel](https://x.com/search?q=Gabriel)
+15. [Enzo](https://x.com/search?q=Enzo)
+16. [PGMOL](https://x.com/search?q=PGMOL)
+17. [Sanchez](https://x.com/search?q=Sanchez)
+18. [Cyber Monday](https://x.com/search?q=Cyber%20Monday)
+19. [Bruno G](https://x.com/search?q=Bruno%20G)
+20. [Arteta](https://x.com/search?q=Arteta)
+21. [Rice](https://x.com/search?q=Rice)
+22. [#EVELIV](https://x.com/search?q=%23EVELIV)
+23. [ECHR](https://x.com/search?q=ECHR)
+24. [Everton](https://x.com/search?q=Everton)
+25. [Gary Neville](https://x.com/search?q=Gary%20Neville)
 
 ## X news stories
 
-- [U.S. Loses Measles Elimination Status After 6,000+ Cases in 2026](https://x.com/i/trending/2127177906397004112): From just 285 cases in 2024 to over 6,000 this year, measles has roared back in the U.S., ending its elimination status after more than two decades.
-- [Americans Defend Free Refills, Smiles, and Powerful Blenders in Online Exchange](https://x.com/i/trending/2127081405255737812): A user's candid nod to America's casual smiles and mighty blenders kicked off a lively back-and-forth on everyday perks that Europeans often question.
-- [Debate Revives Over Universal Healthcare in U.S. with Canada Wait Times](https://x.com/i/trending/2127128879009591630): A post calling American resistance to universal healthcare 'fucking WILD' kicked off raw exchanges about costs, misconceptions, and real struggles abroad.
 - [Billionaires Surge Worldwide with U.S. and China Leading by 2025](https://x.com/i/trending/2127117342031200615): Back in 1997, the U.S. had just 54 billionaires while most countries had one or none. Fast-forward to 2025, and the landscape looks wildly different.
 - [Billionaire Count Explodes from 1997 to 2025 Led by US and China](https://x.com/i/trending/2127134881813766234): Back in 1997, the US had 54 billionaires while China counted just 4. Fast-forward to 2025, and those numbers have skyrocketed to 976 and 840, reshaping the global wealth map.
-- [Map Ranks U.S. States as Cutting Boards by Shape](https://x.com/i/trending/2126735568889680211): Imagine slicing veggies on a Wyoming-shaped board—neat and rectangular. But try that with Michigan's peninsulas, and things get tricky.
+- [Debate Over U.S. Midterm Blue Wave Amid Global Rightward Shifts](https://x.com/i/trending/2127275248034734170): Democrats claimed historic House and Senate majorities after the 2026 midterms, flipping red states and prompting puzzled questions about America bucking a global rightward trend.
+- [Debate Revives Over U.S. as Christian Nation](https://x.com/i/trending/2127134885047632212): A bold claim that America belongs only to Christians has people pulling out old treaties and letters to set the record straight.
+- [Americans Defend Free Refills, Smiles, and Powerful Blenders in Online Exchange](https://x.com/i/trending/2127081405255737812): A user's candid nod to America's casual smiles and mighty blenders kicked off a lively back-and-forth on everyday perks that Europeans often question.
+- [Prison Cells Worldwide Reveal Stark Global Differences](https://x.com/i/trending/2127253818643493148): One post lined up photos of cells from Brazil to Germany, showing a packed, sweaty room next to a sunny space with plants and a desk that looks like home.
+- [One in 11 U.S. Adults a Millionaire? Data Sparks Wealth Talk](https://x.com/i/trending/2127275246495383609): A stat claiming one in 11 American adults is a millionaire lit up conversations mixing hard numbers with real-life skepticism.
 - [Senator El-Sayed Faces Backlash Over 2019 Thanksgiving Reparations Post](https://x.com/i/trending/2127097447625142765): Michigan's new Senator Abdul El-Sayed celebrated his victory, only for a 2019 post criticizing Thanksgiving and calling for Indigenous reparations to resurface and draw sharp reactions.
+- [Debate Over Fresh Food Access in U.S. Supermarkets](https://x.com/i/trending/2127333379074875545): One post claimed healthy eating is tough in America due to reliance on processed foods, but photos of overflowing produce aisles quickly pushed back.
 - [Americans Laugh Off 'Yank' and 'Yankee' as Mild Insults from Abroad](https://x.com/i/trending/2127099911972028729): When foreigners toss out 'Yank' or 'Yankee' as a jab, many Americans just chuckle and fire back with history lessons or quick wit.
-- [Joe Rogan Criticizes Education for Linking American Flag to Oppression](https://x.com/i/trending/2126497359118909457): Joe Rogan paused during his podcast with Jocko Willink, stunned by how college grads now see the American flag as a symbol of oppression.
+- [90 Day Fiancé Clip Revives US-Europe Utensil Debate](https://x.com/i/trending/2127203115707605076): An American woman at her French partner's family dinner switches her fork to her right hand, drawing raised eyebrows across the ocean.
 - [Canadian Report Reveals 29,468 Waiting List Deaths Amid Rights Debate](https://x.com/i/trending/2126934885545697438): Families grieve as thousands die waiting for care in Canada, fueling fresh questions on whether healthcare truly counts as a human right.
+- [Utah's Mountain Suburbs Spark Online Divide](https://x.com/i/trending/2126495221789999112): Picture rows of identical homes nestled under towering, snow-capped peaks. One post captured this Utah scene perfectly, prompting reactions from awe to horror.
 - [Biafrans Mark Two-Year Independence Anniversary Worldwide](https://x.com/i/trending/2126554876448522683): Dancers in red and gold swirled under Biafran flags, as supporters gathered from Finland to Israel, celebrating a milestone with speeches and shared meals.
-- [Most Americans Reject AI World Without Work](https://x.com/i/trending/2127131782260941076): Imagine a future where AI handles all the work—yet 65% of Americans say they'd rather not live there. A new poll uncovers why work still matters deeply to people.
-- [Why Americans Cross to Mexico Easily While Mexicans Face U.S. Visa Hurdles](https://x.com/i/trending/2127166719865266491): A Mexican user vented frustration over the one-sided border rules: Americans pop over for tacos in Tijuana, but Mexicans endure months-long U.S. visa waits with no guarantees.
-- [Trump's New Law Ends Medicare for 300,000 Lawfully Present Noncitizens Unless They Prove Status](https://x.com/i/trending/2127163915746357688): Roughly 300,000 refugees, asylees, and others who worked and paid taxes in the U.S. for years now face losing Medicare coverage next February.
-- [U.S. Loses Measles Elimination Status After 26 Years Amid 5,400 Cases](https://x.com/i/trending/2126836924975403202): Parents are sharing raw fears as measles claims 10 lives and spreads to vulnerable babies too young for shots. After 26 years without it, the disease is back in force.
-- [Debate Heats Up on Reagan-Era Trickle-Down Wealth Gains](https://x.com/i/trending/2126941040607117448): Forty years after Reagan, one post declared no wealth has trickled down to workers. Economists countered with charts showing median income and wealth have doubled.
-- [Ohio State Crushes Michigan 45-0 in Historic Rivalry Rout](https://x.com/i/trending/2126947171408715888): Ohio State stormed out to a 14-0 lead early, then never looked back in a shutout that stunned Michigan fans and etched their name in rivalry history.
-- [U.S. Loses Measles Elimination Status After 26 Years Amid 2026 Surge](https://x.com/i/trending/2126804028684484732): A Pennsylvania mother called her eight kids' measles infections a family 'bonding time,' even after one landed in the hospital. Her words hit a nerve as the U.S. marked the end of 26 years without sustained measles transmission.
-- [Poll Names Obama Most Admired U.S. President](https://x.com/i/trending/2126832066658705415): A recent CNN poll asked Americans which president they admire most, and Barack Obama topped the list with 30 percent—years after leaving office.
-- [Melania Trump Urges Democrats to Prioritize U.S. Over Family Probes](https://x.com/i/trending/2126377796754976801): On the red carpet at her docuseries premiere, Melania Trump had a direct message for Democrats eyeing investigations into her family.
+- [U.S. Loses Measles Elimination Status After 26 Years](https://x.com/i/trending/2126836924975403202): After 26 years without endemic spread, the same measles strain circled the U.S. for over a year, crossing into Mexico and claiming at least 10 lives mostly among the unvaccinated.
+- [Debate Revives Over Universal Healthcare in U.S. with Canada Wait Times](https://x.com/i/trending/2127128879009591630): A post calling American resistance to universal healthcare 'fucking WILD' kicked off raw exchanges about costs, misconceptions, and real struggles abroad.
+- [Chart Reveals Measles Decline Through Vaccination History](https://x.com/i/trending/2127295385622225162): A stark chart traces measles cases plunging from nearly a million a year to just 179 on average since 2000, spotlighting the vaccine's role in ending routine outbreaks.
+- [Most Americans Reject AI World Without Work](https://x.com/i/trending/2127345455373967509): Imagine a future where AI handles all the work and everyone gets by on universal basic income. A new survey shows 65% of Americans want no part of it.
+- [U.S. Loses Measles Elimination Status After 26 Years](https://x.com/i/trending/2127177906397004112): After holding onto measles-free status since 2000, the U.S. now faces continuous virus spread, with over 5,400 cases and 10 deaths this year alone.
+- [Sunset Photos Fill Timelines with Warmth and Color](https://x.com/i/trending/2126520378008776933): Birds streak across a pastel dusk sky in one post captioned simply 'southbound,' capturing the quiet magic drawing people to share their golden-hour views.
 
 ## Rising international
 
-- **Elecciones generales de España de 2026** (heat 100.0; regions: MX, US, Worldwide, es-wiki) - 4 source(s): factcheck, googlenews, wikipedia, x; Wikipedia views 11.9x vs prior 4-day avg; Wikipedia views 13.3x vs prior 4-day avg; wiki_es #1, 213,882 views, 11.9x vs prior-days avg; X trend US #13, 572,650 posts; gnews_es #3, Reforma
-- **People's Party (Spain)** (heat 100.0; regions: GB, MX, US, Worldwide) - 4 source(s): googlenews, oddities, wikipedia, x; Wikipedia views 11.0x vs prior 4-day avg; trending in 4 regions (GB, MX, US, Worldwide); 55,947 views, 11.0x vs prior 4-day avg; X trend US #5, 151,260 posts; Top #1, 5 outlets in cluster
-- **Grand Theft Auto VI** (heat 94.0; regions: BR, MX) - 4 source(s): googlenews, wikipedia, x, youtube; Wikipedia views 0.8x vs prior 4-day avg; trending in 2 regions (BR, MX); 95,496 views, 0.8x vs prior 4-day avg; X news story (Entertainment); gnews_pt #19, Gameplayscassi
-- **Mike Love** (heat 86.7; regions: MX) - 3 source(s): googlenews, wikipedia, x; Wikipedia views 354.6x vs prior 4-day avg; 428,230 views, 354.6x vs prior 4-day avg; X trend MX #45, 46,583 posts; gnews_es #25, BBC
-- **Pedro Sánchez** (heat 86.7; regions: GB, MX, US, Worldwide, es-wiki, pt-wiki) - 3 source(s): googlenews, wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 6.2x vs prior 4-day avg; wiki_es #5, 51,565 views, 3.7x vs prior-days avg; X trend GB #11, 581,274 posts; gnews_es #14, Reforma
-- **Lula** (heat 78.6; regions: BR, MX) - 3 source(s): chess, googlenews, x; trending in 2 regions (BR, MX); X trend MX #25, 266,961 posts; gnews_pt #2, O GLOBO
-- **Arsenal** (heat 64.0; regions: GB, MX, US, Worldwide) - 3 source(s): chess, googlenews, x; trending in 4 regions (GB, MX, US, Worldwide); X trend US #50, 416,505 posts; Sports #28, 5 outlets in cluster
-- **Alberto Núñez Feijóo** (heat 63.5; regions: MX, US, Worldwide, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 12.0x vs prior 4-day avg; Wikipedia views 5.6x vs prior 4-day avg; wiki_es #2, 127,763 views, 5.6x vs prior-days avg; X trend US #48, 22,118 posts
-- **PSOE** (heat 61.4; regions: GB, MX, Worldwide) - 2 source(s): factcheck, x; trending in 3 regions (GB, MX, Worldwide); X trend Worldwide #4, 262,869 posts
-- **Palestina** (heat 60.0; regions: MX, Worldwide) - 2 source(s): googlenews, x; trending in 2 regions (MX, Worldwide); X trend Worldwide #23, 48,379 posts; gnews_es #11, BBC
-- **Corinthians** (heat 59.5; regions: BR, Worldwide) - 2 source(s): googlenews, x; trending in 2 regions (BR, Worldwide); X trend Worldwide #2, 92,413 posts; gnews_pt #29, ge
-- **Gabriel Rufián** (heat 59.0; regions: GB, es-wiki) - 2 source(s): wikipedia, x; Wikipedia views 4.9x vs prior 4-day avg; trending in 2 regions (GB, es-wiki); wiki_es #21, 21,092 views, 4.9x vs prior-days avg; X trend GB #10, 181,387 posts
+- **Mike Love** (heat 100.0; regions: Worldwide) - 4 source(s): oddities, wikipedia, x, youtube; Wikipedia views 354.6x vs prior 4-day avg; 428,230 views, 354.6x vs prior 4-day avg; X trend Worldwide #3, 3,771 posts; YouTube most popular US/overall #9: 69,645 views, 166h old, Saii Kay
+- **People's Party (Spain)** (heat 85.8; regions: GB, US) - 3 source(s): oddities, wikipedia, x; Wikipedia views 11.0x vs prior 4-day avg; trending in 2 regions (GB, US); 55,947 views, 11.0x vs prior 4-day avg; X trend US #2, 369,563 posts
+- **Copa Libertadores de América** (heat 73.2; regions: MX, es-wiki, pt-wiki) - 3 source(s): oddities, wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.5x vs prior 4-day avg; wiki_es #14, 30,946 views, 2.1x vs prior-days avg; X trend MX #7, 392,464 posts
+- **Elecciones generales de España de 2026** (heat 70.3; regions: MX, es-wiki) - 2 source(s): wikipedia, x; Wikipedia views 11.9x vs prior 4-day avg; Wikipedia views 13.3x vs prior 4-day avg; wiki_es #1, 213,882 views, 11.9x vs prior-days avg; X trend MX #1, 1,081,059 posts
+- **Alberto Núñez Feijóo** (heat 65.6; regions: MX, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 12.0x vs prior 4-day avg; Wikipedia views 5.6x vs prior 4-day avg; wiki_es #2, 127,763 views, 5.6x vs prior-days avg; X trend MX #17, 42,185 posts
+- **Pedro Sánchez** (heat 62.8; regions: MX, US, Worldwide, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 6.2x vs prior 4-day avg; wiki_es #5, 51,565 views, 3.7x vs prior-days avg; X trend US #12, 530,852 posts
+- **Irene Montero** (heat 59.1; regions: MX, es-wiki) - 2 source(s): wikipedia, x; Wikipedia views 6.6x vs prior 4-day avg; trending in 2 regions (MX, es-wiki); wiki_es #20, 22,780 views, 6.6x vs prior-days avg; X trend MX #31, 136,302 posts
+- **Gabriel Rufián** (heat 59.0; regions: GB, es-wiki) - 2 source(s): wikipedia, x; Wikipedia views 4.9x vs prior 4-day avg; trending in 2 regions (GB, es-wiki); wiki_es #21, 21,092 views, 4.9x vs prior-days avg; X trend GB #14, 202,814 posts
+- **Partido Popular** (heat 58.5; regions: MX, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 13.5x vs prior 4-day avg; Wikipedia views 23.5x vs prior 4-day avg; wiki_es #7, 44,212 views, 13.5x vs prior-days avg; X trend MX #20, 32,313 posts
+- **#CyberMonday** (heat 53.2; regions: GB, US) - 2 source(s): oddities, x; trending in 2 regions (GB, US); X trend GB #18, 20,652 posts
+- **千葉LOOK** (heat 44.6; regions: Worldwide) - 2 source(s): oddities, x; X trend Worldwide #10, 10,187 posts
+- **MARÍN** (heat 43.9; regions: MX) - 2 source(s): oddities, x; X trend MX #28, 38,320 posts
 
 ## Cross-source top 5 (by heat)
 
-1. **Elecciones generales de España de 2026** (heat 100.0, 4 sources) - 4 source(s): factcheck, googlenews, wikipedia, x; Wikipedia views 11.9x vs prior 4-day avg; Wikipedia views 13.3x vs prior 4-day avg; wiki_es #1, 213,882 views, 11.9x vs prior-days avg; X trend US #13, 572,650 posts; gnews_es #3, Reforma
-   - [x](https://x.com/search?q=Espa%C3%B1a) · [x](https://x.com/search?q=Espa%C3%B1a) · [x](https://x.com/search?q=Espa%C3%B1a) · [googlenews](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGY2dFN2dUpRNGt3RlozZldBWEJsallNdThQU2psckdGajg1bks1eEdaVWt1Wms0aEd4LTJSVEE4cFhlVnVZNXNzdF9wajA1RmlpZWhpenU2OTBMaVM0TzZtMFU3X3R0X3c4QklITm9IYVlyMDZ0eHQ5Z3otc3V3cEZMUy10ei1PVWd3RDdVcl9ja0FseFo3YVRn?oc=5)
-2. **People's Party (Spain)** (heat 100.0, 4 sources) - 4 source(s): googlenews, oddities, wikipedia, x; Wikipedia views 11.0x vs prior 4-day avg; trending in 4 regions (GB, MX, US, Worldwide); 55,947 views, 11.0x vs prior 4-day avg; X trend US #5, 151,260 posts; Top #1, 5 outlets in cluster
-   - [x](https://x.com/search?q=Spain) · [x](https://x.com/search?q=Spain) · [x](https://x.com/search?q=Spain) · [x](https://x.com/search?q=Spain)
-3. **Grand Theft Auto VI** (heat 94.0, 4 sources) - 4 source(s): googlenews, wikipedia, x, youtube; Wikipedia views 0.8x vs prior 4-day avg; trending in 2 regions (BR, MX); 95,496 views, 0.8x vs prior 4-day avg; X news story (Entertainment); gnews_pt #19, Gameplayscassi
-   - [youtube](https://www.youtube.com/watch?v=YqDI8mOYZ5E) · [youtube](https://www.youtube.com/watch?v=x5tBMkJJyL4) · [googlenews](https://news.google.com/rss/articles/CBMivAFBVV95cUxOa2d5UXdVZy1CVVExQ1JZT1dkU3BPekRiWWV5WDEySnhTMHhzV3pIWFM1NDgxdGl6QnprbnRYTTFxYWpwckZqNC11NnVOQ2lldXV0aS1Uam5kNW9Pb3dRRkluQUJmeWVHb2FRYUhLR0dlSGFwaTVBa09YZXFMRG1BM05SN24xdDlpalNFWnliRmktbkR6X0V5RnJMWDlvWFFTNktzQ1VEU1pDM2FpZkVWNXAyVmprX1VTZWktRQ?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVBmUUdmY3BlWjJnY3I4SlpMOVZ5YTNqVjFESEhqUmtLbWxUMXltYmZDQ3pjVENnQ2Z3TGN0ZnlFeFlBZDFUbFZ4OTFQcUtqWGNVb0VYaUhqU3g1WU56RTJKZGZZVmIwbS04bm8zT3hfSEU2YWFDc0RVWjY0Q2xiWXdmSHR0aUNWVURMbTZkWmNXNUFFVUM0MFN2RFE?oc=5)
-4. **Mike Love** (heat 86.7, 3 sources) - 3 source(s): googlenews, wikipedia, x; Wikipedia views 354.6x vs prior 4-day avg; 428,230 views, 354.6x vs prior 4-day avg; X trend MX #45, 46,583 posts; gnews_es #25, BBC
-   - [wikipedia](https://en.wikipedia.org/wiki/Mike_Love) · [googlenews](https://news.google.com/rss/articles/CBMiXEFVX3lxTE03NVVGMV9zY3BTZ3hyV3Q0aWN0NDVVNzBzOElQM1dlRVhEZmNrcXE4ajhLWFNaUmhQekNrY1JnWWMzU1N1UlJ2eld0UVVvcEVtVDFWTHVZemdXaDRl0gFiQVVfeXFMTTRxS25FWmxnQzBYY0NwYUhXUE1ObGxJMEwtZERYdmwzcnQwMFJrRXBuM1dONlRNVWluQVRkdF9kVmwtQ3NUejVPOHdwTm5hQjJTSXZWRjJDUkpRTHRmelg4SEE?oc=5) · [x](https://x.com/search?q=Mike%20Love) · [googlenews](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXZIdEpnTmVVQlFUWHJwTXZodWVhYzd5WFdiX1FyaWY1Snd1Z1lDNE1LRFlSdzhDYXhKTXpQc3RQc1pCWWkwRTYxQ3V3V0lLMy11Z3phQWpFOU1BcVBHWERPN0ZJdlN4bUp4WS15bjYxd0J0cXQ0cnhCaXpsZGpveHVWRUZvZmhMTy04blR0dndlMnF3QU1maEtFR3NRWk9iNUdmZmItSE04VVlSdzlBRWd4eDJRSktucDMwaWpwcE53UQ?oc=5)
-5. **Pedro Sánchez** (heat 86.7, 3 sources) - 3 source(s): googlenews, wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 6.2x vs prior 4-day avg; wiki_es #5, 51,565 views, 3.7x vs prior-days avg; X trend GB #11, 581,274 posts; gnews_es #14, Reforma
-   - [x](https://x.com/search?q=Sanchez) · [x](https://x.com/search?q=Pedro%20S%C3%A1nchez) · [x](https://x.com/search?q=Pedro%20S%C3%A1nchez) · [x](https://x.com/search?q=Pedro%20S%C3%A1nchez)
+1. **Mike Love** (heat 100.0, 4 sources) - 4 source(s): oddities, wikipedia, x, youtube; Wikipedia views 354.6x vs prior 4-day avg; 428,230 views, 354.6x vs prior 4-day avg; X trend Worldwide #3, 3,771 posts; YouTube most popular US/overall #9: 69,645 views, 166h old, Saii Kay
+   - [wikipedia](https://en.wikipedia.org/wiki/Mike_Love) · [oddities](https://www.livescience.com/archaeology/i-would-love-to-discover-attilas-grave-live-science-readers-weigh-in-on-which-archaeological-discoveries-they-would-want-to-find) · [x](https://x.com/search?q=%23%E3%82%A2%E3%82%A4%E3%82%B9LOVE%E3%81%A0%E3%81%AD) · [youtube](https://www.youtube.com/watch?v=OwUrH6J1_N0)
+2. **People's Party (Spain)** (heat 85.8, 3 sources) - 3 source(s): oddities, wikipedia, x; Wikipedia views 11.0x vs prior 4-day avg; trending in 2 regions (GB, US); 55,947 views, 11.0x vs prior 4-day avg; X trend US #2, 369,563 posts
+   - [x](https://x.com/search?q=Spain) · [x](https://x.com/search?q=Spain) · [wikipedia](https://en.wikipedia.org/wiki/People's_Party_(Spain)) · [oddities](https://www.atlasobscura.com/places/el-vagamundos)
+3. **Grand Theft Auto VI** (heat 85.0, 4 sources) - 4 source(s): googletrends, wikipedia, x, youtube; Wikipedia views 0.8x vs prior 4-day avg; 95,496 views, 0.8x vs prior 4-day avg; US: 1000+ searches; X news story (Other); YouTube most popular US/overall #3: 2,178,717 views, 11h old, CoryxKenshin
+   - [youtube](https://www.youtube.com/watch?v=YqDI8mOYZ5E) · [wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) · [googletrends](https://trends.google.com/trends/explore?geo=US&q=gta%206%20update) · [youtube](https://www.youtube.com/watch?v=MHe8Ys1FTpE)
+4. **Copa Libertadores de América** (heat 73.2, 3 sources) - 3 source(s): oddities, wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.5x vs prior 4-day avg; wiki_es #14, 30,946 views, 2.1x vs prior-days avg; X trend MX #7, 392,464 posts
+   - [x](https://x.com/search?q=Am%C3%A9rica) · [wikipedia](https://es.wikipedia.org/wiki/Copa_Libertadores_de_Am%C3%A9rica) · [wikipedia](https://pt.wikipedia.org/wiki/Lista_de_campe%C3%B5es_da_Copa_Libertadores_da_Am%C3%A9rica) · [wikipedia](https://pt.wikipedia.org/wiki/Copa_Libertadores_da_Am%C3%A9rica)
+5. **Elecciones generales de España de 2026** (heat 70.3, 2 sources) - 2 source(s): wikipedia, x; Wikipedia views 11.9x vs prior 4-day avg; Wikipedia views 13.3x vs prior 4-day avg; wiki_es #1, 213,882 views, 11.9x vs prior-days avg; X trend MX #1, 1,081,059 posts
+   - [x](https://x.com/search?q=Espa%C3%B1a) · [wikipedia](https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026) · [wikipedia](https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2023) · [wikipedia](https://es.wikipedia.org/wiki/Frente_Amplio_(Espa%C3%B1a))
