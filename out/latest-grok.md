@@ -1,166 +1,166 @@
-# X trends + cross-source radar: 2026-11-30 06:25 PM ET
+# X trends + cross-source radar: 2026-12-01 06:20 AM ET
 
-Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status: ok - snapshot captured 2026-11-30T23:25:00+00:00 (0h ago)
+Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status: ok - snapshot captured 2026-12-01T11:20:25+00:00 (0h ago)
 
 ## X trends: US
 
-1. [#CapCutGPTPlugin](https://x.com/search?q=%23CapCutGPTPlugin)
-2. [South Sudan](https://x.com/search?q=South%20Sudan)
-3. [Star Wars](https://x.com/search?q=Star%20Wars)
-4. [Fort Hood](https://x.com/search?q=Fort%20Hood)
-5. [Nidal Hasan](https://x.com/search?q=Nidal%20Hasan)
-6. [Voltron](https://x.com/search?q=Voltron)
-7. [Varsho](https://x.com/search?q=Varsho)
-8. [Jauan Jennings](https://x.com/search?q=Jauan%20Jennings)
-9. [Gleyber Torres](https://x.com/search?q=Gleyber%20Torres)
-10. [Ryan Gosling](https://x.com/search?q=Ryan%20Gosling)
-11. [Clay Holmes](https://x.com/search?q=Clay%20Holmes)
-12. [Cyber Monday](https://x.com/search?q=Cyber%20Monday)
-13. [Mike Norvell](https://x.com/search?q=Mike%20Norvell)
-14. [Bucs](https://x.com/search?q=Bucs)
-15. [Cursor](https://x.com/search?q=Cursor)
-16. [Grok Build](https://x.com/search?q=Grok%20Build)
-17. [Phillies](https://x.com/search?q=Phillies)
-18. [#tylertakeover](https://x.com/search?q=%23tylertakeover)
-19. [Dolan](https://x.com/search?q=Dolan)
-20. [Jamar Cain](https://x.com/search?q=Jamar%20Cain)
-21. [UCMJ](https://x.com/search?q=UCMJ)
+1. [Good Tuesday](https://x.com/search?q=Good%20Tuesday)
+2. [#Baelz1stConcert](https://x.com/search?q=%23Baelz1stConcert)
+3. [#socialplatforms_org](https://x.com/search?q=%23socialplatforms_org)
+4. [Happy New Month](https://x.com/search?q=Happy%20New%20Month)
+5. [#ดูมันดิการกุศล2026](https://x.com/search?q=%23%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%B8%E0%B8%A8%E0%B8%A52026)
+6. [#TrAppLeStar](https://x.com/search?q=%23TrAppLeStar)
+7. [#OAxRalphLauren](https://x.com/search?q=%23OAxRalphLauren)
+8. [Baker](https://x.com/search?q=Baker)
+9. [Sadity](https://x.com/search?q=Sadity)
+10. [Bucs](https://x.com/search?q=Bucs)
+11. [Bucky](https://x.com/search?q=Bucky)
+12. [Chuba Hubbard](https://x.com/search?q=Chuba%20Hubbard)
+13. [Panthers](https://x.com/search?q=Panthers)
+14. [ARFID](https://x.com/search?q=ARFID)
+15. [Blumenthal](https://x.com/search?q=Blumenthal)
+16. [Bryce](https://x.com/search?q=Bryce)
+17. [Nino](https://x.com/search?q=Nino)
+18. [Todd Bowles](https://x.com/search?q=Todd%20Bowles)
+19. [Coker](https://x.com/search?q=Coker)
+20. [Haloti Ngata](https://x.com/search?q=Haloti%20Ngata)
+21. [Sabonis](https://x.com/search?q=Sabonis)
 22. [Oswald](https://x.com/search?q=Oswald)
-23. [Dozens](https://x.com/search?q=Dozens)
-24. [Buccaneers](https://x.com/search?q=Buccaneers)
-25. [Chieftains Greetings](https://x.com/search?q=Chieftains%20Greetings)
+23. [May December](https://x.com/search?q=May%20December)
+24. [Genshin](https://x.com/search?q=Genshin)
+25. [Estonia](https://x.com/search?q=Estonia)
 
 ## X trends: Worldwide
 
-1. [Happy New Month](https://x.com/search?q=Happy%20New%20Month)
-2. [#CapCutGPTPlugin](https://x.com/search?q=%23CapCutGPTPlugin)
-3. [Star Wars](https://x.com/search?q=Star%20Wars)
-4. [#BJKvGS](https://x.com/search?q=%23BJKvGS)
-5. [#マッシュル](https://x.com/search?q=%23%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB)
-6. [あと1ヶ月](https://x.com/search?q=%E3%81%82%E3%81%A81%E3%83%B6%E6%9C%88)
-7. [South Sudan](https://x.com/search?q=South%20Sudan)
-8. [映画の日](https://x.com/search?q=%E6%98%A0%E7%94%BB%E3%81%AE%E6%97%A5)
-9. [#あった火曜日はグラコロの日](https://x.com/search?q=%23%E3%81%82%E3%81%A3%E3%81%9F%E7%81%AB%E6%9B%9C%E6%97%A5%E3%81%AF%E3%82%B0%E3%83%A9%E3%82%B3%E3%83%AD%E3%81%AE%E6%97%A5)
-10. [#ソフトバンクは無制限プランが衝撃の安さ](https://x.com/search?q=%23%E3%82%BD%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF%E3%81%AF%E7%84%A1%E5%88%B6%E9%99%90%E3%83%97%E3%83%A9%E3%83%B3%E3%81%8C%E8%A1%9D%E6%92%83%E3%81%AE%E5%AE%89%E3%81%95)
-11. [残り1ヶ月](https://x.com/search?q=%E6%AE%8B%E3%82%8A1%E3%83%B6%E6%9C%88)
-12. [最後の月](https://x.com/search?q=%E6%9C%80%E5%BE%8C%E3%81%AE%E6%9C%88)
-13. [虹のむこう](https://x.com/search?q=%E8%99%B9%E3%81%AE%E3%82%80%E3%81%93%E3%81%86)
-14. [ホームドア](https://x.com/search?q=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%89%E3%82%A2)
-15. [からあげクン黄金チキン味](https://x.com/search?q=%E3%81%8B%E3%82%89%E3%81%82%E3%81%92%E3%82%AF%E3%83%B3%E9%BB%84%E9%87%91%E3%83%81%E3%82%AD%E3%83%B3%E5%91%B3)
-16. [Ndidi](https://x.com/search?q=Ndidi)
-17. [AARON EN GRANDEZA HISPANA](https://x.com/search?q=AARON%20EN%20GRANDEZA%20HISPANA)
-18. [Ryan Gosling](https://x.com/search?q=Ryan%20Gosling)
-19. [USAID](https://x.com/search?q=USAID)
-20. [黒崎さん](https://x.com/search?q=%E9%BB%92%E5%B4%8E%E3%81%95%E3%82%93)
-21. [Voltron](https://x.com/search?q=Voltron)
-22. [Grok Build](https://x.com/search?q=Grok%20Build)
-23. [Rabat](https://x.com/search?q=Rabat)
-24. [ラスト1ヶ月](https://x.com/search?q=%E3%83%A9%E3%82%B9%E3%83%881%E3%83%B6%E6%9C%88)
-25. [主演男優賞](https://x.com/search?q=%E4%B8%BB%E6%BC%94%E7%94%B7%E5%84%AA%E8%B3%9E)
+1. [#ゼンゼロアプデ直前生放送](https://x.com/search?q=%23%E3%82%BC%E3%83%B3%E3%82%BC%E3%83%AD%E3%82%A2%E3%83%97%E3%83%87%E7%9B%B4%E5%89%8D%E7%94%9F%E6%94%BE%E9%80%81)
+2. [#ดูมันดิการกุศล2026](https://x.com/search?q=%23%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%B8%E0%B8%A8%E0%B8%A52026)
+3. [#WarTraktiran1212Tokopedia](https://x.com/search?q=%23WarTraktiran1212Tokopedia)
+4. [Happy New Month](https://x.com/search?q=Happy%20New%20Month)
+5. [#ヒツジはいらなくないよねぇ](https://x.com/search?q=%23%E3%83%92%E3%83%84%E3%82%B8%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%84%E3%82%88%E3%81%AD%E3%81%87)
+6. [ホームドア](https://x.com/search?q=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%89%E3%82%A2)
+7. [#เติ้ลเฟิร์สวันเรนนี่ชาริตี้69](https://x.com/search?q=%23%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%9F%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%A3%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B8%8A%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%95%E0%B8%B5%E0%B9%8969)
+8. [GOMGOM FAM SHARE LOVE](https://x.com/search?q=GOMGOM%20FAM%20SHARE%20LOVE)
+9. [TFO RAINY RELOVE](https://x.com/search?q=TFO%20RAINY%20RELOVE)
+10. [ゼンゼロ生放送](https://x.com/search?q=%E3%82%BC%E3%83%B3%E3%82%BC%E3%83%AD%E7%94%9F%E6%94%BE%E9%80%81)
+11. [流行語大賞](https://x.com/search?q=%E6%B5%81%E8%A1%8C%E8%AA%9E%E5%A4%A7%E8%B3%9E)
+12. [DMD REPLAY ONE MORE TIME](https://x.com/search?q=DMD%20REPLAY%20ONE%20MORE%20TIME)
+13. [LOTUSS x POND PERMPOON](https://x.com/search?q=LOTUSS%20x%20POND%20PERMPOON)
+14. [尾崎豆さん](https://x.com/search?q=%E5%B0%BE%E5%B4%8E%E8%B1%86%E3%81%95%E3%82%93)
+15. [ZEENUNEW ZON SHARING LOVE](https://x.com/search?q=ZEENUNEW%20ZON%20SHARING%20LOVE)
+16. [ANANTASAYA PRESSCON](https://x.com/search?q=ANANTASAYA%20PRESSCON)
+17. [BRIGHTEST STARS JMFYANG](https://x.com/search?q=BRIGHTEST%20STARS%20JMFYANG)
+18. [Maju Dari Timur Bersama](https://x.com/search?q=Maju%20Dari%20Timur%20Bersama)
+19. [悪口ガチャ](https://x.com/search?q=%E6%82%AA%E5%8F%A3%E3%82%AC%E3%83%81%E3%83%A3)
+20. [自宅アパート](https://x.com/search?q=%E8%87%AA%E5%AE%85%E3%82%A2%E3%83%91%E3%83%BC%E3%83%88)
+21. [タロット見太郎のラブ](https://x.com/search?q=%E3%82%BF%E3%83%AD%E3%83%83%E3%83%88%E8%A6%8B%E5%A4%AA%E9%83%8E%E3%81%AE%E3%83%A9%E3%83%96)
+22. [りくりゅう](https://x.com/search?q=%E3%82%8A%E3%81%8F%E3%82%8A%E3%82%85%E3%81%86)
+23. [Voucher 100rb](https://x.com/search?q=Voucher%20100rb)
+24. [一世風靡の52歳ピン芸人](https://x.com/search?q=%E4%B8%80%E4%B8%96%E9%A2%A8%E9%9D%A1%E3%81%AE52%E6%AD%B3%E3%83%94%E3%83%B3%E8%8A%B8%E4%BA%BA)
+25. [DEW LUNAR WITH AMAZE](https://x.com/search?q=DEW%20LUNAR%20WITH%20AMAZE)
 
 ## X trends: MX
 
 1. [España](https://x.com/search?q=Espa%C3%B1a)
 2. [#Sismo](https://x.com/search?q=%23Sismo)
-3. [AARON EN GRANDEZA HISPANA](https://x.com/search?q=AARON%20EN%20GRANDEZA%20HISPANA)
-4. [#AaronRevelacionDelAño](https://x.com/search?q=%23AaronRevelacionDelA%C3%B1o)
-5. [Chiapas](https://x.com/search?q=Chiapas)
-6. [#AlertaSismica](https://x.com/search?q=%23AlertaSismica)
-7. [Tonalá](https://x.com/search?q=Tonal%C3%A1)
-8. [Chivas](https://x.com/search?q=Chivas)
+3. [Israel Reyes](https://x.com/search?q=Israel%20Reyes)
+4. [#CapatazLaGranja](https://x.com/search?q=%23CapatazLaGranja)
+5. [Tonalá](https://x.com/search?q=Tonal%C3%A1)
+6. [Chiapas](https://x.com/search?q=Chiapas)
+7. [#AlertaSismica](https://x.com/search?q=%23AlertaSismica)
+8. [EVER BY SEUNGMIN OUT NOW](https://x.com/search?q=EVER%20BY%20SEUNGMIN%20OUT%20NOW)
 9. [Pedro Sánchez](https://x.com/search?q=Pedro%20S%C3%A1nchez)
-10. [PSOE](https://x.com/search?q=PSOE)
-11. [#EliminaciónVIP](https://x.com/search?q=%23Eliminaci%C3%B3nVIP)
-12. [Arriaga](https://x.com/search?q=Arriaga)
-13. [#Temblor](https://x.com/search?q=%23Temblor)
-14. [El Doctor](https://x.com/search?q=El%20Doctor)
-15. [Salina Cruz](https://x.com/search?q=Salina%20Cruz)
-16. [San Andrés Larráinzar](https://x.com/search?q=San%20Andr%C3%A9s%20Larr%C3%A1inzar)
-17. [xcry x coca zero ff](https://x.com/search?q=xcry%20x%20coca%20zero%20ff)
-18. [Sandoval](https://x.com/search?q=Sandoval)
-19. [Piovi](https://x.com/search?q=Piovi)
-20. [Romo](https://x.com/search?q=Romo)
-21. [Partido Popular](https://x.com/search?q=Partido%20Popular)
-22. [Alberto Núñez Feijóo](https://x.com/search?q=Alberto%20N%C3%BA%C3%B1ez%20Feij%C3%B3o)
-23. [Ryan Gosling](https://x.com/search?q=Ryan%20Gosling)
-24. [Argentina](https://x.com/search?q=Argentina)
-25. [Star Wars](https://x.com/search?q=Star%20Wars)
+10. [AARON EN GRANDEZA HISPANA](https://x.com/search?q=AARON%20EN%20GRANDEZA%20HISPANA)
+11. [#AaronRevelacionDelAño](https://x.com/search?q=%23AaronRevelacionDelA%C3%B1o)
+12. [Chivas](https://x.com/search?q=Chivas)
+13. [#LamansionVIP2](https://x.com/search?q=%23LamansionVIP2)
+14. [PSOE](https://x.com/search?q=PSOE)
+15. [PRI y Somos](https://x.com/search?q=PRI%20y%20Somos)
+16. [SIEMPRE CONTIGO MONO](https://x.com/search?q=SIEMPRE%20CONTIGO%20MONO)
+17. [el doctor](https://x.com/search?q=el%20doctor)
+18. [Arriaga](https://x.com/search?q=Arriaga)
+19. [Consejo General](https://x.com/search?q=Consejo%20General)
+20. [América](https://x.com/search?q=Am%C3%A9rica)
+21. [Edwin](https://x.com/search?q=Edwin)
+22. [San Andrés Larráinzar](https://x.com/search?q=San%20Andr%C3%A9s%20Larr%C3%A1inzar)
+23. [Jorge Romero](https://x.com/search?q=Jorge%20Romero)
+24. [aaron x coca cola](https://x.com/search?q=aaron%20x%20coca%20cola)
+25. [Constitución](https://x.com/search?q=Constituci%C3%B3n)
 
 ## X trends: GB
 
 1. [Spain](https://x.com/search?q=Spain)
-2. [#ImACeleb](https://x.com/search?q=%23ImACeleb)
+2. [The BBC](https://x.com/search?q=The%20BBC)
 3. [Arsenal](https://x.com/search?q=Arsenal)
-4. [The BBC](https://x.com/search?q=The%20BBC)
-5. [Leomie](https://x.com/search?q=Leomie)
-6. [St Andrew](https://x.com/search?q=St%20Andrew)
-7. [#ARSMCI](https://x.com/search?q=%23ARSMCI)
-8. [Franco](https://x.com/search?q=Franco)
-9. [Man City](https://x.com/search?q=Man%20City)
-10. [#UniversityChallenge](https://x.com/search?q=%23UniversityChallenge)
-11. [Sanchez](https://x.com/search?q=Sanchez)
-12. [Merino](https://x.com/search?q=Merino)
-13. [Gabriel](https://x.com/search?q=Gabriel)
-14. [Gyokeres](https://x.com/search?q=Gyokeres)
-15. [Huw Edwards](https://x.com/search?q=Huw%20Edwards)
-16. [Darren England](https://x.com/search?q=Darren%20England)
-17. [Timber](https://x.com/search?q=Timber)
-18. [Star Wars](https://x.com/search?q=Star%20Wars)
-19. [Go West](https://x.com/search?q=Go%20West)
-20. [Frimpong](https://x.com/search?q=Frimpong)
-21. [Cyber Monday](https://x.com/search?q=Cyber%20Monday)
-22. [The Spanish](https://x.com/search?q=The%20Spanish)
-23. [Donnarumma](https://x.com/search?q=Donnarumma)
-24. [Spaniards](https://x.com/search?q=Spaniards)
-25. [Enzo](https://x.com/search?q=Enzo)
+4. [Christmas](https://x.com/search?q=Christmas)
+5. [#popmaster](https://x.com/search?q=%23popmaster)
+6. [Huw Edwards](https://x.com/search?q=Huw%20Edwards)
+7. [Franco](https://x.com/search?q=Franco)
+8. [St Andrew](https://x.com/search?q=St%20Andrew)
+9. [1st of December](https://x.com/search?q=1st%20of%20December)
+10. [Happy New Month](https://x.com/search?q=Happy%20New%20Month)
+11. [Star Wars](https://x.com/search?q=Star%20Wars)
+12. [#ASongOrMovieForBeingTricky](https://x.com/search?q=%23ASongOrMovieForBeingTricky)
+13. [Sanchez](https://x.com/search?q=Sanchez)
+14. [Shakespeare](https://x.com/search?q=Shakespeare)
+15. [Lucy Powell](https://x.com/search?q=Lucy%20Powell)
+16. [#WWERaw](https://x.com/search?q=%23WWERaw)
+17. [GCSE](https://x.com/search?q=GCSE)
+18. [#ARSMCI](https://x.com/search?q=%23ARSMCI)
+19. [Gabriel](https://x.com/search?q=Gabriel)
+20. [INEC](https://x.com/search?q=INEC)
+21. [#thicktrunktuesday](https://x.com/search?q=%23thicktrunktuesday)
+22. [EVER BY SEUNGMIN OUT NOW](https://x.com/search?q=EVER%20BY%20SEUNGMIN%20OUT%20NOW)
+23. [Man City](https://x.com/search?q=Man%20City)
+24. [The Spanish](https://x.com/search?q=The%20Spanish)
+25. [Trusted](https://x.com/search?q=Trusted)
 
 ## X news stories
 
-- [USAID Shutdown Sparks Divided Views on Foreign Aid](https://x.com/i/trending/2127524888940339341): Over the weekend, people shared sharp takes on the USAID's effective shutdown, celebrating cuts to waste while mourning lost humanitarian work.
-- [Americans Defend Free Refills, Smiles, and Powerful Blenders in Online Exchange](https://x.com/i/trending/2127081405255737812): A user's candid nod to America's casual smiles and mighty blenders kicked off a lively back-and-forth on everyday perks that Europeans often question.
-- [Prison Cells Worldwide Reveal Stark Global Differences](https://x.com/i/trending/2127253818643493148): One post lined up photos of cells from Brazil to Germany, showing a packed, sweaty room next to a sunny space with plants and a desk that looks like home.
-- [SheBelieves Cup Rebrands as herLENS Cup for 2027](https://x.com/i/trending/2127425729507823965): After 11 thrilling editions, the beloved women's soccer tournament gets a fresh name that puts women's perspectives front and center.
+- [U.S. Army to Dis-Establish Ukraine Aid Coordination Unit in Germany](https://x.com/i/trending/2127527854644879612): At a base in Wiesbaden, Germany, the U.S. Army prepares to close a key unit that funneled aid to Ukraine while capturing raw lessons from its fight against Russia.
 - [Debate Revives: Was America Founded as Christian Nation?](https://x.com/i/trending/2127134885047632212): Online discussions pull out Founding Fathers' words and old state laws, clashing over whether America was built for Christians alone or open to every faith.
 - [La La Anthony Picks New York Over LA in Friendly City Debate](https://x.com/i/trending/2127524885211566378): La La Anthony and Khloé Kardashian broke down the NYC vs. LA rivalry category by category, with La La firmly Team East Coast every time.
-- [Canadian Self-Defense Debate Erupts Over Home Invasion Advice](https://x.com/i/trending/2127504854771757450): Imagine a home invader breaking in—should you grab a gun or just wait calmly for police? One poster's advice has people fired up.
-- [90 Day Fiancé Clip Revives US-Europe Utensil Debate](https://x.com/i/trending/2127203115707605076): An American woman at her French partner's family dinner switches her fork to her right hand, drawing raised eyebrows across the ocean.
 - [Thea Regrets UK Move Amid Heated Reactions](https://x.com/i/trending/2127246640390254895): Thea summed up her disappointment in four blunt words: 'shouldn’t have moved to the UK. this place is ASS.' Her post drew thousands of likes and a wave of replies blending agreement with sharp pushback.
+- [Calls Grow for Prosecuting Congress Over USAID Bribery Scandal](https://x.com/i/trending/2127040009995714790): A contracting officer pocketed over $1 million in bribes like NBA tickets and wedding perks to steer $550 million in contracts. Now, with new files released, people want lawmakers held accountable too.
 - [Democrats Flip Texas Governorship, Senate Seat, and House in 2026 Midterms](https://x.com/i/trending/2126760214028251346): In a stunning upset, Texas voters handed Democrats the governorship, a U.S. Senate seat, and state House control for the first time in years, defying expectations in a Republican stronghold.
 - [Quadrant Charts Rate Cities and Countries by Affordability and Status](https://x.com/i/trending/2127530990981554236): Charts plotting mid-size U.S. cities and nations on grids of cost and prestige have users passionately defending Chattanooga's underrated charm or roasting Atlanta's high price tag.
+- [Which U.S. City Feels Most European? Boston and Philly Lead Debate](https://x.com/i/trending/2127568661284348190): A claim naming San Francisco America's most European city drew quick pushback, with fans sharing personal stories of Boston's historic streets and Philly's authentic grid.
 - [Police Draw Guns on Man Holding Phone During Traffic Stop](https://x.com/i/trending/2127416773259489615): A man calmly holds up his phone during a traffic stop, repeating 'it's for my safety,' while officers shout to put it down and point their weapons.
-- [Utah's Mountain Suburbs Spark Online Divide](https://x.com/i/trending/2126495221789999112): Picture rows of identical homes nestled under towering, snow-capped peaks. One post captured this Utah scene perfectly, prompting reactions from awe to horror.
-- [One in 11 US Adults a Millionaire, UBS Report Shows](https://x.com/i/trending/2127387380906930632): Picture this: in a group of 10 friends, odds are one is a millionaire. A fresh stat from the UBS Global Wealth Report 2026 has folks pausing mid-scroll at their desks to ponder it.
 - [Online Jokes Poke Fun at American Garlic and Onion Habits](https://x.com/i/trending/2127188472800649658): A simple question about fresh garlic and onions in American kitchens unleashed a flood of hilarious, absurd replies that had everyone laughing.
 - [U.S. Runs $1.99 Trillion Deficit in Fiscal 2026 as Spending Tops Revenue](https://x.com/i/trending/2127481997862002971): Washington borrowed nearly $2 trillion last year to cover everyday bills, with interest payments alone outpacing the entire defense budget.
-- [Chart Reveals Measles Decline Through Vaccination History](https://x.com/i/trending/2127295385622225162): A stark chart traces measles cases plunging from nearly a million a year to just 179 on average since 2000, spotlighting the vaccine's role in ending routine outbreaks.
-- [U.S. Army Dis-Establishes Ukraine Security Assistance Group in Germany](https://x.com/i/trending/2127527854644879612): Tomorrow in Wiesbaden, Germany, the U.S. Army will hold a ceremony to shut down the Security Assistance Group Ukraine, a unit that spent four years learning from the front lines.
-- [U.S. Loses Measles Elimination Status After 26 Years](https://x.com/i/trending/2127177906397004112): After holding onto measles-free status since 2000, the U.S. now faces continuous virus spread, with over 5,400 cases and 10 deaths this year alone.
-- [Sunset Photos Fill Timelines with Warmth and Color](https://x.com/i/trending/2126520378008776933): Birds streak across a pastel dusk sky in one post captioned simply 'southbound,' capturing the quiet magic drawing people to share their golden-hour views.
+- [SheBelieves Cup Rebrands as HerLENS Cup for 2027](https://x.com/i/trending/2127425729507823965): The USWNT is giving one of its cherished tournaments a meaningful update, renaming it to spotlight women's voices in soccer.
+- [One in 11 US Adults a Millionaire by Net Worth, Report Finds](https://x.com/i/trending/2127275246495383609): A fresh report shows 23.6 million American adults hit millionaire status by late 2025, fueling talks of pride in hard work alongside questions about what counts as real wealth.
+- [U.S. Warns Companies of Rising Business Risks in China](https://x.com/i/trending/2127498588779422195): American firms doing business in China now face new threats like asset seizures and executive travel bans, according to a stark U.S. government alert.
+- [U.S. Loses Measles Elimination Status After 26 Years Amid 6,000+ Cases](https://x.com/i/trending/2126836924975403202): After holding measles at bay for 26 years, the U.S. saw outbreaks spread across dozens of states, pushing confirmed cases past 6,000 this year alone.
+- [U.S. Army to Disestablish Ukraine Aid Group Amid Lesson-Learning Debate](https://x.com/i/trending/2127608363668455903): As the U.S. Army prepares to shut down its Ukraine Security Assistance Group, critics worry valuable battlefield insights—like drone tactics from the front lines—could slip away just when they're needed most.
+- [Family Health Care Costs Double to $55,000 Since 2010](https://x.com/i/trending/2127271667516813735): A typical family of four now faces nearly $55,000 in yearly health care costs, up from $25,000 in 2010, according to new New York Times charts.
+- [Debate Revives: Is College Still Worth It?](https://x.com/i/trending/2127617751980097737): Knickanator cut straight to the chase with one simple question: 'Is college worth it?' The replies poured in, sharing raw stories of debt regrets, personal growth, and paths not taken.
+- [U.S. Loses Measles Elimination Status After Record 2026 Cases](https://x.com/i/trending/2127565920935772348): Over 6,000 measles cases and 10 deaths in 2026 shattered a 25-year milestone, ending the U.S.'s elimination status held since 2000.
+- [American's Tijuana Taco Trip Draws Immigration Debate](https://x.com/i/trending/2127629163557478602): An American woman casually crossed from San Diego to Tijuana for cheap tacos and back, prompting Mexicans to share their struggles with long visa waits and family separations.
 
 ## Rising international
 
-- **Pedro Sánchez** (heat 100.0; regions: MX, es-wiki, pt-wiki) - 4 source(s): chess, googlenews, wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 6.2x vs prior 4-day avg; wiki_es #5, 51,565 views, 3.7x vs prior-days avg; X trend MX #9, 577,547 posts; gnews_es #11, El Financiero
-- **Elecciones generales de España de 2026** (heat 100.0; regions: MX, es-wiki) - 4 source(s): factcheck, googlenews, wikipedia, x; Wikipedia views 11.9x vs prior 4-day avg; Wikipedia views 13.3x vs prior 4-day avg; wiki_es #1, 213,882 views, 11.9x vs prior-days avg; X trend MX #1, 1,073,813 posts; gnews_es #3, EL PAÍS
-- **Copa Libertadores de América** (heat 94.0; regions: MX, es-wiki, pt-wiki) - 5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.5x vs prior 4-day avg; wiki_es #14, 30,946 views, 2.1x vs prior-days avg; X trend MX #33, 382,060 posts; Technology #17, 5 outlets in cluster
-- **Grand Theft Auto VI** (heat 94.0; regions: BR, MX) - 4 source(s): factcheck, googlenews, wikipedia, youtube; Wikipedia views 0.8x vs prior 4-day avg; trending in 2 regions (BR, MX); 95,496 views, 0.8x vs prior 4-day avg; gnews_pt #19, O GLOBO; YouTube most popular US/overall #46: 1,052,520 views, 1h old, ZIMI
-- **Cyber Monday** (heat 94.0; regions: GB, US, Worldwide) - 4 source(s): googlenews, oddities, x, youtube; trending in 3 regions (GB, US, Worldwide); X trend US #12, 65,559 posts; Technology #9, 5 outlets in cluster; YouTube most popular US/science-tech #25: 375,414 views, 9h old, The Deal Guy
-- **Prison** (heat 94.0; regions: GB, US) - 4 source(s): factcheck, googlenews, googletrends, x; trending in 2 regions (GB, US); GB: 2000+ searches; X news story (News); Top #9, 5 outlets in cluster
-- **Argentina** (heat 91.7; regions: MX) - 4 source(s): chess, factcheck, googlenews, x; X trend MX #24, 185,325 posts; gnews_es #27, ESPN México
-- **People's Party (Spain)** (heat 85.3; regions: GB, Worldwide) - 3 source(s): travel, wikipedia, x; Wikipedia views 11.0x vs prior 4-day avg; trending in 2 regions (GB, Worldwide); 55,947 views, 11.0x vs prior 4-day avg; X trend Worldwide #42, 458,470 posts
-- **Star Wars** (heat 82.0; regions: GB, MX, US, Worldwide) - 3 source(s): googlenews, x, youtube; trending in 4 regions (GB, MX, US, Worldwide); X trend US #3, 96,950 posts; Entertainment #1, 5 outlets in cluster; YouTube most popular US/overall #2: 7,093,421 views, 6h old, Star Wars
-- **Sanchez** (heat 80.7; regions: BR, GB) - 3 source(s): chess, googlenews, x; trending in 2 regions (BR, GB); X trend GB #11, 1,048,642 posts; gnews_pt #11, G1
-- **Ryan Gosling** (heat 68.9; regions: GB, MX, US, Worldwide) - 3 source(s): googlenews, x, youtube; trending in 4 regions (GB, MX, US, Worldwide); X trend US #10, 46,315 posts; Top #23, 5 outlets in cluster; YouTube most popular US/overall #28: 47,220 views, 3h old, Emergency Awesome
-- **Alberto Núñez Feijóo** (heat 66.1; regions: MX, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 12.0x vs prior 4-day avg; Wikipedia views 5.6x vs prior 4-day avg; wiki_es #2, 127,763 views, 5.6x vs prior-days avg; X trend MX #22, 32,344 posts
+- **People's Party (Spain)** (heat 100.0; regions: GB) - 4 source(s): googlenews, travel, wikipedia, x; Wikipedia views 5.3x vs prior 4-day avg; 97,698 views, 5.3x vs prior 4-day avg; X trend GB #1, 319,604 posts; Top #11, 5 outlets in cluster
+- **Star Wars: Starfighter** (heat 100.0; regions: GB, MX) - 4 source(s): googlenews, wikipedia, x, youtube; Wikipedia views 33.9x vs prior 4-day avg; trending in 2 regions (GB, MX); 118,726 views, 33.9x vs prior 4-day avg; X trend MX #26, 132,639 posts; Top #24, 5 outlets in cluster
+- **Elecciones generales de España de 2026** (heat 97.0; regions: MX, es-wiki) - 4 source(s): factcheck, googlenews, wikipedia, x; Wikipedia views 2.5x vs prior 4-day avg; Wikipedia views 1.1x vs prior 4-day avg; wiki_es #1, 168,438 views, 2.5x vs prior-days avg; X trend MX #1, 661,883 posts; gnews_es #11, El Financiero
+- **Copa Libertadores da América** (heat 94.0; regions: MX, pt-wiki) - 6 source(s): defense, factcheck, googlenews, travel, wikipedia, x; Wikipedia views 0.5x vs prior 4-day avg; Wikipedia views 0.4x vs prior 4-day avg; wiki_pt #4, 6,241 views, 0.5x vs prior-days avg; X trend MX #20, 392,584 posts; Business #8, 5 outlets in cluster
+- **Maximiliano do México** (heat 94.0; regions: MX, pt-wiki) - 6 source(s): chess, factcheck, googlenews, googletrends, travel, wikipedia; Wikipedia views 0.9x vs prior 4-day avg; trending in 2 regions (MX, pt-wiki); wiki_pt #37, 2,271 views, 0.9x vs prior-days avg; MX: 500+ searches; gnews_es #9, EL PAÍS
+- **Pedro Sánchez** (heat 86.7; regions: GB, MX, es-wiki, pt-wiki) - 3 source(s): chess, wikipedia, x; Wikipedia views 6.3x vs prior 4-day avg; Wikipedia views 3.8x vs prior 4-day avg; wiki_es #3, 93,232 views, 3.8x vs prior-days avg; X trend GB #13, 762,378 posts
+- **Cyber Monday** (heat 85.0; regions: GB) - 4 source(s): googlenews, oddities, x, youtube; X trend GB #32, 78,612 posts; Technology #10, 5 outlets in cluster; YouTube most popular US/science-tech #21: 638,212 views, 21h old, The Deal Guy
+- **Alberto Núñez Feijóo** (heat 65.3; regions: MX, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 6.2x vs prior 4-day avg; Wikipedia views 2.7x vs prior 4-day avg; wiki_es #2, 139,863 views, 2.7x vs prior-days avg; X trend MX #40, 16,100 posts
+- **Argentina** (heat 65.0; regions: MX) - 3 source(s): chess, factcheck, x; X trend MX #42, 172,964 posts
+- **Man City** (heat 62.5; regions: GB) - 2 source(s): googletrends, x; GB: 1000+ searches; X trend GB #23, 31,773 posts
+- **Elizabeth Holmes** (heat 59.6; regions: MX, pt-wiki) - 2 source(s): googlenews, wikipedia; Wikipedia views 0.8x vs prior 4-day avg; Wikipedia views 1.3x vs prior 4-day avg; 103,679 views, 0.8x vs prior 4-day avg; gnews_es #23, Imagen Radio
+- **Partido Socialista Obrero Español** (heat 53.0; regions: MX, es-wiki) - 2 source(s): wikipedia, x; Wikipedia views 3.0x vs prior 4-day avg; trending in 2 regions (MX, es-wiki); wiki_es #27, 14,886 views, 3.0x vs prior-days avg; X trend MX #14, 280,236 posts
 
 ## Cross-source top 5 (by heat)
 
-1. **Pedro Sánchez** (heat 100.0, 4 sources) - 4 source(s): chess, googlenews, wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 6.2x vs prior 4-day avg; wiki_es #5, 51,565 views, 3.7x vs prior-days avg; X trend MX #9, 577,547 posts; gnews_es #11, El Financiero
-   - [x](https://x.com/search?q=Pedro%20S%C3%A1nchez) · [googlenews](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeEVNUHE1TTEwWDRnaHp3clB0dGMyelYzcTRXTDVfLW1zb0xxdk1GVGFnYzFtYkdhZ1hCVnJpMUk3aFFwV01UdVdFZDBOWlRqMHRkQ0lBS1JPcEtzR0JheFhPRjY5djRoU3pBTlh0WkJGOUF2ZUFGM1k1ekRlMDdrOGZ0cHppNGNVbzZPc2dMem9VdlR2enZCTkNtYkJlRkVaQnlyZUlfa2FTejN2NGEwaW02NjVkWlVpbkVJb1lfQmc3OXNBZFYtdk14Rm9EU0d3RGJsR0V6ZVhoMFJnVzNIV0VDcU0xQQ?oc=5) · [wikipedia](https://es.wikipedia.org/wiki/Pedro_S%C3%A1nchez) · [chess](https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVlpZ1JkaVZNSnpHeWs3T2I4YU9Cci1ma09uUkRiSG5xZmNqOXg2eHJjQkhpeS1EQ1A4WHJYT2tnUGs3THhzek5fNGpjN1dBUTlMeTYxa1ZHcWZIR0EtQjdzZlJKMlVCTDhvNGVBbjl2V2wxX0M5MEwzcjNONVhhS1VzOWFiNkVPYjRRRG5yTXRQUQ?oc=5)
-2. **Elecciones generales de España de 2026** (heat 100.0, 4 sources) - 4 source(s): factcheck, googlenews, wikipedia, x; Wikipedia views 11.9x vs prior 4-day avg; Wikipedia views 13.3x vs prior 4-day avg; wiki_es #1, 213,882 views, 11.9x vs prior-days avg; X trend MX #1, 1,073,813 posts; gnews_es #3, EL PAÍS
-   - [x](https://x.com/search?q=Espa%C3%B1a) · [googlenews](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZpUmhMN3dWcmN5UDFGUDloYmhHUlUtaXM1SWNFdVBlXy03TkU4ZW5CQVc3QkViUVlvQ2NVR1hMVVlNQ0FVUHBCZy0zRnhraEdjOTFsVzQ5RnNrZDRwSEt1NzE4WDg1Z0d5X0pjZktvS0dXWlFienZpbFNtb19UVE5zMDl6bGdiRTZzMUdILUNhaUJzcExXTGw1WFpDdVVaWm5FVTlyd3lqSmpLcGI2dzQ5emRNbERlZHY2elRnVkpQeFNwcGNHTTItakY2WHNjVThkRXZiYVpGNTFZ?oc=5) · [wikipedia](https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026) · [factcheck](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UQmxwMUF2OW9PWWxNa09oVHQ0a3VURkc4OUl0b2gxSVp0eU1sY1A3MWo0VUN1ZE14NXN2M3hjb094OGhzTnQ1VHhQV3VUdWhkTHBjX2JR?oc=5)
-3. **Copa Libertadores de América** (heat 94.0, 5 sources) - 5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.5x vs prior 4-day avg; wiki_es #14, 30,946 views, 2.1x vs prior-days avg; X trend MX #33, 382,060 posts; Technology #17, 5 outlets in cluster
-   - [x](https://x.com/search?q=Am%C3%A9rica) · [factcheck](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNDFKMlVmRE9ad1ZQVkJTWm5Pb2tlQlF2WmxFNlYzTkdIRHBPZW9VNFd2Y2YxRk54c3Y4aDNYWW5XUWhxUEEwUjdWWkxwVGpsNGZqdklB?oc=5) · [wikipedia](https://es.wikipedia.org/wiki/Copa_Libertadores_de_Am%C3%A9rica) · [defense](https://news.google.com/rss/articles/CBMif0FVX3lxTE5uYUZIQi1PUVd3U0J3UW40RkxiWVRvNDg2OXV1bnpLRGk2cGZKU01maXZqLXVLaVhnaWRMdHlYcG1uTUxKV0V4YmY0VlVtOUFvTm8yeHpBQldDRndUT2VzY2s4aGdIR0dJOEZxbEJLYTc2US0yakZtY2xNTldxSHM?oc=5)
-4. **Grand Theft Auto VI** (heat 94.0, 4 sources) - 4 source(s): factcheck, googlenews, wikipedia, youtube; Wikipedia views 0.8x vs prior 4-day avg; trending in 2 regions (BR, MX); 95,496 views, 0.8x vs prior 4-day avg; gnews_pt #19, O GLOBO; YouTube most popular US/overall #46: 1,052,520 views, 1h old, ZIMI
-   - [youtube](https://www.youtube.com/watch?v=vMNlFTxigOw) · [youtube](https://www.youtube.com/watch?v=YqDI8mOYZ5E) · [youtube](https://www.youtube.com/watch?v=OLVzsIdJkGs) · [googlenews](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd19mdEtKdEZabTNHNHdCVG1zVi1OMFlJbGtkdWFEREx6NXdZTURHVFFkM3B6WDNnbXRQODVHUEIyb2d2aWpoS3lweF9Id0t4SHpKUGJyU2JZMU5YUDhublRiSVYtQW9Xbm9SeThILUJiMG1LY2NDaUJYTXUzRU9TQVVwVE5mMTlnQ1dPSmp2RTFieXQzTU5KYUljUXJVYjRXZmVOc3BBOUM2QkN4TWdOYUwyMHlHSmxoZUhGOXhiQTJrYUNHcXZLV29VMnR2QkhPTVJhcFFibk8tZFRpMXg5M3ZTMmJ5Y0XSAfYBQVVfeXFMTVVoNG1hVExPMWM5UEZyQ3dJNzBsRFN2RlRHUFB0YktDSUhjZVc2dVo5ZGdaMWtZQjAxRmpmX3puNm1BcFJMbngwUVI1Vng2V0tZZEsyTktHMGZJNXNXT2pRWC1Cc1dUNDhjWS1uRE5kamxrMnZlNGIzbGdRNHFDZFJoYXp2Nmwza3BHVEp1Q0pBb2pqUUxqZnF2M19LOXFjd1owcE9JT1V3LTkxVHhCRVhuMFBHWXVDaks0WExXQmUzQXNKc2d1WkdpRlJuVTZZcTdZZ1NjZFEtdjJwSl9fSEdxX1dYMTg0ZllDdTZON2lqd21pRmJR?oc=5)
-5. **Cyber Monday** (heat 94.0, 4 sources) - 4 source(s): googlenews, oddities, x, youtube; trending in 3 regions (GB, US, Worldwide); X trend US #12, 65,559 posts; Technology #9, 5 outlets in cluster; YouTube most popular US/science-tech #25: 375,414 views, 9h old, The Deal Guy
-   - [x](https://x.com/search?q=Cyber%20Monday) · [x](https://x.com/search?q=Cyber%20Monday) · [x](https://x.com/search?q=Cyber%20Monday) · [oddities](https://www.livescience.com/products/optics/stars-in-your-eyes-these-are-the-best-black-friday-telescopes-smart-telescopes-and-binocular-deals-weve-found-to-raise-your-skywatching-game)
+1. **People's Party (Spain)** (heat 100.0, 4 sources) - 4 source(s): googlenews, travel, wikipedia, x; Wikipedia views 5.3x vs prior 4-day avg; 97,698 views, 5.3x vs prior 4-day avg; X trend GB #1, 319,604 posts; Top #11, 5 outlets in cluster
+   - [x](https://x.com/search?q=Spain) · [wikipedia](https://en.wikipedia.org/wiki/People's_Party_(Spain)) · [travel](https://news.google.com/rss/articles/CBMizgFBVV95cUxNODFQbjFyUHlDYlFKaW1JcWNzQkxadGd1aXllWEhEZDUtOHlVMnFyZFNENlloblpxU2xvS0JsTHY0cFNrbHU4d2t3NTY3c0VJWUh4by1pekY3OGFTNWRHX2RqSXJxMVN5UzhIT1dEcFZ0M1J1UU92UmJEaENnTHFDZ1o5XzZmZXotM1o2dzlLTGZYRHdpZ2RwM2dlWllldGV5QU82ZG90VTcxSldiWnJmVk02U1JJWmNVZlliOEtJcWRBZ1hXS0FXZEs0OEZYZw?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXRoWXoyeUxodnhaOWprZVJFYjI2aVAwS3BSWjRPUHQxbzFraUFKU2x3MGE3T2dxVDdYc0dRZlQtZXZWeU1ES21XNVpxTDJMUDBsLUc4US1WXzNSV3lhU1g5aGhwTmx2NmZoc1ZldjFzXzE4dXR0TmoxaGMzZEk1czdHWXhGRU9BLXJvbkZkdDUwc3l6R0V1UjMyOS1ZY2VNeHBoQXVpNzUtSmg0N25IMThjV2xLZGM?oc=5)
+2. **Star Wars: Starfighter** (heat 100.0, 4 sources) - 4 source(s): googlenews, wikipedia, x, youtube; Wikipedia views 33.9x vs prior 4-day avg; trending in 2 regions (GB, MX); 118,726 views, 33.9x vs prior 4-day avg; X trend MX #26, 132,639 posts; Top #24, 5 outlets in cluster
+   - [youtube](https://www.youtube.com/watch?v=-2--8j4JRcI) · [wikipedia](https://en.wikipedia.org/wiki/Star_Wars:_Starfighter) · [x](https://x.com/search?q=Star%20Wars) · [x](https://x.com/search?q=Star%20Wars)
+3. **Elecciones generales de España de 2026** (heat 97.0, 4 sources) - 4 source(s): factcheck, googlenews, wikipedia, x; Wikipedia views 2.5x vs prior 4-day avg; Wikipedia views 1.1x vs prior 4-day avg; wiki_es #1, 168,438 views, 2.5x vs prior-days avg; X trend MX #1, 661,883 posts; gnews_es #11, El Financiero
+   - [x](https://x.com/search?q=Espa%C3%B1a) · [wikipedia](https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026) · [googlenews](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeEVNUHE1TTEwWDRnaHp3clB0dGMyelYzcTRXTDVfLW1zb0xxdk1GVGFnYzFtYkdhZ1hCVnJpMUk3aFFwV01UdVdFZDBOWlRqMHRkQ0lBS1JPcEtzR0JheFhPRjY5djRoU3pBTlh0WkJGOUF2ZUFGM1k1ekRlMDdrOGZ0cHppNGNVbzZPc2dMem9VdlR2enZCTkNtYkJlRkVaQnlyZUlfa2FTejN2NGEwaW02NjVkWlVpbkVJb1lfQmc3OXNBZFYtdk14Rm9EU0d3RGJsR0V6ZVhoMFJnVzNIV0VDcU0xQQ?oc=5) · [factcheck](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UQmxwMUF2OW9PWWxNa09oVHQ0a3VURkc4OUl0b2gxSVp0eU1sY1A3MWo0VUN1ZE14NXN2M3hjb094OGhzTnQ1VHhQV3VUdWhkTHBjX2JR?oc=5)
+4. **Copa Libertadores da América** (heat 94.0, 6 sources) - 6 source(s): defense, factcheck, googlenews, travel, wikipedia, x; Wikipedia views 0.5x vs prior 4-day avg; Wikipedia views 0.4x vs prior 4-day avg; wiki_pt #4, 6,241 views, 0.5x vs prior-days avg; X trend MX #20, 392,584 posts; Business #8, 5 outlets in cluster
+   - [factcheck](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNDFKMlVmRE9ad1ZQVkJTWm5Pb2tlQlF2WmxFNlYzTkdIRHBPZW9VNFd2Y2YxRk54c3Y4aDNYWW5XUWhxUEEwUjdWWkxwVGpsNGZqdklB?oc=5) · [x](https://x.com/search?q=Am%C3%A9rica) · [travel](https://en.wikivoyage.org/wiki/Central_America) · [travel](https://en.wikivoyage.org/wiki/North_America)
+5. **Maximiliano do México** (heat 94.0, 6 sources) - 6 source(s): chess, factcheck, googlenews, googletrends, travel, wikipedia; Wikipedia views 0.9x vs prior 4-day avg; trending in 2 regions (MX, pt-wiki); wiki_pt #37, 2,271 views, 0.9x vs prior-days avg; MX: 500+ searches; gnews_es #9, EL PAÍS
+   - [googlenews](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZpUmhMN3dWcmN5UDFGUDloYmhHUlUtaXM1SWNFdVBlXy03TkU4ZW5CQVc3QkViUVlvQ2NVR1hMVVlNQ0FVUHBCZy0zRnhraEdjOTFsVzQ5RnNrZDRwSEt1NzE4WDg1Z0d5X0pjZktvS0dXWlFienZpbFNtb19UVE5zMDl6bGdiRTZzMUdILUNhaUJzcExXTGw1WFpDdVVaWm5FVTlyd3lqSmpLcGI2dzQ5emRNbERlZHY2elRnVkpQeFNwcGNHTTItakY2WHNjVThkRXZiYVpGNTFZ?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVQxVk5fNXNuM1BoMFoySEVzUEJlMjNxQkF3UlhnSFd2eG5WYTBOVHdVemRSZWlLY0pGcWhWR09nWW9VTDVuNjMtclZ6UjRucWl6S1kwdGt0Z19RaTB2SjdOdVQ3cERGczhGVlFwWUVfemlZbFlMMzQ4dFFEdElIY3F2VnNmLThUZks5M1Rnam12a1RVOEltZEo3c3lFZDdCVDZZY0Z5cXVMVnpSM3ZnWnBCaVhvYzBTWmdIbUJBX3lpZTdC0gHKAUFVX3lxTFBMLTQtQzZfcmVkbXZVeW5mMGhQUzlncW8wWXRndG1vWkVzMXlLTzIxY0J3SXVMbXA3YjN1dHdpUjFadExwSXJMQnFHRDhtY2c0enNHaVBhdnpmYXlDcl80MnR5ZDdZSEFEVnBsclJONHpJd2xTdDIzNFJiMVc2N1J0UW1Xa25uOHBlSHhnVVFqd0ZVVkFydmZnVjR0Sjd0bVM2RUdKcExiR0NabWRNYXRkSDIyV1E5cFVUaWlNaDdDY05DZlliblRVa3c?oc=5) · [travel](https://en.wikivoyage.org/wiki/Mexico) · [googletrends](https://trends.google.com/trends/explore?geo=MX&q=m%C3%A9xico)
