@@ -158,3 +158,83 @@
 {"t": "2026-12-01T16:00:47+00:00", "keys": ["gadi eisenkot"], "topic": "Gadi Eisenkot", "heat": 22.5, "sources": ["googletrends"]}
 {"t": "2026-12-01T16:00:47+00:00", "keys": ["usaid"], "topic": "USAID", "heat": 22.4, "sources": ["x"]}
 {"t": "2026-12-01T16:00:47+00:00", "keys": ["christmas"], "topic": "Christmas", "heat": 22.3, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["warren buffett"], "topic": "Warren Buffett", "heat": 94.0, "sources": ["googlenews", "googletrends", "hackernews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["michael caine"], "topic": "Michael Caine", "heat": 94.0, "sources": ["googlenews", "hackernews", "x", "youtube"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["star wars starfighter"], "topic": "Star Wars: Starfighter", "heat": 86.3, "sources": ["googlenews", "wikipedia", "youtube"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["grand theft auto 6", "gta 6"], "topic": "Grand Theft Auto VI", "heat": 85.0, "sources": ["factcheck", "googlenews", "hackernews", "wikipedia", "x", "youtube"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["canada"], "topic": "Canadá", "heat": 85.0, "sources": ["defense", "factcheck", "googlenews", "travel", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["amazon"], "topic": "Amazon", "heat": 85.0, "sources": ["googlenews", "hackernews", "travel", "x", "youtube"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["ycse", "you can see everything"], "topic": "You Can See Everything", "heat": 82.2, "sources": ["googlenews", "wikipedia", "youtube"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["voltron"], "topic": "Voltron", "heat": 80.7, "sources": ["googlenews", "x", "youtube"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["nintendo"], "topic": "Nintendo", "heat": 80.7, "sources": ["googlenews", "x", "youtube"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["schumer"], "topic": "Schumer", "heat": 80.7, "sources": ["factcheck", "googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["huw edwards"], "topic": "Huw Edwards", "heat": 79.0, "sources": ["googlenews", "wikipedia", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["neymar"], "topic": "Neymar", "heat": 69.7, "sources": ["googletrends", "wikipedia", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["zacatecas"], "topic": "Zacatecas", "heat": 65.0, "sources": ["googlenews", "googletrends", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["data centers"], "topic": "Data Centers", "heat": 64.2, "sources": ["factcheck", "googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["elecciones generales de espana de 2026", "espana"], "topic": "Elecciones generales de España de 2026", "heat": 61.5, "sources": ["factcheck", "wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["el nino"], "topic": "El Niño", "heat": 60.3, "sources": ["googlenews", "oddities", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["power"], "topic": "Power", "heat": 58.7, "sources": ["googlenews", "googletrends", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["orange county"], "topic": "Orange County", "heat": 56.1, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["jamar cain"], "topic": "Jamar Cain", "heat": 54.7, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["edvinsson"], "topic": "Edvinsson", "heat": 51.8, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["berkshire hathaway"], "topic": "Berkshire Hathaway", "heat": 50.4, "sources": ["googletrends", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["jeffries"], "topic": "Jeffries", "heat": 50.4, "sources": ["factcheck", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["leticia ocampos"], "topic": "Leticia Ocampos", "heat": 49.8, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["von miller"], "topic": "Von Miller", "heat": 49.5, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["el chino"], "topic": "El Chino", "heat": 49.4, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["partido socialista obrero espanol"], "topic": "Partido Socialista Obrero Español", "heat": 47.7, "sources": ["factcheck", "wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["ar 15"], "topic": "AR-15", "heat": 46.7, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["afeganistao"], "topic": "Afeganistão", "heat": 46.5, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["john wayne"], "topic": "John Wayne", "heat": 46.4, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["space station"], "topic": "Space Station", "heat": 44.7, "sources": ["oddities", "space", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["warren buffet"], "topic": "Warren Buffet", "heat": 43.4, "sources": ["googletrends", "hackernews"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["santiago pena"], "topic": "Santiago Peña", "heat": 43.2, "sources": ["factcheck", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["avengers doomsday"], "topic": "Avengers: Doomsday", "heat": 42.3, "sources": ["wikipedia", "youtube"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["faa ground stop"], "topic": "FAA Ground Stop", "heat": 42.1, "sources": ["factcheck", "oddities"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["elche"], "topic": "Elche", "heat": 40.3, "sources": ["googletrends", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["theft"], "topic": "Theft", "heat": 39.3, "sources": ["googlenews", "googletrends"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["carlos valenzuela"], "topic": "Carlos Valenzuela", "heat": 39.1, "sources": ["googletrends", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["jensen huang"], "topic": "Jensen Huang", "heat": 38.5, "sources": ["factcheck", "googlenews"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["pete fairbanks"], "topic": "Pete Fairbanks", "heat": 38.4, "sources": ["googletrends", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["alberto nunez feijoo"], "topic": "Alberto Núñez Feijóo", "heat": 34.4, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["saudi arabia"], "topic": "Saudi Arabia", "heat": 34.2, "sources": ["googlenews", "travel"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["vox political party"], "topic": "Vox (political party)", "heat": 34.1, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["people s party", "people s party spain"], "topic": "People's Party (Spain)", "heat": 33.6, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["blade runner 2099"], "topic": "Blade Runner 2099", "heat": 33.4, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["sri lanka"], "topic": "Sri Lanka", "heat": 33.1, "sources": ["defense", "factcheck"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["pedro sanchez"], "topic": "Pedro Sánchez", "heat": 32.9, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["fernando mendoza"], "topic": "Fernando Mendoza", "heat": 32.3, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["u s army"], "topic": "U.S. Army", "heat": 32.2, "sources": ["defense", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["deshaun watson"], "topic": "Deshaun Watson", "heat": 32.1, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["cuts siri ai daily"], "topic": "Cuts Siri AI Daily", "heat": 31.6, "sources": ["googlenews", "hackernews"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["grover cleveland"], "topic": "Grover Cleveland", "heat": 31.4, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["the sound of music", "the sound of music film"], "topic": "The Sound of Music (film)", "heat": 30.9, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["rest in peace"], "topic": "Rest in Peace", "heat": 30.7, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["northrop grumman"], "topic": "Northrop Grumman", "heat": 30.6, "sources": ["defense", "space"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["southern california"], "topic": "Southern California", "heat": 30.3, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["karla sofia gascon"], "topic": "Karla Sofía Gascón", "heat": 30.3, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["mbappe"], "topic": "Mbappé", "heat": 30.3, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["kirby"], "topic": "Kirby", "heat": 30.1, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["2026 spanish general election"], "topic": "2026 Spanish general election", "heat": 30.1, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["alfred"], "topic": "Alfred", "heat": 29.7, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["andres manuel lopez obrador", "lopez obrador"], "topic": "López Obrador", "heat": 29.5, "sources": ["factcheck", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["van hollen"], "topic": "Van Hollen", "heat": 29.4, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["santiago abascal"], "topic": "Santiago Abascal", "heat": 28.9, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["xokas"], "topic": "Xokas", "heat": 28.9, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["south korean"], "topic": "South Korean", "heat": 28.8, "sources": ["factcheck", "travel"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["rip legend"], "topic": "RIP Legend", "heat": 28.8, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["full list"], "topic": "Full List", "heat": 28.4, "sources": ["googlenews", "travel"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["alfie"], "topic": "Alfie", "heat": 28.4, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["kristin juszczyk"], "topic": "Kristin Juszczyk", "heat": 28.3, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["south america"], "topic": "South America", "heat": 28.1, "sources": ["travel", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["ergo"], "topic": "Ergo", "heat": 27.9, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["2023 spanish general election"], "topic": "2023 Spanish general election", "heat": 27.8, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["zulu"], "topic": "Zulu", "heat": 27.8, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["christopher plummer"], "topic": "Christopher Plummer", "heat": 27.6, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["spectrum super heavy"], "topic": "Spectrum Super Heavy", "heat": 27.4, "sources": ["space", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["coventry"], "topic": "Coventry", "heat": 27.3, "sources": ["x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["ai tools"], "topic": "AI Tools", "heat": 26.9, "sources": ["googlenews", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["julie andrews"], "topic": "Julie Andrews", "heat": 26.9, "sources": ["wikipedia"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["china extends visa free travel"], "topic": "China Extends Visa-Free Travel", "heat": 26.8, "sources": ["travel", "x"]}
+{"t": "2026-12-01T23:21:33+00:00", "keys": ["jose ignacio latorre"], "topic": "José Ignacio Latorre", "heat": 26.6, "sources": ["wikipedia"]}
