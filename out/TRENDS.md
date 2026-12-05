@@ -1,4 +1,4 @@
-# Trends Radar: 2026-12-04 06:19 PM ET
+# Trends Radar: 2026-12-04 09:53 PM ET
 
 Machine-readable: https://trends-radar.pascalicchio.workers.dev/trends.json · Dashboard: https://trends-radar.pascalicchio.workers.dev/
 
@@ -8,10 +8,10 @@ Machine-readable: https://trends-radar.pascalicchio.workers.dev/trends.json · D
 
 - **hackernews**: ok (60 items)
 - **wikipedia**: ok (42 items) - most-read for 2026-12-03Z
-- **googlenews**: ok (246 items)
+- **googlenews**: ok (247 items)
 - **googletrends**: ok (30 items)
 - **reddit**: blocked (0 items) - Waiting for REDDIT_CLIENT_ID + REDDIT_CLIENT_SECRET (Reddit API access needs approval under the Responsible Builder Policy). Anonymous JSON/RSS returns 403 from the box, Cloudflare and GitHub Actions.
-- **x**: ok (358 items) - snapshot captured 2026-12-04T23:18:41+00:00 (0h ago)
+- **x**: ok (358 items) - snapshot captured 2026-12-04T23:18:41+00:00 (4h ago)
 - **youtube**: ok (99 items)
 - **feed:snopes**: ok (20 items)
 - **feed:afp_factcheck**: ok (40 items) - factcheck.afp.com RSS returns 403; read via Google News site: search
@@ -27,7 +27,7 @@ Machine-readable: https://trends-radar.pascalicchio.workers.dev/trends.json · D
 - **feed:wiki_es**: ok (40 items)
 - **feed:wiki_pt**: ok (40 items)
 - **feed:fide**: ok (10 items)
-- **feed:chesscom_news**: ok (25 items)
+- **feed:chesscom_news**: error (0 items) - 403 Client Error: Forbidden for url: https://www.chess.com/rss/news
 - **feed:lichess_blog**: ok (10 items)
 - **feed:lichess_broadcasts**: ok (25 items)
 - **feed:wiki_chess_watch**: ok (13 items)
@@ -37,7 +37,7 @@ Machine-readable: https://trends-radar.pascalicchio.workers.dev/trends.json · D
 - **feed:gnews_overtourism**: ok (40 items)
 - **feed:gnews_airlines**: ok (40 items)
 - **feed:gnews_visa**: ok (40 items)
-- **feed:gnews_travel_news**: ok (38 items)
+- **feed:gnews_travel_news**: ok (39 items)
 - **feed:gnews_christmas_markets**: ok (40 items)
 - **feed:wiki_travel_watch**: ok (8 items)
 - **feed:wikivoyage_top**: ok (40 items)
@@ -46,37 +46,37 @@ Machine-readable: https://trends-radar.pascalicchio.workers.dev/trends.json · D
 - **feed:dod_releases**: ok (20 items)
 - **feed:aaro_news**: ok (8 items) - aaro.mil returns 403; UAP/AARO news via Google News search
 - **feed:gnews_uap**: ok (40 items)
-- **feed:gnews_declassified**: ok (31 items)
+- **feed:gnews_declassified**: ok (28 items)
 - **feed:gnews_weapons_tech**: ok (40 items)
 - **feed:gnews_sof**: ok (40 items)
 - **feed:wiki_military_watch**: ok (16 items)
-- **wikidata_entity_typing**: ok (157 items) - 186 Wikimedia API calls, 0 failed
+- **wikidata_entity_typing**: ok (155 items) - 181 Wikimedia API calls, 0 failed
 - **curated**: ok (9 items)
 - **nager_holidays**: ok (3 items)
 - **hebcal**: ok (1 items)
 - **usno_seasons**: ok (1 items)
-- **launch_library**: error (0 items) - HTTPSConnectionPool(host='ll.thespacedevs.com', port=443): Read timed out. (read timeout=30)
+- **launch_library**: ok (6 items)
 - **wikipedia_films**: ok (8 items)
 - **wikipedia_onthisday**: ok (25 items)
 
 ## Top 5 candidates (by heat)
 
-1. **Grand Theft Auto VI** (heat 94.0) - best fit: none; footage: medium
-2. **Israel** (heat 85.0) - best fit: military-unclassified; footage: high
-   - angle hint: Military engineering explainer: how Israel works, and the part that was classified until recently
-3. **Post-quantum cryptography** (heat 84.1) - best fit: none; footage: high
-4. **Jensen Huang** (heat 83.9) - best fit: intern-broke-it; footage: high
+1. **Jensen Huang** (heat 97.2) - best fit: intern-broke-it; footage: high
    - angle hint: Skit: the intern lets the AI handle Jensen Huang... what could go wrong
-5. **Warren Buffett** (heat 80.7) - best fit: none; footage: high
+2. **Grand Theft Auto VI** (heat 94.0) - best fit: none; footage: medium
+3. **Israel** (heat 85.0) - best fit: none; footage: high
+4. **Warren Buffett** (heat 80.7) - best fit: none; footage: high
+5. **Bitcoin** (heat 80.7) - best fit: intern-broke-it; footage: high
+   - angle hint: Skit: the intern lets the AI handle Bitcoin... what could go wrong
 
 ## Channel picks (top 5 by heat with channel fit)
 
-**Go There Instead** (`go-there-instead`): #56 [Orange County](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkFPVEZsRGNSWldJcFNwTHAyNkd2OTdRX2gzU253ZjI1dU9KeVdXVmpkcU9PRFdMR3R1ZjI4YmdDM09mSmNMcEN1aXFpZDRRS0dSVjU3dmlsXzRRVGVYeWFILXg1dDZiU2NnaGxsd2NscTF5bF9MTEpaeUZxQURjQWpFX3FVU3FpT2QxdlNPLW5idlpYMEE0dXphLVFtQ2gwVEd3ckxaZEE4Z0Q4Z1F3Qm9tbw?oc=5) (heat 36.3, fit 98); #80 [Sri Lanka](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWeDhGYXNvWkJsbGZJLTRmLWdrSTNuUzZ3NThuMURaQ1lmcm5lb25ZeW9IbHd3TXg4RFJYem5RaTNIeHduUm00c2ZxSmlNUFpzWV9WdHZ3dkQ?oc=5) (heat 26.2, fit 90); #259 [Fact Check: No evidence airlines banning vaccinated passengers from flying](https://news.google.com/rss/articles/CBMipwFBVV95cUxNby04NkgwTEtiTEg1eGFfVlFTNXplVG50cUJwNDhUaGR4OUU5Ykc2UWZlblNjSHhGWU9PdEFQcVpNckVQTmIxZUNRMkNfT2ZKODQ4MmN4N3I0WXU0N2M4dWVZWko1Y2dKRlZnSWgyQU0wWUN4MHhTNWJuOEtKUm5YTGRkV0lFdUFEam1XU2x0SFVOQUhySUJHS2poMmRNVXRVRFBpWjhNSQ?oc=5) (heat 15.9, fit 45); #489 [Princeton student detained by ICE at Reagan Airport released from custody after judge's order](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWl5djlxMzQ3cjI3TlRSVzZzN25IcEVnckoxRWZBMnVnSmZ1WWc0YXpQVjlCSm5KVXUwYUtiUDhmRE1vQzdzXzRJY1NTbHFRSHUyWm96cURESGx5SzJkWEgwb1lXZXRuaWZjaklzX2o0REdKSjFnN1hpNmYxanBZbHhOMUIxdw?oc=5) (heat 11.5, fit 45); #515 [Christmas market](https://en.wikipedia.org/wiki/Christmas_market) (heat 11.2, fit 45)
-**The Intern Broke It** (`intern-broke-it`): #4 [Jensen Huang](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzRpVjdDR0U5OGkxR2VqVFZFZ1hrVXdya092SUpPNHNocHo0N1BOZm9KLTVGbjR3TXQ1ODM2V3A3VGlTbFk0M1NLdlFUWlhWMlZ5QXNoYjBpRXRyTWpCaGpfX1VSbUV4TC1QMEpTZUVxNlZnRzV0QncwWGNNTUNoamtVMjF3X0kyVmo1TXhRSlBVa3lY?oc=5) (heat 83.9, fit 90); #6 [Bitcoin](https://x.com/search?q=Bitcoin) (heat 80.7, fit 98); #68 [Middle East](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Sb1Z5X1Myb0dqTG02dks5VUFNWW9pSTRGLUxqcWlGUDYyN3FTTFhLMmZlak5xRGhwcHMwMXk5TGdkdw?oc=5) (heat 29.6, fit 90); #74 [Glitch](https://x.com/search?q=Glitch) (heat 28.3, fit 45); #82 [AI Agents](https://x.com/i/trending/2128715216905003021) (heat 26.1, fit 53)
-**Plan Not Panic** (`plan-not-panic`): #101 [Tornado Warning Columbus Ga](https://trends.google.com/trends/explore?geo=US&q=tornado%20warning%20columbus%20ga) (heat 21.8, fit 45); #223 [These videos don't show the Dec. 1 California flooding](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWxzTUtSSjVrRDI1TjNaWVI5VEo1Uy1VVjdMRXBKWW5QZTdmMnZiUkh0V2x3VGNzMEM3WHRpb3oxZW9wUlpEdjdoTVYyeVEySGlYdmRnVWYzTm8zZ3J3NGJlUFEyemhzX09GQkNQUkVWcmxYVjFpdng4LS0yc0RWU29mNFVOTXZxSjdNLVlKV0RNNFUxc0lWZ1BRMDZKS0cy?oc=5) (heat 17.0, fit 45); #233 [Fact Check: Mass blackout warning attributed online to Britain's National Grid is fake](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlRlODhOb1h4YzVOcEZrb0VlWU1jUHI3VEE1VHFNMkU2WkxyRUV2OHlHdHJmUHNOQ3k0cmtrbnYta09FeEpfX0ZXaFR4QVY5SjRVaEtOdVhyLUlWenVTZzZtY2Vic3VRaWZEZzFIX1JXQVc0LWpSWGdGUFhQMzhrTXpfNFB6R2tfdGZYZTlhY2k2Rjl1VVNfVlNrbFJqTWxfeHF3eU1ZOFpJbTgzUmFiQ3pJQlZpa3Z2?oc=5) (heat 16.7, fit 45); #240 [Second child dies of measles in New York, bringing nationwide death toll to 16](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnRXeUQyckdjQzRNeU84Z21yVWFGU2JpZ2x0RHotVjU3WTBld01XMHJoemR3a0k1TFA5ZzREY2J5R3NoOW1XQlVQV2NXNjJNVUhycTFHZmZrcXBiU2Z1NnU3d3htNFZWbUxNU2pucGJYbkRsX3FzQlFfRkE0Z0d6RkxOVXpvMF9EMDN5RG9RTHdMMFdBdTRaT3N2c19CMkNT?oc=5) (heat 16.5, fit 45); #250 [Disease Experts Propose National Criteria for What Counts as a Measles Death](https://news.google.com/rss/articles/CBMie0FVX3lxTE12cnBEdTduNllUYjFQZFY1NnI2dXF3MG1RS0s3VF9nMXdPVk5mV0FELTRRMFBFMnkzY2JCNTRzVVhfQUhFVWtzenR2bk4wVjExRHJTQ2JaanhPa3RxU2RsWDZFQmdOZUcxMjNZQUhxa1VldGpDRjMwQzNhbw?oc=5) (heat 16.1, fit 45)
-**Silver Paradox** (`silver-paradox`): #266 [Watch: Webcam Films UFO Vanishing Behind Mexican Volcano](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVBrbG1fU1EwNlAtSlU1dUhZblM1Zjg5aWZ3dElDend0THlBb1I4a2JqcEFSWE80YVpVQzRaa0hHTlgwbDlqUG1odVRWNDF1YmtaWG5ieTBSTzZObGNRQkZJZGtpNTVGVnBkWkppclNUbGhqcjlnMWVrQmQ5M096V25RZFM5UzRoMDhtcW1UTFZHLS1NVEhWUFREcw?oc=5) (heat 15.8, fit 45); #297 [Watch: Unsettling 'Mystery Creature' Filmed in San Diego](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVpMbjhtVkZmanJlR2VKaHFhaGVYRHh0U2ptZVdHRTkyMER6WGFiaWd1R09yNDZ0OURqMV9jc0tKNjlIZXZRYktKd0pqN2JzaXo1Zm9SbkpYUlJ2OHMwOG9lNU8wMDB1M0dsOEtUWHBmMzlaZld3WUdab0hyb0dTV2lCOFR2S0MxbEU4RENMTTZWRFNROU5wcQ?oc=5) (heat 15.2, fit 45); #316 [Hundreds of human skulls discovered at site of ancient Roman battle in Spain](https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars) (heat 14.8, fit 53); #427 [What is Paranormal Date and Conspiracy Date?](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTDl6NXhmQWZCVUR5NDdITUJlQ3ZHNTU3X0kyRjdRNTlQeTZfVml5UEJDbVpFN0xDcnZxeEdxSE1IZkJpeWh2SkJYZ0NBeGFzYm9FbXpJZDJMa29hcmJObzZuelFpYnFVSEJLNU9UWmlRNi1PVTl5TktsZEN1S1p4Rlhub3Jza1dUQXZTT0RZazNONDdmNC1MRXhiQjJQVm5wczk3ODJ1UmZ1R1hp?oc=5) (heat 12.8, fit 45); #487 [Doctors and nurses fell ill while treating 'Toxic Lady' with ammonia-like smell, and the reason why is a mystery](https://www.livescience.com/health/doctors-and-nurses-fell-ill-while-treating-toxic-lady-with-ammonia-like-smell-and-the-reason-why-is-a-mystery-diagnostic-dilemma) (heat 11.6, fit 45)
-**Chess Blunder Club / Clube do Vacilo** (`chess-blunder-club`): #14 [World Championship](https://www.youtube.com/watch?v=pVTcnga1HDw) (heat 63.9, fit 100); #35 [World Chess Championship](https://en.wikipedia.org/wiki/World_Chess_Championship_2026) (heat 46.5, fit 90); #507 [Javokhir Sindarov](https://en.wikipedia.org/wiki/Javokhir_Sindarov) (heat 11.2, fit 90); #519 [Magnus Carlsen](https://en.wikipedia.org/wiki/Magnus_Carlsen) (heat 11.1, fit 90); #520 [Gukesh Dommaraju](https://en.wikipedia.org/wiki/Gukesh_Dommaraju) (heat 11.1, fit 90)
-**Military Unclassified** (`military-unclassified`): #2 [Israel](https://x.com/search?q=Israel) (heat 85.0, fit 100); #67 [Lightning II](https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II) (heat 30.2, fit 100); #262 [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://news.ycombinator.com/item?id=50762585) (heat 15.8, fit 45); #266 [Watch: Webcam Films UFO Vanishing Behind Mexican Volcano](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVBrbG1fU1EwNlAtSlU1dUhZblM1Zjg5aWZ3dElDend0THlBb1I4a2JqcEFSWE80YVpVQzRaa0hHTlgwbDlqUG1odVRWNDF1YmtaWG5ieTBSTzZObGNRQkZJZGtpNTVGVnBkWkppclNUbGhqcjlnMWVrQmQ5M096V25RZFM5UzRoMDhtcW1UTFZHLS1NVEhWUFREcw?oc=5) (heat 15.8, fit 45); #268 [Footage of Cairo fuel tanker fire misrepresented as military unrest in China's capital](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBja2U3MlFsYnIwU3BhTVo1eVVSY2hVeVU2ZTA3TjJhcVJXQkpBSFYzZ2lZOXBpNWt2b1BLWWRhOF9jSGkxZjljUUJqQmxuT3VURGRIZ1VvTUE?oc=5) (heat 15.7, fit 45)
+**Go There Instead** (`go-there-instead`): #56 [Saudi Arabia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT19Da1lXd3RvTzR4MndVYmZSMjc2MGo0clhwc1F5RC1XQy1Hd2dJcl80cEMyR3RBN1dTcXFncmpDbk1HUVJCNXg2UkhveWtWNlpBNlNON2QwVzNRZGp5akVxblBwUl9yeDBFWEo3SG9wd2JId0JaeVVfejBMY2FJTmpkUzUxeDRRYjdUc04xdVEtTE9nelpQSHVmWGFkakxJT2pJTG9nby00S1MtX0V3?oc=5) (heat 34.5, fit 90); #80 [Sri Lanka](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWeDhGYXNvWkJsbGZJLTRmLWdrSTNuUzZ3NThuMURaQ1lmcm5lb25ZeW9IbHd3TXg4RFJYem5RaTNIeHduUm00c2ZxSmlNUFpzWV9WdHZ3dkQ?oc=5) (heat 26.2, fit 90); #260 [Fact Check: No evidence airlines banning vaccinated passengers from flying](https://news.google.com/rss/articles/CBMipwFBVV95cUxNby04NkgwTEtiTEg1eGFfVlFTNXplVG50cUJwNDhUaGR4OUU5Ykc2UWZlblNjSHhGWU9PdEFQcVpNckVQTmIxZUNRMkNfT2ZKODQ4MmN4N3I0WXU0N2M4dWVZWko1Y2dKRlZnSWgyQU0wWUN4MHhTNWJuOEtKUm5YTGRkV0lFdUFEam1XU2x0SFVOQUhySUJHS2poMmRNVXRVRFBpWjhNSQ?oc=5) (heat 15.9, fit 45); #445 [Crocodile attacks tourist near popular oceanfront resort as crowd hurls chairs](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2pVam1yNE5tb1FwM01IcnlLVVY1U0VsZFdJbDhUX3pQdE5tWDVGTkM3aGVESXV0bXhRRUlNRXJIcHN4ZnNKMDVtQ1B5ek9Dd2x4QktUYkpoZTdvaW9KUGQtUzdQeFktMUt6Rnd4SGdBNDNMX3NSaEZwbVBuLWNRN2k1V2F6SENHWW1yNTVsSnQxR3MtMVc5dDhGZ2pqTF9FWXM2SUZ6ZS00QdIBrwFBVV95cUxOVzJnT0NzSjdDaHVjdVdqUVg1Q2EwcFBJa1AzYU94bXNsWnVzVUdyZHl6S21wVGRxeU11M3p4dzNDM3JSVEktTHRiV0dDSFhQdjluN0R5S1NEWDhBa3FPQWxRMkp2YWpkTW1qaG1pVzc0UlFQU1J2ZFJMRHZuS0NJRmxiV21EOW9NNFEyNVFCcU5vSENBSVFaS0FXeXhPaFV0ZjJybTVzTk52MnRmTUhr?oc=5) (heat 12.4, fit 45); #522 [Christmas market](https://en.wikipedia.org/wiki/Christmas_market) (heat 11.2, fit 45)
+**The Intern Broke It** (`intern-broke-it`): #1 [Jensen Huang](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzRpVjdDR0U5OGkxR2VqVFZFZ1hrVXdya092SUpPNHNocHo0N1BOZm9KLTVGbjR3TXQ1ODM2V3A3VGlTbFk0M1NLdlFUWlhWMlZ5QXNoYjBpRXRyTWpCaGpfX1VSbUV4TC1QMEpTZUVxNlZnRzV0QncwWGNNTUNoamtVMjF3X0kyVmo1TXhRSlBVa3lY?oc=5) (heat 97.2, fit 90); #5 [Bitcoin](https://x.com/search?q=Bitcoin) (heat 80.7, fit 90); #69 [Middle East](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Sb1Z5X1Myb0dqTG02dks5VUFNWW9pSTRGLUxqcWlGUDYyN3FTTFhLMmZlak5xRGhwcHMwMXk5TGdkdw?oc=5) (heat 29.7, fit 90); #74 [Glitch](https://x.com/search?q=Glitch) (heat 28.3, fit 45); #82 [AI Agents](https://x.com/i/trending/2128715216905003021) (heat 26.1, fit 53)
+**Plan Not Panic** (`plan-not-panic`): #223 [These videos don't show the Dec. 1 California flooding](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWxzTUtSSjVrRDI1TjNaWVI5VEo1Uy1VVjdMRXBKWW5QZTdmMnZiUkh0V2x3VGNzMEM3WHRpb3oxZW9wUlpEdjdoTVYyeVEySGlYdmRnVWYzTm8zZ3J3NGJlUFEyemhzX09GQkNQUkVWcmxYVjFpdng4LS0yc0RWU29mNFVOTXZxSjdNLVlKV0RNNFUxc0lWZ1BRMDZKS0cy?oc=5) (heat 17.0, fit 45); #231 [Fact Check: Mass blackout warning attributed online to Britain's National Grid is fake](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlRlODhOb1h4YzVOcEZrb0VlWU1jUHI3VEE1VHFNMkU2WkxyRUV2OHlHdHJmUHNOQ3k0cmtrbnYta09FeEpfX0ZXaFR4QVY5SjRVaEtOdVhyLUlWenVTZzZtY2Vic3VRaWZEZzFIX1JXQVc0LWpSWGdGUFhQMzhrTXpfNFB6R2tfdGZYZTlhY2k2Rjl1VVNfVlNrbFJqTWxfeHF3eU1ZOFpJbTgzUmFiQ3pJQlZpa3Z2?oc=5) (heat 16.7, fit 45); #239 [Second child in New York State dies from measles outbreak](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c?oc=5) (heat 16.5, fit 90); #267 [Watch: Webcam Films UFO Vanishing Behind Mexican Volcano](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVBrbG1fU1EwNlAtSlU1dUhZblM1Zjg5aWZ3dElDend0THlBb1I4a2JqcEFSWE80YVpVQzRaa0hHTlgwbDlqUG1odVRWNDF1YmtaWG5ieTBSTzZObGNRQkZJZGtpNTVGVnBkWkppclNUbGhqcjlnMWVrQmQ5M096V25RZFM5UzRoMDhtcW1UTFZHLS1NVEhWUFREcw?oc=5) (heat 15.8, fit 45); #277 [Do you need a measles booster? Experts say some adults should get one.](https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one) (heat 15.6, fit 45)
+**Silver Paradox** (`silver-paradox`): #238 [Ancient Fossils Reveal a Mysterious Human Lineage in Southern China](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVURZLXJWSWRES0xqM09QRE5PbzNZUTg2QlNmYTNhZll1RUd2X3NKNmhZSno1NVBzeHFEcWhyUldIMVhOVm5kZjJ4Rmw5NGk3TkJGdEc5ZVpIV3FCTEdIZEo2UmFfRlVEVURmNjFhVTc4SmRmOE52eDYxaHg1NC1SQ3A1UHRJSHpEamJPZEx6SXZpbmhYWW9tRDJJaS0?oc=5) (heat 16.5, fit 45); #267 [Watch: Webcam Films UFO Vanishing Behind Mexican Volcano](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVBrbG1fU1EwNlAtSlU1dUhZblM1Zjg5aWZ3dElDend0THlBb1I4a2JqcEFSWE80YVpVQzRaa0hHTlgwbDlqUG1odVRWNDF1YmtaWG5ieTBSTzZObGNRQkZJZGtpNTVGVnBkWkppclNUbGhqcjlnMWVrQmQ5M096V25RZFM5UzRoMDhtcW1UTFZHLS1NVEhWUFREcw?oc=5) (heat 15.8, fit 45); #297 [Watch: Unsettling 'Mystery Creature' Filmed in San Diego](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVpMbjhtVkZmanJlR2VKaHFhaGVYRHh0U2ptZVdHRTkyMER6WGFiaWd1R09yNDZ0OURqMV9jc0tKNjlIZXZRYktKd0pqN2JzaXo1Zm9SbkpYUlJ2OHMwOG9lNU8wMDB1M0dsOEtUWHBmMzlaZld3WUdab0hyb0dTV2lCOFR2S0MxbEU4RENMTTZWRFNROU5wcQ?oc=5) (heat 15.2, fit 45); #318 [Hundreds of human skulls discovered at site of ancient Roman battle in Spain](https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars) (heat 14.8, fit 53); #409 [What is Paranormal Date and Conspiracy Date?](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTDl6NXhmQWZCVUR5NDdITUJlQ3ZHNTU3X0kyRjdRNTlQeTZfVml5UEJDbVpFN0xDcnZxeEdxSE1IZkJpeWh2SkJYZ0NBeGFzYm9FbXpJZDJMa29hcmJObzZuelFpYnFVSEJLNU9UWmlRNi1PVTl5TktsZEN1S1p4Rlhub3Jza1dUQXZTT0RZazNONDdmNC1MRXhiQjJQVm5wczk3ODJ1UmZ1R1hp?oc=5) (heat 13.1, fit 45)
+**Chess Blunder Club / Clube do Vacilo** (`chess-blunder-club`): #33 [World Chess Championship](https://en.wikipedia.org/wiki/World_Chess_Championship_2026) (heat 45.5, fit 90); #81 [World Championship](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEQ4YXlVaTRaOE5rVER6MUhyQzZXOHREcXZvcnpKdDFXZVV4RXVQV05FU01LZHlrY2ltRHRUejJuYzl1Z0VVenNfNU1Qc0lYN2dDNndVRkF1OHN6QnhuOUk2OFlmVlNsd3J3QTdoaEp1c1M0dlJIN3l3S3lYQ1I5NGRjdUphRGVyY3V0X3pSNUh2a0RYQkplaHVtMTZMZXBnWkpmWjRLZWZqUTFpZWZIRnY1MFlsMFRxaGZPQQ?oc=5) (heat 26.1, fit 100); #514 [Javokhir Sindarov](https://en.wikipedia.org/wiki/Javokhir_Sindarov) (heat 11.2, fit 90); #526 [Magnus Carlsen](https://en.wikipedia.org/wiki/Magnus_Carlsen) (heat 11.1, fit 90); #527 [Gukesh Dommaraju](https://en.wikipedia.org/wiki/Gukesh_Dommaraju) (heat 11.1, fit 90)
+**Military Unclassified** (`military-unclassified`): #68 [Lightning II](https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II) (heat 30.2, fit 100); #244 [US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5) (heat 16.3, fit 53); #259 [Supreme Court clears way for first U.S. military execution in 65 years](https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5) (heat 15.9, fit 45); #263 [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://news.ycombinator.com/item?id=50762585) (heat 15.8, fit 45); #267 [Watch: Webcam Films UFO Vanishing Behind Mexican Volcano](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVBrbG1fU1EwNlAtSlU1dUhZblM1Zjg5aWZ3dElDend0THlBb1I4a2JqcEFSWE80YVpVQzRaa0hHTlgwbDlqUG1odVRWNDF1YmtaWG5ieTBSTzZObGNRQkZJZGtpNTVGVnBkWkppclNUbGhqcjlnMWVrQmQ5M096V25RZFM5UzRoMDhtcW1UTFZHLS1NVEhWUFREcw?oc=5) (heat 15.8, fit 45)
 
 ### Niche feed: go-there-instead
 
@@ -119,29 +119,30 @@ Machine-readable: https://trends-radar.pascalicchio.workers.dev/trends.json · D
 
 ## Happened in the last 7 days (space, NASA, DoD, AARO)
 
-- 2026-12-04 [SpaceX launches Canadian radar-imaging satellites from Cape Canaveral](https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/) (spaceflight_news)
--  [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/) (nasa_news)
+- 2026-12-05 [Sols 5091-5096: The Little Camera That Could](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/) (spaceflight_news)
 -  [Secretary of War General Officer Announcements for December 4, 2026](https://www.war.gov/News/Releases/Release/Article/4669098/secretary-of-war-general-officer-announcements-for-december-4-2026/) (dod_releases)
 -  [MIT’s “Confronting Unknowns” Returns in 2027 With a Focus on UAP Science and Aerospace Security](https://news.google.com/rss/articles/CBMivAFBVV95cUxNa21jR1hIMVoxNl90N2h2YzFhY01GQTAzSkpyY3FuSktDWmFtak53YUo4cFlJSlJtekNuZ244MmFsd3ljUzNmRnhnbC12THRZNkxGdmtFZlJ5dXpoOHBBZDJhWnpsM0VnbW1JbWVXeFo2MWU5TjFUbUJjSUtWLVVhVm02a2pRU0Zua3pZNmUwU0VLSWhnWS03V21zRlZ0OU8tbFhVbmlETDNjU3BLeDhRZGE5ek9kSDJkS0pzYw?oc=5) (aaro_news)
-- 2026-12-04 [Ship 43 set for static fire as Booster 24 preps for KSC](https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/) (spaceflight_news)
--  [NASA, Italy to Provide Update on Moon Base Plans](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/) (nasa_news)
+- 2026-12-04 [SpaceX launches Canadian radar-imaging satellites from Cape Canaveral](https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/) (spaceflight_news)
+-  [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/) (nasa_news)
 -  [Combined Space Operations Initiative Principals' Board Convenes in Norway](https://www.war.gov/News/Releases/Release/Article/4668721/combined-space-operations-initiative-principals-board-convenes-in-norway/) (dod_releases)
 -  [Shadow Theories Ep 8: The Aguadilla UFO — It Split in Two, Then the Government Filed It Away!](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51dmpFRzRLbFNRRzhieEJfaTN1M29ZSTNSdm0xTVBlMkFZXzBhTTdQSlJYMDBfWWNQbDhLVUZGMVY3dw?oc=5) (aaro_news)
--  [NASA Volunteers Tracked Artemis II, Could Help Future Missions](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/) (nasa_news)
+- 2026-12-04 [Ship 43 set for static fire as Booster 24 preps for KSC](https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/) (spaceflight_news)
+-  [NASA, Italy to Provide Update on Moon Base Plans](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/) (nasa_news)
 -  [Project Agincourt Establishes Accelerated Milestones to Launch U.S. Autonomous Warfare Command by October 2027](https://www.war.gov/News/Releases/Release/Article/4668362/project-agincourt-establishes-accelerated-milestones-to-launch-us-autonomous-wa/) (dod_releases)
 -  [16 Reports of Trianguloid Objects Flying in the Sky](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUmZUZzVFV3dBelJ0eDZzRDYza29JV1F5MnBPZzhqd05mRTdVd2tUNUlvaV9lU2ZlWFdCZEE1RHBXaGFsckFOb21fTk9uNnJkUnhPWGdhelNPSnZMamg4MS1BcG00Mk1YOXROdWkzLUoya1NfcGdXUGdENF9jNU0?oc=5) (aaro_news)
--  [APOD: 2026 December 4 – Northern Mercury from BepiColombo](https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/) (nasa_news)
+-  [NASA Volunteers Tracked Artemis II, Could Help Future Missions](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/) (nasa_news)
 -  [Gillibrand: AARO’s Public UFO Reporting Tool Is Late and a Key Report Is Missing](https://news.google.com/rss/articles/CBMifkFVX3lxTE1WcUhkbzA0MFVDQTBjUDkwWnRLYU81a3N5aFk1bW5iYjVaRGJ6WTlrcFJiMTR1a0xqTEtsWGF6MFJSV2FWdC1VVFpnLVNKbV9Yd1RtNkdyQTdOemxucG10dTlPdWllMGVUS3NMRTJDbUw2d3U3dy1heVZTbzJPUQ?oc=5) (aaro_news)
-- 2026-12-04 [Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract](https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/) (spaceflight_news)
--  [Major Storm Soaks Southern California](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/) (nasa_news)
+-  [APOD: 2026 December 4 – Northern Mercury from BepiColombo](https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/) (nasa_news)
 -  [Department of War and Seven Countries Pursue Common Battery Standards to Strengthen Military Readiness](https://www.war.gov/News/Releases/Release/Article/4662737/department-of-war-and-seven-countries-pursue-common-battery-standards-to-streng/) (dod_releases)
 -  [UAP Disclosure Act 2026: Will It Survive the Final NDAA?](https://news.google.com/rss/articles/CBMidkFVX3lxTE91b3dDSER6cXdsN3QzVEUxaGlDNU5jdkRxdFgxeV9QVjFjWXZNYndPMVNONkZES1hLcWVaTVlKdG8tRU1SMzVCaE9MalJScWVqM3N0UUkyRG9XcV9oLTh0TFdYV3BVREl2YUxuckt3WlFHcUQ2aHc?oc=5) (aaro_news)
--  [NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years](https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/) (nasa_news)
+- 2026-12-04 [Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract](https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/) (spaceflight_news)
+-  [Major Storm Soaks Southern California](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/) (nasa_news)
 -  [Readout of Secretary of War Pete Hegseth's Meeting With Turkish Minister of National Defense Yaşar Güler](https://www.war.gov/News/Releases/Release/Article/4661481/readout-of-secretary-of-war-pete-hegseths-meeting-with-turkish-minister-of-nati/) (dod_releases)
 -  [Silent Black Triangle Seen by Federal Agents: Pentagon Files](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUs4eEkwa2g5UXlIbkNUakdSYkNJbjdpQTdCa01GajNTMHFPZHk1TldyWUpKenNoM0RDdlZOaGhKYWE2UGFldjlRNDlORG9henU3VHlfaktCTW5rSktxcXBVbUtyVmFKb3ZPVFVldVhSbG42T0pCM29UczU2ejM5QTVR?oc=5) (aaro_news)
 
 ## Desk: factcheck
 
+- [Did NBC remove Christopher Columbus' name from 'Frosty the Snowman' broadcast?](https://www.snopes.com/fact-check/nbc-remove-columbus-frosty-snowman/) (snopes)
 - [Was Mamdani 'furious' about Illinois marching band's Times Square performance?](https://www.snopes.com/fact-check/mamdani-furious-marching-band/) (snopes)
 - [Did Trump share post calling Warren Buffett's life 'wasted'?](https://www.snopes.com/fact-check/trump-warren-buffett-overrated-post/) (snopes)
 - [Is 'California Backyard Barbecue Permit Act of 2027' real?](https://www.snopes.com/fact-check/satire-california-grilling-permit/) (snopes)
@@ -153,7 +154,6 @@ Machine-readable: https://trends-radar.pascalicchio.workers.dev/trends.json · D
 - [Did Trump paint antique George Washington statue in Oval Office gold? We took a look](https://www.snopes.com/news/2026/12/04/trump-george-washington-statue-gold/) (snopes)
 - [Denmark banned burqas and niqabs in public, but law was passed in 2018](https://www.snopes.com/fact-check/denmark-burqa-niqab-ban/) (snopes)
 - [Did Singapore PM say Trump admin blocked investigation into alleged Nvidia-linked spy?](https://www.snopes.com/fact-check/singapore-nvidia-spy/) (snopes)
-- [Did Charlotte school district pay $95K settlement for removing Charlie Kirk memorial?](https://www.snopes.com/fact-check/charlie-kirk-memorial-lawsuit-charlotte/) (snopes)
 
 ## Desk: oddities
 
@@ -172,155 +172,153 @@ Machine-readable: https://trends-radar.pascalicchio.workers.dev/trends.json · D
 
 ## Hot now
 
-### 1. Grand Theft Auto VI  (heat 94.0, steady)
-- Why: 5 source(s): factcheck, googlenews, googletrends, wikipedia, youtube; Wikipedia views 0.7x vs prior 4-day avg; trending in 2 regions (BR, MX); 61,793 views, 0.7x vs prior 4-day avg; MX: 500+ searches; gnews_pt #20, Adrenaline
-- Fit: no channel fit
-- Footage (info only): medium - Wikimedia Commons (video): 0; Internet Archive (movies): 132; NASA Image & Video Library (video): 0; Library of Congress (film & video): err
-- Links: [googlenews](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZjluWlNFQzFHMVhSMlFNdFRVczhtZE51aVRtQ25IMy0td0t1S0NRZ2xZUmJ5UmJuY29McmFUaXAyU25sVTU1Y0RHcHpCeTEwWWlfS2xxN2hFNjFOOFlZTVkxa0ZlX2p2b2Q3LWtaVk14MnYtTWxSdDFHNnhyWWNKZnltQy1EZERCd25kel8tNHI5OWFvenk3N2FiMGhPY0l2NThuY3ZTMA?oc=5) · [wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) · [factcheck](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjBaeTRsU0xMam42VXduZTNtdUhfYWt3Yk12SExLdmM0Yl9hbEgzVi10blNTdG5Sd3QwSzVKUlc4M05TV0U4NEJneEpoWUh0T3JENkNqakEwQTlRVGVPTVBOczFRRWRTY1lFVzJDamlTZEp0ZHVUR09pckhzeEtlTDdvQUxqa1E?oc=5) · [googletrends](https://trends.google.com/trends/explore?geo=MX&q=gta%20vi%20pc) · [googlenews](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFBYVnZsLXNSTlpmRHVBbm5kUHhOZjl2WUVtVE41Z25LR0RJM2VLQ2RfUmM5bWkxMW9jcU9DMGVvaktKWHZNbG1IdlFpT1FINWZfeFk0eG1tSDI4ZldFU2tkcGctX0ZmMkwyV1J6TDhYQklCWVFITmVTVVdRVkFQXzJJTmlMc3JleWNzSmRBTdIBlAFBVV95cUxOUVB2SGV3cWduTkZnNmVvS3BtOHR3T1R1VFZQLVdMODhWRW51ZnQtU2lyNkVnV3luOENYWi1zQUE5UWo3cXV3R1ZnRHZxLWJxbFJOVnJ0Sk1UcUl0MGItTF9wSERxTVVIcUdIb21vcG1mc2I2WW93V2JnLVZXOWZwVEg2ck82bGZJNy1VUXd5ZTU5SHZB?oc=5)
-
-### 2. Israel  (heat 85.0, steady)
-- Why: 5 source(s): defense, factcheck, googlenews, oddities, x; X trend MX #25, 358,881 posts; gnews_es #27, MARCA
-- Fit: MU 100
-- Angle hint (military-unclassified): Military engineering explainer: how Israel works, and the part that was classified until recently
-- Footage (info only): high - Wikimedia Commons (video): 5744; Internet Archive (movies): 37747; NASA Image & Video Library (video): 0; Library of Congress (film & video): 715
-- Links: [x](https://x.com/search?q=Israel) · [googlenews](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUFMZmszNGJfRkJfZTZQMlEwUUxPcGsyS3V2bTNpb2p3bjR4NDcybW1odTFQc1l0ZkpIXzRfTzl6Zl9hMHk1QlFUbzZCTE1ZWTB1MG5xYnhUZlVRWjR0M1FpcHVXeS1CWjRBbTlIY0NGYkVRNjJ0djZUbkhLX2ZrTzYyT0toMWtBZDNtX2VWSnF0VWFlTUl2cm82bHBENDI1dUNUbdIBpAFBVV95cUxNWVhUS1oyTWhvb2VYX1hITlVCbEp0Wk1iTC0yYnhRd18xVmhBX0hOS3hFMVJENEpSZ1YtNExISXc1V2sxMkVEWkFoUHN4eTBPT1pVaTlEWFhmdGZJM3Q3RHY5WFFWejZWT3pIYk5FeEtKV0FFN0pkRXVfQnBsY1dhTHFZa0w0b1pyQzRVYlpQQTM2TTJOZGljWGJ0bF9QWVBaMGFYMQ?oc=5) · [oddities](https://www.livescience.com/archaeology/middle-east/1-000-year-old-magic-bowls-discovered-in-israel-are-covered-with-pseudo-arabic-writing-meant-to-ward-off-the-evil-eye) · [oddities](https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah) · [defense](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMFlxM1haZnhId2tPeVZvX1B6MExmQUM3bG5za2JBN1BjaFlhUm94eXY2ZGtSSlYxR1o1NHlteV9KdGNwLS00TjhlbEFJbkI2T0wtZDUzU2hIOTFrWlBGeU5DNzNyTi1paUV3YzM4cVZMWHV1SHAxOUxIcWZzeHpZMVhIMVJ0VmduVnNxTlFNOGNra0tNZkRuQVdiU2xqRjZPWExKb0dkYTBjSmNmUUVKWGV2WkNKZWwxeVRUbmh3T2xHaWpmTnZfenQ4aEg3cG4zdzNXcmJuU1plbC1XVWhBaUNSMm5iNEk2RnZTazNKemhHZDJR?oc=5)
-
-### 3. Post-quantum cryptography  (heat 84.1, steady)
-- Why: 3 source(s): hackernews, oddities, wikipedia; Wikipedia views 13.8x vs prior 4-day avg; 46,412 views, 13.8x vs prior 4-day avg; 2757 pts, 1295 comments, 55h old
-- Fit: no channel fit
-- Footage (info only): high - Wikimedia Commons (video): 11; Internet Archive (movies): 6; NASA Image & Video Library (video): 0; Library of Congress (film & video): 3
-- Links: [hackernews](https://news.ycombinator.com/item?id=50730738) · [oddities](https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable) · [wikipedia](https://en.wikipedia.org/wiki/Post-quantum_cryptography)
-
-### 4. Jensen Huang  (heat 83.9, rising)
-- Why: 3 source(s): factcheck, googlenews, wikipedia; Wikipedia views 4.3x vs prior 4-day avg; 170,058 views, 4.3x vs prior 4-day avg; gnews_es #13, BBC
+### 1. Jensen Huang  (heat 97.2, rising)
+- Why: 4 source(s): factcheck, googlenews, hackernews, wikipedia; Wikipedia views 4.3x vs prior 4-day avg; 170,058 views, 4.3x vs prior 4-day avg; gnews_es #12, BBC; 16 pts, 2 comments, 3h old
 - Fit: TIBI 90
 - Angle hint (intern-broke-it): Skit: the intern lets the AI handle Jensen Huang... what could go wrong
-- Footage (info only): high - Wikimedia Commons (video): 4; Internet Archive (movies): 129; NASA Image & Video Library (video): 0; Library of Congress (film & video): err
-- Links: [factcheck](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzRpVjdDR0U5OGkxR2VqVFZFZ1hrVXdya092SUpPNHNocHo0N1BOZm9KLTVGbjR3TXQ1ODM2V3A3VGlTbFk0M1NLdlFUWlhWMlZ5QXNoYjBpRXRyTWpCaGpfX1VSbUV4TC1QMEpTZUVxNlZnRzV0QncwWGNNTUNoamtVMjF3X0kyVmo1TXhRSlBVa3lY?oc=5) · [wikipedia](https://en.wikipedia.org/wiki/Jensen_Huang) · [googlenews](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2QTVZTy1DQXZDcWFfSlNnZEl5U0xQRmNvVGJqa1U1cldhQkc3UVhkUkZ4Q1Nxay1mSXBobGtxbzdPLUFVUERvM3d4dDJ3UXowWVY4NzJidE5pcTJi0gFiQVVfeXFMTUg1VEhGWjNQRC1wWkRuZnRZZ2JDOVlOaU50Tl80Z3R3dllHQXhIRk1IM0FZNnJ1V08zVWxUWEt3clRZMzJVam44NmZyU05haEhPRDZNNU41RE90LUZ5Z2FycVE?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHhsWTdLRHJmU2t2eVZwbDdReUJmWVFoSG1BSzdSUzF1Z0pUUEFjandGOXZ4YUlNQkFybFdBb2NnZ2xOZ0RISkZfT3FTSVJKak5pX2dFeHNvSWw5bGJodWNac1hJMTFuRjJzMmJ6N25qN1hKVWpwanZad0VaMG5MTjRROU1JNkVFaEFlY0lxdURxSW10X0lqVTlQSXJqMm1zVkZnZTZTYXpjUQ?oc=5) · [factcheck](https://www.snopes.com/news/2026/12/03/jensen-huang-nvidia-trump-chips/)
+- Footage (info only): high - Wikimedia Commons (video): 4; Internet Archive (movies): 130; NASA Image & Video Library (video): 0; Library of Congress (film & video): 0
+- Links: [factcheck](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzRpVjdDR0U5OGkxR2VqVFZFZ1hrVXdya092SUpPNHNocHo0N1BOZm9KLTVGbjR3TXQ1ODM2V3A3VGlTbFk0M1NLdlFUWlhWMlZ5QXNoYjBpRXRyTWpCaGpfX1VSbUV4TC1QMEpTZUVxNlZnRzV0QncwWGNNTUNoamtVMjF3X0kyVmo1TXhRSlBVa3lY?oc=5) · [wikipedia](https://en.wikipedia.org/wiki/Jensen_Huang) · [googlenews](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xaU9qX2RmYVBRMVM1S1d2QlFoMjBiWkxEMXhWTzBSckt2ZFF6V3k4NTljMUxCbm1aSG5Kd0VsNlZDbnJJX2xFNXV2Y25VVl85SjF2X2VXSXo5bmVT0gFiQVVfeXFMTWVVdlFhRmVDbXdmRlpBVmtIT2ZjbTdydEJGbm9NcmVZdF9VQ2ZfaW9qcmVzVG96R3BZZVFEWFdWR3ZRb2lmWE1vWXZyWU1mMWs0cTlQTE4yMTd0aXF1ZXpGaGc?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5) · [factcheck](https://www.snopes.com/news/2026/12/03/jensen-huang-nvidia-trump-chips/)
 
-### 5. Warren Buffett  (heat 80.7, steady)
-- Why: 3 source(s): factcheck, googlenews, wikipedia; Wikipedia views 0.8x vs prior 4-day avg; Wikipedia views 0.9x vs prior 4-day avg; 468,121 views, 0.8x vs prior 4-day avg; gnews_es #16, Reforma
+### 2. Grand Theft Auto VI  (heat 94.0, steady)
+- Why: 4 source(s): factcheck, googlenews, wikipedia, youtube; Wikipedia views 0.7x vs prior 4-day avg; trending in 2 regions (BR, MX); 61,793 views, 0.7x vs prior 4-day avg; gnews_pt #20, Adrenaline; YouTube most popular US/overall #23: 673,755 views, 27h old, Swagg
+- Fit: no channel fit
+- Footage (info only): medium - Wikimedia Commons (video): 0; Internet Archive (movies): 133; NASA Image & Video Library (video): 0; Library of Congress (film & video): err
+- Links: [googlenews](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZjluWlNFQzFHMVhSMlFNdFRVczhtZE51aVRtQ25IMy0td0t1S0NRZ2xZUmJ5UmJuY29McmFUaXAyU25sVTU1Y0RHcHpCeTEwWWlfS2xxN2hFNjFOOFlZTVkxa0ZlX2p2b2Q3LWtaVk14MnYtTWxSdDFHNnhyWWNKZnltQy1EZERCd25kel8tNHI5OWFvenk3N2FiMGhPY0l2NThuY3ZTMA?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMihgFBVV95cUxNV0dONDZTaHNuYmFqS1ZIcjRuU3pBMlJxeGJRdHBOSDRTeUNXQ2VJcDZhaXBCc0YtSUJVMmVJSkdzRnFXMFpNeFJSZ1ZhSkNiUkJFbGtMVk5UNWZCWVpDYkZBUlVhMDZ5dVUzMTctRHdUUl95VFNzejdyYk1haDE3UXhfX2ZUd9IBhgFBVV95cUxNV0dONDZTaHNuYmFqS1ZIcjRuU3pBMlJxeGJRdHBOSDRTeUNXQ2VJcDZhaXBCc0YtSUJVMmVJSkdzRnFXMFpNeFJSZ1ZhSkNiUkJFbGtMVk5UNWZCWVpDYkZBUlVhMDZ5dVUzMTctRHdUUl95VFNzejdyYk1haDE3UXhfX2ZUdw?oc=5) · [wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) · [factcheck](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjBaeTRsU0xMam42VXduZTNtdUhfYWt3Yk12SExLdmM0Yl9hbEgzVi10blNTdG5Sd3QwSzVKUlc4M05TV0U4NEJneEpoWUh0T3JENkNqakEwQTlRVGVPTVBOczFRRWRTY1lFVzJDamlTZEp0ZHVUR09pckhzeEtlTDdvQUxqa1E?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2tHY0xXLWtNd195VHA1OVV2cGI5TkZaNGFBdG1HdlRVQ0czenRPRDk3ZWl1ZFRNWGRqdTdfa1dacHZxNlJBY3dGTEE3TVNqSVM1a1FZU2NLMm40X1hZa18wQmtQQVg0aXJMa093anhlbmowSTZRZV9nd1I1VTY1X0FlX0VtOXNJMVV4NzY2bVotLWNtVU1UOW55YzdyeGxOMjM4?oc=5)
+
+### 3. Israel  (heat 85.0, steady)
+- Why: 4 source(s): factcheck, googlenews, oddities, x; X trend MX #25, 358,881 posts; gnews_es #14, La Jornada
+- Fit: no channel fit
+- Footage (info only): high - Wikimedia Commons (video): 5746; Internet Archive (movies): 37747; NASA Image & Video Library (video): 0; Library of Congress (film & video): 715
+- Links: [x](https://x.com/search?q=Israel) · [googlenews](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYnAyRl9TWUFpNUxCMlM5M2VJTng2UlBIRzc0V2kxWWw3dW1aRDgtajMwTkJFbk81QjFtQ24xT3NPa2NQZ2F2ZnNIMDRKRnc4S0hRbW5CMzZyVTFHQllVSi05S0tZQ2Z3YzVrcUZ6Y2VjQmgzUTFiMjQwOXlXLUR0YUI3NnBZd3FNbjVYTUR6ZjBzZTZYSFkyNTVKS3NPRUx1QzBvUGh4ZFBKdEo1Wl9xTjFpYllrTnpUOUZoU09FNGZ6SzFNLXVLbjFHS08ySzZ2OHAwbzlB?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUFMZmszNGJfRkJfZTZQMlEwUUxPcGsyS3V2bTNpb2p3bjR4NDcybW1odTFQc1l0ZkpIXzRfTzl6Zl9hMHk1QlFUbzZCTE1ZWTB1MG5xYnhUZlVRWjR0M1FpcHVXeS1CWjRBbTlIY0NGYkVRNjJ0djZUbkhLX2ZrTzYyT0toMWtBZDNtX2VWSnF0VWFlTUl2cm82bHBENDI1dUNUbdIBpAFBVV95cUxNWVhUS1oyTWhvb2VYX1hITlVCbEp0Wk1iTC0yYnhRd18xVmhBX0hOS3hFMVJENEpSZ1YtNExISXc1V2sxMkVEWkFoUHN4eTBPT1pVaTlEWFhmdGZJM3Q3RHY5WFFWejZWT3pIYk5FeEtKV0FFN0pkRXVfQnBsY1dhTHFZa0w0b1pyQzRVYlpQQTM2TTJOZGljWGJ0bF9QWVBaMGFYMQ?oc=5) · [oddities](https://www.livescience.com/archaeology/middle-east/1-000-year-old-magic-bowls-discovered-in-israel-are-covered-with-pseudo-arabic-writing-meant-to-ward-off-the-evil-eye) · [oddities](https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah)
+
+### 4. Warren Buffett  (heat 80.7, steady)
+- Why: 3 source(s): factcheck, googlenews, wikipedia; Wikipedia views 0.8x vs prior 4-day avg; Wikipedia views 0.9x vs prior 4-day avg; 468,121 views, 0.8x vs prior 4-day avg; gnews_es #15, Reforma
 - Fit: no channel fit
 - Footage (info only): high - Wikimedia Commons (video): 2; Internet Archive (movies): 97; NASA Image & Video Library (video): 0; Library of Congress (film & video): err
 - Links: [wikipedia](https://en.wikipedia.org/wiki/Warren_Buffett) · [googlenews](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaU9LbEY4eVRxSW5vdjd6d1NORWhCZnVsTWRnRGtUeS1idmxNeERZd2NDXy1fNjJfWXFaT2ZjT2J0WGtFWE1ObnMzZkVkbXhQa3hIMU9qX1h4cS1NMXZIS2QxNHl6SWo2U2lqX3plUVIwdDl2SzAtajhyTmY5MGNRU3c0UGZaM25NeDBleEs3dXphVHlzTmc?oc=5) · [wikipedia](https://es.wikipedia.org/wiki/Warren_Buffett) · [factcheck](https://www.snopes.com/fact-check/trump-warren-buffett-overrated-post/) · [wikipedia](https://pt.wikipedia.org/wiki/Warren_Buffett)
 
-### 6. Bitcoin  (heat 80.7, rising)
-- Why: 3 source(s): googlenews, hackernews, x; trending in 5 regions (BR, GB, MX, US, Worldwide); X trend US #17, 239,353 posts; gnews_pt #16, InfoMoney; 166 pts, 42 comments, 7h old
-- Fit: TIBI 98
+### 5. Bitcoin  (heat 80.7, rising)
+- Why: 3 source(s): googlenews, hackernews, x; trending in 4 regions (BR, GB, US, Worldwide); X trend US #17, 239,353 posts; gnews_pt #15, Valor Econômico; 186 pts, 45 comments, 10h old
+- Fit: TIBI 90
 - Angle hint (intern-broke-it): Skit: the intern lets the AI handle Bitcoin... what could go wrong
 - Footage (info only): high - Wikimedia Commons (video): 69; Internet Archive (movies): 2105; NASA Image & Video Library (video): 0; Library of Congress (film & video): 14
-- Links: [x](https://x.com/search?q=Bitcoin) · [x](https://x.com/search?q=Bitcoin) · [googlenews](https://news.google.com/rss/articles/CBMivgFBVV95cUxNaWR4SkdoNlF1VXEtOHZtMHQ4aHN3XzZ6SDViZnFoSjgtdEsza2dqNk40ZTJnVnE1SkJ6NGVWdjdDcF9ZQ2RlRnNjSlZseUFhZFZDeXFwYS1ycVdWMzZSVDg0bG1EdzVBS2p3X09tdDdOZUxVUVVuaHBuVEt1RnpsSEl5a1FiN1Ffa1FuVHhwakY0bGtIQzl3cF8yalltM2c1ZkV4YVdRQi13cFNGVzhjM3ltNjNINmJQdEx0eWd30gHDAUFVX3lxTE9WVUJfS3ZFMXZaX3pROC10NWh4cThiX2RzbjJha0J2NERSd0g0RzBqeHpSU2gxeXF5b0oxWmtHY2p4Yk1LNzFDQ3BXMXA5VF9FYWtMSThScFpJZ1YxUVhKdmlmRlZRZW1SaXhPNmxTcFI4bjNnMDVzYkpINzFuN1VneGVQRE14dmtQWWJMQ21sTGpKTmN2SElSbzliRWRZZk1rUkQ3Rk4tZlB2X2p1cmNGNy1ObjZrb0x1QjRqRjhDMm9Rdw?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVRMV0RZWmQ0eXl5amVHc0xHaHMyV1F4X3pjYnh5T2ZBdHBMdmxyd3c1OEp2RkhJX1NwalRSUzViX3FENThSNkhzdC1mYVhIUUpDMGxyY1BjRWo3XzhuY3BSWnBLT0lBQmVMcWtOQVlDUmtfOWhXTDFLOTZRc2toR0xrS1ctTDVCYWhuSS02UkhOemg4NVU1SG50cnZUTTVsOFNzQzBYbVpCMFJ3dVZzM3JuTzlqdVUybm1ZLVQ4cXB2SF9tT05mdmpDZUZJVXJpSC1r?oc=5) · [x](https://x.com/search?q=%23Bitcoin)
+- Links: [x](https://x.com/search?q=Bitcoin) · [x](https://x.com/search?q=Bitcoin) · [googlenews](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSnNoZm5qZ1dqdi1yN0NjR1NlN1hpcUFpSjZmVG4tb0dOTVZtOU8tVWEweEs5elBvUkZnSmd1ZjRQWUpUemJqbkxrNXdpSGJsVFctVnJteFV3QWFITkZLRFBOS1BTaDlKWlNRaGthWkthZ2FoTXFVdDVMZEVlaFZtaW12SFYzbmdMOFFKY3E3SGNzc2ZTRzl4b1N5UEJQOHhPNkpDdE4tQTB2dThaQXBxb2Q1Sm5GdG9HY19pX2tSTE5LaWZiVmFzMnNUYVk0ejhXRWc1X05yWnNOVWPSAeoBQVVfeXFMTjhkRmFhdGVfeGk5UTN0dEkxWnJEZF9Yb3BCS2FuX3lrbG9BTXRINlF6RVJIbHlTeElDblZDODRWWThUWnVCVjU2WjN2RFhBaHdkX2o0TnlLaHg3VV9TbFVZdUwyQ0R5bmprSWFuY1RTaVdfWmdCd3lMQ1VwVl9BTXhpV3ZnNUN2VGVTbERpZkxzWWJqVFVtNm9DNUdRclJlLVJYRlRHeVBXMXc0YXpqR2poem54Q3JGUGJNV3ZOLU4yQ0hUZ1FjMUwyNGlicTJWSXNGVWcyeUQyS1VmV21INVI0TTdiUERwaDNn?oc=5) · [x](https://x.com/search?q=%23Bitcoin) · [googlenews](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDdHTERWZmlFbFgwMUV5bE5YR2ltdDE0MHFQYXVGZTlYaUFCSTNpbnB5SWc1MmtvTFBxTFZGRVM0NTZQd3cteU53OE5DWFN2czZ4TlpWRlRvVnAtbFpvallKVlptWEVlbm16S0VhNkJaZnlheDB5Z2xGUnBWNWVuSHptRmpLV2hqNkRLVXJObmRpTFJCa1JJTWd1eUZPdnNZVGFybjAwNDMzejJ3U3FrX0RCZlXSAboBQVVfeXFMUGZZX3N2Q2pPZDYxaUNwckxNdEdOQ2JEOVAtQUJYTmQtZ0pXRzRUUkpQNmdld0lEZGNmaFA0SzNETzRScFUzeHcwT19lYTlWNjVaVjd2QkwxQnVZbjRPWDAwZFZEWlZSMUJ0cWtSMzRoZUxXLXpWNEJ3QW9CRkVfWGxLN2U1OHZRMXk5S0RENndRM1lKR1FPRURITE1RVkh6NEJMTjdLQWFTZEhtd3h4RjYzUmFjRXNNeVZB?oc=5)
 
-### 7. Spider-Man: Brand New Day  (heat 74.7, rising)
-- Why: 3 source(s): googlenews, wikipedia, youtube; Wikipedia views 1.2x vs prior 4-day avg; 47,007 views, 1.2x vs prior 4-day avg; gnews_es #26, TierraGamer; YouTube most popular US/overall #19: 428,656 views, 25h old, ScreenCrush
+### 6. Beyond the Spider-Verse  (heat 78.2, rising)
+- Why: 3 source(s): googlenews, x, youtube; trending in 3 regions (MX, US, Worldwide); X trend US #10, 45,027 posts; Entertainment #19, 5 outlets in cluster; YouTube most popular US/overall #2: 385,734 views, 6h old, KinoCheck.com
+- Fit: no channel fit
+- Footage (info only): medium - Wikimedia Commons (video): 0; Internet Archive (movies): 3; NASA Image & Video Library (video): 0; Library of Congress (film & video): err
+- Links: [x](https://x.com/search?q=Beyond%20the%20Spider-Verse) · [x](https://x.com/search?q=Beyond%20the%20Spider-Verse) · [x](https://x.com/search?q=Beyond%20the%20Spider-Verse) · [youtube](https://www.youtube.com/watch?v=ltSTSLI6PaU) · [googlenews](https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FsWGc2RTNjT3ZFNnlLelBjQUVGNXQtMTNaQ0RWeFNwTG1oT2J6V19KZDRWNlpuZ1pDT3JQZG53VEhjRW85SGxkZ2U4MGNSQzR3RXVZbnNKd0tob2EtUjdiYkY2X240Sk5QZTdmdHBJZ0YwNWhMNG1qWGpxSnVkNk1ENTJScl9feGg3aWRoXzdVUUJKNzFSQTd4RnBWdEowMWpCbGpoTQ?oc=5)
+
+### 7. Vietnam  (heat 69.6, steady)
+- Why: 3 source(s): oddities, travel, x; X trend MX #12, 27,566 posts
+- Fit: no channel fit
+- Footage (info only): high - Wikimedia Commons (video): 1943; Internet Archive (movies): 5059; NASA Image & Video Library (video): 2; Library of Congress (film & video): err
+- Links: [travel](https://en.wikivoyage.org/wiki/Vietnam) · [x](https://x.com/search?q=Vietnam) · [oddities](https://www.atlasobscura.com/places/son-long-pagoda)
+
+### 8. Avengers: Doomsday  (heat 68.9, rising)
+- Why: 3 source(s): googlenews, wikipedia, youtube; Wikipedia views 1.1x vs prior 4-day avg; 66,955 views, 1.1x vs prior 4-day avg; Entertainment #27, 5 outlets in cluster; YouTube most popular US/overall #21: 1,307,266 views, 22h old, SIENNA SPIRO
+- Fit: no channel fit
+- Footage (info only): medium - Wikimedia Commons (video): 0; Internet Archive (movies): 132; NASA Image & Video Library (video): 0; Library of Congress (film & video): 0
+- Links: [wikipedia](https://en.wikipedia.org/wiki/Avengers:_Doomsday) · [youtube](https://www.youtube.com/watch?v=_e2zsZGYQ_g) · [youtube](https://www.youtube.com/watch?v=tK8Cbe7xozw) · [youtube](https://www.youtube.com/watch?v=5tJlmU6wE0w) · [youtube](https://www.youtube.com/watch?v=jqLGiBu8XxU)
+
+### 9. Spider-Man: Brand New Day  (heat 68.4, rising)
+- Why: 3 source(s): googlenews, wikipedia, youtube; Wikipedia views 1.2x vs prior 4-day avg; 47,007 views, 1.2x vs prior 4-day avg; gnews_es #26, TierraGamer; YouTube most popular US/overall #25: 453,341 views, 29h old, ScreenCrush
 - Fit: no channel fit
 - Footage (info only): high - Wikimedia Commons (video): 1; Internet Archive (movies): 92; NASA Image & Video Library (video): 0; Library of Congress (film & video): err
 - Links: [googlenews](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNFVqUHZLRHIyREN2YlZGRW1QVXB0bjBwUWVFY0s2QUpsUWFwV2FEenVIWGw0VGN3NnhMaFY0SGtqOFdSOWVZZTkxWWtoQkZSTFZ6RElYYXpjdV9TMlpZYjdjb05ySk5neXUxaWJqblRqbG5JcTdYQ0MwLTc2aXlpZ1huYXYydnoyT01qUjRfZVRlbXlSaTRjX3RlcnhnRnlINVZ6YVFFY1B6RUxRS2Z3TnpvZGllZVptdzNtcHdTMVZhTVRNb1JLaXZyMzdqaFFKWThDUWtnNXA?oc=5) · [wikipedia](https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day) · [youtube](https://www.youtube.com/watch?v=tDF-hptknxU)
 
-### 8. Vietnam  (heat 69.6, new)
-- Why: 3 source(s): oddities, travel, x; X trend MX #12, 27,566 posts
-- Fit: no channel fit
-- Footage (info only): high - Wikimedia Commons (video): 1943; Internet Archive (movies): 5058; NASA Image & Video Library (video): 2; Library of Congress (film & video): err
-- Links: [travel](https://en.wikivoyage.org/wiki/Vietnam) · [x](https://x.com/search?q=Vietnam) · [oddities](https://www.atlasobscura.com/places/son-long-pagoda)
-
-### 9. Cuba  (heat 69.3, rising)
-- Why: 2 source(s): googlenews, x; trending in 3 regions (BR, MX, US); X trend US #7, 96,904 posts; gnews_pt #11, CNN Brasil
-- Fit: no channel fit
-- Footage (info only): high - Wikimedia Commons (video): 1743; Internet Archive (movies): 2106; NASA Image & Video Library (video): 4; Library of Congress (film & video): 1796
-- Links: [x](https://x.com/search?q=Cuba) · [x](https://x.com/search?q=Cuba) · [googlenews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkpXZmZsbUdyeGdjdEdaSHN4eXNsZmp6cFA5a3lCSXFad0x1aXIza3JubC1SaGlJU0JlWDZzbHRFa1E3ZGp6ZFJIT1d2c3YyRlQxZmk1M3FTVElLcEhQOFlUV1B2bjZLRS1ubTVZV1VPSFY4cFA4QU1neUUybmI2Nl84UUM?oc=5)
-
-### 10. Ricky Hatton  (heat 67.5, rising)
+### 10. Ricky Hatton  (heat 67.5, steady)
 - Why: 2 source(s): wikipedia, x; Wikipedia views 18.7x vs prior 4-day avg; 68,842 views, 18.7x vs prior 4-day avg; X trend GB #37, 50,461 posts
 - Fit: no channel fit
 - Footage (info only): medium - Wikimedia Commons (video): 0; Internet Archive (movies): 4; NASA Image & Video Library (video): 0; Library of Congress (film & video): 0
 - Links: [x](https://x.com/search?q=Ricky) · [wikipedia](https://en.wikipedia.org/wiki/Ricky_Hatton)
 
-### 11. SpaceX Falcon  (heat 66.2, rising)
-- Why: 3 source(s): googlenews, space, x; X news story (News); Science #2, 5 outlets in cluster
+### 11. Spotify  (heat 65.9, steady)
+- Why: 3 source(s): googlenews, x, youtube; X trend MX #16, 1,101,694 posts; Entertainment #15, 5 outlets in cluster; YouTube most popular US/science-tech #25: 540,467 views, 31h old, Sorry Ghost
 - Fit: no channel fit
-- Footage (info only): high - Wikimedia Commons (video): 365; Internet Archive (movies): 240; NASA Image & Video Library (video): 462; Library of Congress (film & video): 1
-- Links: [space](https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/) · [googlenews](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYjlaTzNKblA2YUpQeF95bW9BUGVyN2JzMG1uZnhmWU9nLTByZUMwNmxJSWRFWDh4T2VSVFlDeTlVUmw5RjJ4X0FPT3F5dzRZMDdnaENXMjRzT0FYVGYyanBXekNjQndkelJXMHVOUEVtbGVqUGNtNFpIWG1vbW1aNUFYaDQ4ckJsT0dzT0NoZGZ2M3FUdWFreEVhMUdvZG8?oc=5) · [x](https://x.com/i/trending/2128824168699331066)
+- Footage (info only): high - Wikimedia Commons (video): 244; Internet Archive (movies): 883; NASA Image & Video Library (video): 0; Library of Congress (film & video): 68
+- Links: [x](https://x.com/search?q=Spotify) · [googlenews](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbks3WDZza0FDcGVlb2cxY2hjbzJla2pkUG9CSzJxdGZXUzUyeUVpWDJrUTVhTlZYelRic2FsOXpGOC05clR4Z3FOQmtEN0U3U0F4VmpLQVg3LWt4RVNzNmJlekJJV3Vxc1ZMaEVHX2M0aDh5V0NXRWNjMDNVanczMFFuOVZwWWgtZXdqcjVsdDlDRzJfdEZV?oc=5) · [youtube](https://www.youtube.com/watch?v=z-SjvzMdVoI) · [youtube](https://www.youtube.com/watch?v=CDZ9UIfyqHk)
 
-### 12. Avengers: Doomsday  (heat 65.9, rising)
-- Why: 3 source(s): googlenews, wikipedia, youtube; Wikipedia views 1.1x vs prior 4-day avg; 66,955 views, 1.1x vs prior 4-day avg; Entertainment #30, 5 outlets in cluster; YouTube most popular US/overall #18: 1,117,207 views, 18h old, SIENNA SPIRO
-- Fit: no channel fit
-- Footage (info only): medium - Wikimedia Commons (video): 0; Internet Archive (movies): 131; NASA Image & Video Library (video): 0; Library of Congress (film & video): 0
-- Links: [wikipedia](https://en.wikipedia.org/wiki/Avengers:_Doomsday) · [youtube](https://www.youtube.com/watch?v=_e2zsZGYQ_g) · [youtube](https://www.youtube.com/watch?v=tK8Cbe7xozw) · [youtube](https://www.youtube.com/watch?v=5tJlmU6wE0w) · [youtube](https://www.youtube.com/watch?v=jqLGiBu8XxU)
-
-### 13. Nidal Hasan  (heat 65.3, steady)
+### 12. Nidal Hasan  (heat 65.3, steady)
 - Why: 2 source(s): googlenews, wikipedia; Wikipedia views 4.8x vs prior 4-day avg; 94,171 views, 4.8x vs prior 4-day avg; gnews_es #11, CNN en Español
 - Fit: no channel fit
 - Footage (info only): low - Wikimedia Commons (video): 0; Internet Archive (movies): 1; NASA Image & Video Library (video): 0; Library of Congress (film & video): 1
-- Links: [wikipedia](https://en.wikipedia.org/wiki/Nidal_Hasan) · [googlenews](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEdRb3R5SVpXbnRRN3BZTU10eTY5Q19kcFBOLXkxNXh4VzllVWJjYnJlTWtBMEIzNlQtRDZ0ZTM3M0ttSWl2N1pQVmQ0OEg1Q2dTRnVGamtkTUhWVW9XUXlXVnpNUHo5ZDVUa1NxMVlIWE5GczlTc3o2UkFVNHZvRmVxbmg2LWx3T3J0VWttejk?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVZyM3NnNFVRdUgyUVNTOEhSQVBMODhWOWVxWUYwWFg3dURkTXJKbG1jOVQxdVdDWGRQLWtGZmpEeTF1XzhOb01fMHptWmVMWC1pT1R2MWtuZ25iOXEtVm5aeUdSX3paUmk3QU93MkpvY2E5VmIyT3VOSjh2RTJtck1LMjRUYWN0a1pR?oc=5)
+- Links: [wikipedia](https://en.wikipedia.org/wiki/Nidal_Hasan) · [googlenews](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEdRb3R5SVpXbnRRN3BZTU10eTY5Q19kcFBOLXkxNXh4VzllVWJjYnJlTWtBMEIzNlQtRDZ0ZTM3M0ttSWl2N1pQVmQ0OEg1Q2dTRnVGamtkTUhWVW9XUXlXVnpNUHo5ZDVUa1NxMVlIWE5GczlTc3o2UkFVNHZvRmVxbmg2LWx3T3J0VWttejk?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5)
 
-### 14. World Championship  (heat 63.9, rising)
-- Why: 3 source(s): chess, x, youtube; X news story (Sports); YouTube most popular US/overall #37: 1,760,462 views, 4h old, Chess.com
-- Fit: CBC 100
-- Angle hint (chess-blunder-club): Trap of the day: the opening trap from World Championship, explained in 30s (post EN + PT 'armadilha do dia')
-- Footage (info only): high - Wikimedia Commons (video): 270; Internet Archive (movies): 618; NASA Image & Video Library (video): 1; Library of Congress (film & video): err
-- Links: [youtube](https://www.youtube.com/watch?v=pVTcnga1HDw) · [chess](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUktTTHpTSVpXWVllWkszek1JQ1g4Q1ZtS1kzSENkZG5uWkFIc0dJNFA0QmprREJVYlc3cGl5OWFSejU5RVVwekhKQzJKM1l6TEpBU1dqYjRKdzk0LTZGMVRmQkZSQTJDZlYyZXpXREt5bnpuWHlmWENJVlFldmEzakN0LVczV0EwLXJweEdmZ0NlS0lNeUpMWEhDNElSX2lVaEtvY2hqQUZwYjhEV240Y1l3?oc=5) · [chess](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEQ4YXlVaTRaOE5rVER6MUhyQzZXOHREcXZvcnpKdDFXZVV4RXVQV05FU01LZHlrY2ltRHRUejJuYzl1Z0VVenNfNU1Qc0lYN2dDNndVRkF1OHN6QnhuOUk2OFlmVlNsd3J3QTdoaEp1c1M0dlJIN3l3S3lYQ1I5NGRjdUphRGVyY3V0X3pSNUh2a0RYQkplaHVtMTZMZXBnWkpmWjRLZWZqUTFpZWZIRnY1MFlsMFRxaGZPQQ?oc=5) · [chess](https://news.google.com/rss/articles/CBMifkFVX3lxTE10bFpQZlkyWC1vN3hfdG5rSUN4UmNIVFFTNUZWRFdzanIzRjRvd3RDRGp1Q3hTMHVUME13MHVUY3BBcHl4UWR3OFdjWmh0emFXVFp5dklhdGNFZXdIZGdMMHo0V1dRamo4RlpGWE9HbEEzYzV3OG8zeWJ6ZS1VUQ?oc=5) · [chess](https://news.google.com/rss/articles/CBMifkFVX3lxTE8tclQzTzZaMUR3OUwyWDJsSUYzUWRRR3hXM2hDOHZwQWJlSWFlc0pZbEpPLXJjSGJ3c1pUNF9hQk9xT0NQQ0JoSlRVZ1JCeTJrV1ZxbkRlVE1pUWtNTG9TRUhoZ3dHZmtFbi1Gd0JMUVlHWGlwQTlFLWVLRjBhUQ?oc=5)
-
-### 15. Clube de Regatas do Flamengo  (heat 63.1, new)
-- Why: 3 source(s): googlenews, wikipedia, x; Wikipedia views 1.5x vs prior 4-day avg; trending in 3 regions (BR, MX, pt-wiki); wiki_pt #24, 3,043 views, 1.5x vs prior-days avg; X trend MX #50, 53,959 posts; gnews_pt #30, ESPN Brasil
+### 13. Cuba  (heat 63.6, rising)
+- Why: 2 source(s): googlenews, x; trending in 3 regions (BR, MX, US); X trend US #7, 96,904 posts; gnews_pt #12, CNN Brasil
 - Fit: no channel fit
-- Footage (info only): medium - Wikimedia Commons (video): 13; Internet Archive (movies): 0; NASA Image & Video Library (video): 0; Library of Congress (film & video): 0
-- Links: [x](https://x.com/search?q=Flamengo) · [googlenews](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMG9wbDBRbVIxMlNqUTc4bnVlcDV3WEVjamxrMENmSG1LX3JBUzJraWJfRVVidkp4NV83UFBjdng2X2ZfclVpaHVLWExSVmk0RDd4eVJjSHp5cnE3UlFKSU00YU9aNnNTU2lRN2FuSEczc2MyZUFlZG5xN0pPMEpEV0tzMUFxREFKamM4Vl9NeGlJVkFxTUR1MkVnVTYwZUZQbVFZcnF1clMtTXBIYzl0V2pMb0R1U1I3ci10OA?oc=5) · [wikipedia](https://pt.wikipedia.org/wiki/Clube_de_Regatas_do_Flamengo)
+- Footage (info only): high - Wikimedia Commons (video): 1743; Internet Archive (movies): 2106; NASA Image & Video Library (video): 4; Library of Congress (film & video): 1796
+- Links: [x](https://x.com/search?q=Cuba) · [x](https://x.com/search?q=Cuba) · [googlenews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkpXZmZsbUdyeGdjdEdaSHN4eXNsZmp6cFA5a3lCSXFad0x1aXIza3JubC1SaGlJU0JlWDZzbHRFa1E3ZGp6ZFJIT1d2c3YyRlQxZmk1M3FTVElLcEhQOFlUV1B2bjZLRS1ubTVZV1VPSFY4cFA4QU1neUUybmI2Nl84UUM?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yanVpb1FNckwtSXVwOFVrOXBSSUFHV250ZHFaZUxTb0lPQWtVNHBpOHh3cGlDaGxtOWo1Y3ZHLWt2eW9UR2FZbF9XMmFyM3Zrd04wUWpKMDVHV3M?oc=5)
 
-### 16. La Habana  (heat 62.9, new)
+### 14. La Habana  (heat 62.9, steady)
 - Why: 2 source(s): googlenews, x; trending in 2 regions (MX, Worldwide); X trend Worldwide #33, 35,926 posts; gnews_es #3, DW.com
 - Fit: no channel fit
-- Links: [googlenews](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVZ3TEhYQ2doQTFxdy1DSmtCNDgxbHRJYVN4UFdQN0FITkNYYWRRRzNxSHNaZkZUekNmeUw1YWhTdUc5US1CWXI0cTJFR25Lam9kdjdkRVhFZEQtZDNzN3c3MEtLTVl2T0pZY2VrRUR6OVBJM0pzRWNaVEFLU19XQmVUQzItbEVRbUpuWWF6YWJvcXlRNm1qQXRZQ2RrUlZsOVhv?oc=5) · [x](https://x.com/search?q=La%20Habana) · [x](https://x.com/search?q=La%20Habana)
+- Footage (info only): high - Wikimedia Commons (video): 130; Internet Archive (movies): 72; NASA Image & Video Library (video): 0; Library of Congress (film & video): 9
+- Links: [googlenews](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVZ3TEhYQ2doQTFxdy1DSmtCNDgxbHRJYVN4UFdQN0FITkNYYWRRRzNxSHNaZkZUekNmeUw1YWhTdUc5US1CWXI0cTJFR25Lam9kdjdkRVhFZEQtZDNzN3c3MEtLTVl2T0pZY2VrRUR6OVBJM0pzRWNaVEFLU19XQmVUQzItbEVRbUpuWWF6YWJvcXlRNm1qQXRZQ2RrUlZsOVhv0gGjAUFVX3lxTE1hQS11eFg2ZkdtcU1EOFI3eS1KSGdlSE1KNGc4dEN4RkdybGE3dEY4U1FFM204eDFpcGxvY0d3MmZUeGt2Ym1FYjNBLTNKckZiSmM1ak53Tk13VjNocUcyUFZiM09JREdwZW9RMFNHUm9vaU02TkFHcDJMZXJKamhmaXRsM2VMbkZTUHp2Y1pHdTdndFhvX2VDTjZxQTJZczB2cms?oc=5) · [x](https://x.com/search?q=La%20Habana) · [x](https://x.com/search?q=La%20Habana)
 
-### 17. Mercosur  (heat 61.6, new)
-- Why: 2 source(s): googlenews, x; trending in 2 regions (MX, Worldwide); X trend Worldwide #24, 32,989 posts; gnews_es #12, La Jornada
+### 15. Bolton  (heat 60.3, steady)
+- Why: 2 source(s): googlenews, x; trending in 3 regions (GB, US, Worldwide); X trend US #2, 68,287 posts; Top #2, 5 outlets in cluster
 - Fit: no channel fit
-- Links: [googlenews](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHJyN2dBbjFwenVNYk9FT085N21uUlZuZjJfVUt1UXZwLWR1YndJeXZsVkNZTTU2eUF1d203TDdMcEJ2cmJOWEpGZXdJczNFRGlmZnlzN3FJd2tGb0hzN0Rjb3U4LTJ4TlMxbkx0aDdCSFRIRnNYWDVPTmI5V3lRVHIteUJIdkxKbW9COTJ0UnA1ajFFYzRMM2NnRVhwUU5RUlV5bmdoMnhtdmY4Sl9nMElxajlQLTJ1dEQ5a3ln?oc=5) · [x](https://x.com/search?q=Mercosur)
+- Footage (info only): high - Wikimedia Commons (video): 80; Internet Archive (movies): 1810; NASA Image & Video Library (video): 1; Library of Congress (film & video): 62
+- Links: [x](https://x.com/search?q=Bolton) · [x](https://x.com/search?q=John%20Bolton) · [x](https://x.com/search?q=John%20Bolton) · [googlenews](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWVGTTZ3Q3puQXQzWWFVTms3UTJ4bnh6VVlMRGRpSC0xODZnT1RRRTZIRGs0Ykx6R1NqS3A3RlJZLXoxMTVoeTlOR3NwNHR3MHVnZHFCYUdsRjhFSFhrR1hhdzhyYm9CcVFIMnlkTGRqSmd4SmdEbDBuWkJfZXFnR3FjRE1zZzhLM0NIUGVpQm5FUnJUUENOcg?oc=5)
 
-### 18. Bolton  (heat 60.6, new)
-- Why: 2 source(s): googlenews, x; trending in 3 regions (GB, US, Worldwide); X trend US #2, 68,287 posts; Top #1, 5 outlets in cluster
+### 16. SpaceX Falcon  (heat 58.2, steady)
+- Why: 3 source(s): googlenews, space, x; X news story (News); Science #3, 5 outlets in cluster
 - Fit: no channel fit
-- Links: [x](https://x.com/search?q=Bolton) · [x](https://x.com/search?q=John%20Bolton) · [x](https://x.com/search?q=John%20Bolton) · [googlenews](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWVGTTZ3Q3puQXQzWWFVTms3UTJ4bnh6VVlMRGRpSC0xODZnT1RRRTZIRGs0Ykx6R1NqS3A3RlJZLXoxMTVoeTlOR3NwNHR3MHVnZHFCYUdsRjhFSFhrR1hhdzhyYm9CcVFIMnlkTGRqSmd4SmdEbDBuWkJfZXFnR3FjRE1zZzhLM0NIUGVpQm5FUnJUUENOcg?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdFQ4LWp6cWVkeE5mMGJkaGlkQ292Q01YUFRJUDBWTnhMS3lrQ3hYSVF4aG8waURsV1JJLWpwUlRCbC1acmE2ZHJlV2JEal9jWXRFVk1na2JPb2x6WU04ekVDem92VEJhSlNVM1o3TS1NNGtNQUE2LUxfeVl3NWtBaGtHV0xJNlZucnNsTEJGbl9OV0lMbzN2VXQ4bXRkVTlJdERQWGxWczVqdXJuWVF6UTQ0WUxPc0gyZ3FCQU4yYUNiQXdxS3JHVNIBzgFBVV95cUxQVXFKUjZYa0tobkdYRU01N2phV2I1QWZpSVI5RG9PUzVQWG1WMXhrOU9VX3N2OGZWWEtmQkZmaUlFaS1rMXY4a1JnM3pyV2RHdXNmR3lDYWFaWWU3ODZoczIxNzA1OHU0Q0REYkZxZEp0Sy1CX0hVczBDR2JwUS0tYVFvWlhYVm40VjRwMFNpQnJYb0JQc1RsWlhHZVZualM3c05NaE5wQzJxMFBkamdFOGRyV0lpN1ZxTEtrZnFIVDNQTXk2N1lRZk01RThxQQ?oc=5)
+- Links: [space](https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/) · [googlenews](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYjlaTzNKblA2YUpQeF95bW9BUGVyN2JzMG1uZnhmWU9nLTByZUMwNmxJSWRFWDh4T2VSVFlDeTlVUmw5RjJ4X0FPT3F5dzRZMDdnaENXMjRzT0FYVGYyanBXekNjQndkelJXMHVOUEVtbGVqUGNtNFpIWG1vbW1aNUFYaDQ4ckJsT0dzT0NoZGZ2M3FUdWFreEVhMUdvZG8?oc=5) · [x](https://x.com/i/trending/2128824168699331066)
 
-### 19. Hong Kong  (heat 60.3, rising)
-- Why: 3 source(s): googlenews, travel, x; X news story (Sports); World #13, 5 outlets in cluster
+### 17. Miriam Leitão  (heat 57.2, steady)
+- Why: 2 source(s): googlenews, x; trending in 2 regions (BR, Worldwide); X trend Worldwide #31, 10,041 posts; gnews_pt #23, UOL
 - Fit: no channel fit
-- Links: [travel](https://en.wikivoyage.org/wiki/Hong_Kong) · [googlenews](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pUDVnRDYzajBXMnQ2eHk0SnBiQWJTZ2VVcXFmME9lSVZ0RFlha2owYU94VGVaSmZvT3J4dW9OVkRRWjJaWDR5WnkxdDNTTGF5eFp0WU5EcjZhTTg?oc=5) · [x](https://x.com/i/trending/2128069355389038751) · [x](https://x.com/i/trending/2128885914931741052)
+- Links: [googlenews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSUhsVnFvbnVtUGR3REJaUUVMVXNTcnltTkJmRUlWRVhTc0RPQjhhb2l4blpCSVFMdHpKaGkxMWdOOElfNEhvRU5GSkdFeUFjR1ZUU0JVdXo0bXRWUnpseHRfTURiOTMyVjdfYTFRQlBmdWNEbmItQlJjc2VlbUtEU1ZSZkNrbVlaeXpNaFNnbUZOcTgxUXZXNVMxaHZtakxKQ1dROUo3ZUFGQlVZNGo3c2w1LVJCX05meFVOREotN3l5cThyTGpQdEZTdjBsVWFsTXE5SUdQbG14UC01QkotZHQ4bFZnNHhyc2c?oc=5) · [x](https://x.com/search?q=Miriam%20Leit%C3%A3o)
 
-### 20. Miriam Leitão  (heat 57.1, new)
-- Why: 2 source(s): googlenews, x; trending in 2 regions (BR, Worldwide); X trend Worldwide #31, 10,041 posts; gnews_pt #24, Folha de S.Paulo
+### 18. Chivas  (heat 56.8, rising)
+- Why: 2 source(s): googlenews, x; X trend MX #18, 46,923 posts; gnews_es #27, ESPN México
 - Fit: no channel fit
-- Links: [googlenews](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb080TVMxVTBzSXk0SDIxUEZMdUh3M0ZaTTBpWnRoOEZDbnM3VWIyVmN6bU5wSTdCaUZxTVVadjllV0Z5dndNUWZNSHBKYWtlUWdrY3ZSQ2YyMEJYZzZDRUV6S3FpY08yWkd2UG5SNUlTN1VXOXRkV0loTWZWMWlnNnJkaFNOc1dQVVEySmMzbkp3X095aWZTRy0tQlVCYWxxTTNkX1A2allKZw?oc=5) · [x](https://x.com/search?q=Miriam%20Leit%C3%A3o)
+- Links: [x](https://x.com/search?q=Chivas) · [googlenews](https://news.google.com/rss/articles/CBMitwFBVV95cUxORmw3ZHB6bi04bFNuN29vRU9CNG96QVo3WGctcjY1MW9lS0hXaUltRXFMVmRhNjJjdXFmY01kREJ0ZnZQbzV0NERCSU1QYUpWcmZSd3ViaTBzd3VkVW9zeWF3SWFBU0FIRU9aOEh3ODQtR0ZFQkt2ellWbEh6LTVhZ0Y1d3FsQjBDS2RtUjVSUDN0VTAwNmZmbkl2V1NlMmc2eHYwb2ZJNS1RR202a2pMREpORUZNaTQ?oc=5)
 
-### 21. Spotify  (heat 56.7, steady)
-- Why: 3 source(s): googlenews, x, youtube; X trend MX #16, 1,101,694 posts; Entertainment #12, 1 outlets in cluster; YouTube most popular US/science-tech #24: 516,203 views, 27h old, Sorry Ghost
+### 19. Post-quantum cryptography  (heat 55.3, cooling)
+- Why: 2 source(s): oddities, wikipedia; Wikipedia views 13.8x vs prior 4-day avg; 46,412 views, 13.8x vs prior 4-day avg
 - Fit: no channel fit
-- Links: [x](https://x.com/search?q=Spotify) · [youtube](https://www.youtube.com/watch?v=z-SjvzMdVoI) · [youtube](https://www.youtube.com/watch?v=CDZ9UIfyqHk) · [googlenews](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbks3WDZza0FDcGVlb2cxY2hjbzJla2pkUG9CSzJxdGZXUzUyeUVpWDJrUTVhTlZYelRic2FsOXpGOC05clR4Z3FOQmtEN0U3U0F4VmpLQVg3LWt4RVNzNmJlekJJV3Vxc1ZMaEVHX2M0aDh5V0NXRWNjMDNVanczMFFuOVZwWWgtZXdqcjVsdDlDRzJfdEZV?oc=5)
+- Links: [oddities](https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable) · [wikipedia](https://en.wikipedia.org/wiki/Post-quantum_cryptography)
 
-### 22. Southern California  (heat 56.7, rising)
-- Why: 3 source(s): googlenews, space, x; X news story (News); Science #10, 5 outlets in cluster
+### 20. Tite (treinador de futebol)  (heat 55.0, steady)
+- Why: 2 source(s): googlenews, wikipedia; Wikipedia views 8.4x vs prior 4-day avg; trending in 2 regions (BR, pt-wiki); wiki_pt #2, 9,902 views, 8.4x vs prior-days avg; gnews_pt #27, CNN Brasil
 - Fit: no channel fit
-- Links: [space](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/) · [googlenews](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFFsUWJUV3lFQkZEUW9FMHJhMWtIc3BKQWQzSTM4RDJOYVRJR1pleU4weFhYZUJFcUtLSXBlaHpLX2JSSzNrb2JuMW9IeDE0UzFsTkN5Ql9iekVWTnQ5RjEwd3YwckJ3UXFzTjVCZWRZNmRMUjQ3UnRod2c1MW9hQmFmajJZV0Rsem9sRVoyTFp2WTZfUU5vSkZBT1p3OFMtYUpDaGdOVHR4NnNfU0QzZFEyT3B1RjFzMnRPdGt1bVV1SURfa0JWMVRhcHVuTlJQN1ltRDhTONIB3AFBVV95cUxNWTVJOFlYWkZiLTlveG1fcHZ2SnZ3TU1pT0RObVJtbFVhTUZ5dGdRSklVU1U2QVdmTkxZaFBvM3l0YkY4anhNUXZNRHhUR1JUYi1vMVNPSUd4d0ZTWFhOOEJEV01hcWNGUEtpZ2tLcnA4b0UwVTF6Y3NTelZZek16Tk9rZEplQWl2T1JwZ1NnSkxpelVFS2d5QTloN1oxQmZKSWtLRGhOTzJYT28xc2FEWFdadnVjTF9PeWtpYmVqZUJXeHZITUlzOG8xUTJ3RjFjNUNNM1VSYzJsdk5C?oc=5) · [space](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/) · [x](https://x.com/i/trending/2128782524470161485)
+- Links: [googlenews](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTYtODlWSmJFd3lGQ29hM1VKbVBtMkl4YjVtMnRTZ2JOSEkwR3dXY3VPMzhnQ2NaaW04OU56MXlhZi04cVJ6WFRwcDE1eGM3bFRIc1o4U1dpYXF3WExiWGtnMXdXTWpvelNqUU9pMFhlSHBzcUp2MENzX3hGc1VsZmJqcmRuTzMzZHVUZ20tRXluWXgtR1pLRlRzVlU3MTQzeUVUQ3AtQWhFeW5hVk55eEJNZzhDWVd6aVY2NC1XNk02Tm8?oc=5) · [wikipedia](https://pt.wikipedia.org/wiki/Tite_(treinador_de_futebol))
 
-### 23. Lisa Bonet  (heat 56.6, steady)
-- Why: 2 source(s): googlenews, wikipedia; Wikipedia views 10.2x vs prior 4-day avg; 62,118 views, 10.2x vs prior 4-day avg; Entertainment #14, 5 outlets in cluster
+### 21. Pride and Prejudice (2026 TV series)  (heat 54.9, steady)
+- Why: 2 source(s): googlenews, wikipedia; Wikipedia views 8.0x vs prior 4-day avg; 51,111 views, 8.0x vs prior 4-day avg; Entertainment #14, 5 outlets in cluster
 - Fit: no channel fit
-- Links: [wikipedia](https://en.wikipedia.org/wiki/Lisa_Bonet) · [googlenews](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUVNfcEduS1VST2czRy1MM0JqZndTRmFXSGZIVDFwX3p5ZGpjNm5sUHdBSXppSFUxSGNyZzN1RXhEQ1BiNmR4b0E0N21LQkhYU0VPSl9mZjdaU3o0MHRIeE8yMkxUci1hdEFiVWlDMTNwME1fSXN6cHc5M3RLeWJkU3UyM1U2YW1kS0N6TkFPTjJLNEtMVG41OHZrUUJla3g1NFplQldXWVU?oc=5)
+- Links: [wikipedia](https://en.wikipedia.org/wiki/Pride_and_Prejudice_(2026_TV_series)) · [googlenews](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRllMdGVsZ3ZWXzZlUDJacVhwRWkxQlZ4a2NtQjNnYnFZbUprblc4WFdwemZZY2s0S2dJZ0hHUWpTcjREdFlwYUNyV3BGUFdMOFRVN21YV21ua1ZJOXdkR2J2WWc4NEhVWWpMMFFTQjF3OTQtNlFTdVh6Q2pPVWJiZDZuWE9jOVhfVDE0Wm9LUWZqcWE2cE1v?oc=5)
 
-### 24. Rafinha  (heat 55.4, new)
-- Why: 2 source(s): googlenews, x; trending in 2 regions (BR, Worldwide); X trend Worldwide #48, 6,616 posts; gnews_pt #29, R7 Esportes
+### 22. Valle de Bravo  (heat 54.9, steady)
+- Why: 2 source(s): googlenews, x; X trend MX #1, 51,351 posts; gnews_es #2, MILENIO
 - Fit: no channel fit
-- Links: [googlenews](https://news.google.com/rss/articles/CBMipwJBVV95cUxQMWtGLUJ1MkZvRW43bkdtWWkyMkItTW1SYndkTS1wZEEzMWt0MFFDM2MySFhxbktoSFRKX0ZMalVIdlRxcGtXNUpQLWEwcmFKbndwU0Q0Q0ZSdnNwS3pPV0h3TGVWZjlkTTZVUnAwYXg5YjZXRG9TRmhJOUQ0cFJfZ1Q0RkYwd2Y5bG11WG56azllSjc4N3NyS1lTajFLNEZDdnU3TmtvbDNaekhydm5zcUdpdHV2R05PdkNPLUhFbzNvMU5NLVJZSU1qYTBlRHZXanBLc1VCWEFKUW5ITnlMQ0lBME1USV9Udk5paWtnbE9EeG1XVWt1aDhFaTdxOHhxM0hiTmtoLVczQWZJRGowQWFRMGxMSXhrenNxQVFFS2hhQ0xkTzJ3?oc=5) · [x](https://x.com/search?q=Rafinha)
+- Links: [googlenews](https://news.google.com/rss/articles/CBMingFBVV95cUxOVGtKQlZTR0FGQWl3UWxEclVXajM0dkFzZTN5cGhDYWtfekI0dHpZQjJHMmVlNTVneEZ4S3hhODBxWDl0aTctdnBpeHBRaWUyT0E0VEJ4V0Z5WU1ubGhvU1UyZDBqUktxbnhqc1NtenRZUi1hVFkzMnl4SFRnR1h4YXR1VWFiRml3bW5uZDdlOUxzTU9kVUN6MG9SSVhVUdIBngFBVV95cUxQMWc4TE9pNXRHRDhmUXJiaGw3cWZYTkFickZGVTlMRkU4cFJiZ09ESmo3RFRMdzdncmhJMkt6QlZRRURiMVJqeWY5MUpNeUlxQVRQN0RpZ3Q2d3p0aFlUWTBELXhkakVKYllaSl92S0ZFQmNQRUFrd3J3OXFjbkFTN0ZXQU9FVFdELUlFNXV0TU4wZ1l5bFdtVXhoYUxoZw?oc=5) · [x](https://x.com/search?q=Valle%20de%20Bravo)
 
-### 25. Paderborn  (heat 55.3, new)
-- Why: 2 source(s): googlenews, x; trending in 2 regions (MX, Worldwide); X trend Worldwide #44, 5,951 posts; gnews_es #28, SportyTrader
+### 23. Cayetana Álvarez de Toledo  (heat 54.1, steady)
+- Why: 2 source(s): wikipedia, x; Wikipedia views 0.5x vs prior 4-day avg; trending in 2 regions (GB, es-wiki); wiki_es #19, 10,200 views, 0.5x vs prior-days avg; X trend GB #33, 52,315 posts
 - Fit: no channel fit
-- Links: [googlenews](https://news.google.com/rss/articles/CBMid0FVX3lxTFBrb2ZTeGl2czBKVGZLQ19BQ0lPVmNkM0ZseS1CYTVvSTJuaVNQLXN4S2lYdzkxMHpsdkRlOF9OTlNkRlJSN0NfZkNqclg4QmVPZDRBS1NaUDRZVmN1OUdRRHB0ejdhUzFGVXd4Q1lILURpMFBpME1B?oc=5) · [x](https://x.com/search?q=Paderborn)
+- Links: [x](https://x.com/search?q=Alvarez) · [wikipedia](https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo)
+
+### 24. Michael Caine  (heat 52.6, steady)
+- Why: 2 source(s): googlenews, wikipedia; Wikipedia views 0.4x vs prior 4-day avg; Wikipedia views 0.4x vs prior 4-day avg; 392,694 views, 0.4x vs prior 4-day avg; Entertainment #16, 5 outlets in cluster
+- Fit: no channel fit
+- Links: [wikipedia](https://en.wikipedia.org/wiki/Michael_Caine) · [wikipedia](https://en.wikipedia.org/wiki/Michael_Caine_filmography) · [wikipedia](https://es.wikipedia.org/wiki/Michael_Caine) · [googlenews](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVVZNkVsX2Nidk9aaHhGdms4eUhRaGhaOTE4eHlLVDBhekRjaFJZa0dzbzJxcURTeVBBZWIwbUdMaWRNX3lPcDcxekM2QnBCdnZoYngtWmdJSGpPUzlTYjBXSmZ3NmJuV0RGWF9RX0VNMjNSNE5fQ19TcXhwbF9zSEc1WmFmUWNSLWx2N29YOXVYcXc?oc=5) · [wikipedia](https://pt.wikipedia.org/wiki/Michael_Caine)
+
+### 25. Dexter  (heat 50.4, steady)
+- Why: 2 source(s): googlenews, x; trending in 2 regions (GB, US); X trend US #30, 17,766 posts; World #18, 5 outlets in cluster
+- Fit: no channel fit
+- Links: [x](https://x.com/search?q=Dexter) · [x](https://x.com/search?q=Dexter) · [googlenews](https://news.google.com/rss/articles/CBMiekFVX3lxTFBKQmwzdlRmakpSSG91RDVfOVNXYWcwOFR5RnpSOHctWGRzMmF4T3VfdmE1RlQ4STlZZHFQbkRUdWsycUZrVXJlbDdFZzJrVWkyR0JiMFZpMG91OVdyczhlZTlNUGtFTTI5eHBHTFl4N29hRHE4TktaajVn?oc=5)
 
 ## Coming up (next 8 weeks)
 
 - **2026-12-11** (7d) **World Chess Championship 2026: final scheduled classical game (tiebreaks Dec 12 if needed)** - likely heat 87.4; sports; Wikipedia 21933/day (x4.24); last year peak 1557/day; fit: CBC 90; footage: none-found; verified: True; [source](https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/)
 - **2026-12-04** (0d) **Film release: Behemoth!** - likely heat 86.2; film; Wikipedia 17117/day (x3.03); fit: no channel fit; footage: high; verified: True; [source](https://en.wikipedia.org/wiki/List_of_American_films_of_2026)
-- **2026-12-04** (0d) **Film release: Violent Night 2** - likely heat 83.6; film; Wikipedia 9969/day (x3.14); fit: no channel fit; footage: medium; verified: True; [source](https://en.wikipedia.org/wiki/List_of_American_films_of_2026)
+- **2026-12-04** (0d) **Film release: Violent Night 2** - likely heat 83.6; film; Wikipedia 9969/day (x3.14); fit: no channel fit; footage: high; verified: True; [source](https://en.wikipedia.org/wiki/List_of_American_films_of_2026)
 - **2026-12-06** (2d) **College Football Playoff final rankings / bracket release** - likely heat 83.3; sports; Wikipedia 2140/day (x4.18); last year peak 18597/day; fit: no channel fit; footage: low; verified: True; [source](https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff)
 - **2026-12-10** (6d) **The Game Awards 2026** - likely heat 82.6; awards; Wikipedia 4291/day (x1.47); last year peak 404869/day; fit: no channel fit; footage: high; verified: True; [source](https://en.wikipedia.org/wiki/The_Game_Awards_2026)
 - **2026-12-04** (0d) **Chanukah begins** - likely heat 81.6; holiday; Wikipedia 6457/day (x3.41); last year peak 7270/day; fit: no channel fit; footage: high; verified: True; [source](https://www.hebcal.com/hebcal?v=1&cfg=json&maj=on&min=off&mod=off&nx=off&year=2026&month=x&ss=off&mf=off&c=off&geo=none&s=off)
