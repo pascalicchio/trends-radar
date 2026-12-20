@@ -78,3 +78,83 @@
 {"t": "2026-12-20T11:19:12+00:00", "keys": ["emiliano vecchio"], "topic": "Emiliano Vecchio", "heat": 27.2, "sources": ["wikipedia"]}
 {"t": "2026-12-20T11:19:12+00:00", "keys": ["gustavo alvarez entrenador"], "topic": "Gustavo Álvarez (entrenador)", "heat": 26.4, "sources": ["wikipedia"]}
 {"t": "2026-12-20T11:19:12+00:00", "keys": ["special forces soldier convicted"], "topic": "Special Forces Soldier Convicted", "heat": 26.3, "sources": ["defense", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["cuba"], "topic": "Cuba", "heat": 94.0, "sources": ["chess", "defense", "factcheck", "googlenews", "googletrends", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["luigi mangione"], "topic": "Luigi Mangione", "heat": 80.8, "sources": ["factcheck", "googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["epstein"], "topic": "Epstein", "heat": 80.7, "sources": ["factcheck", "googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["starship"], "topic": "Starship", "heat": 80.1, "sources": ["googlenews", "googletrends", "space", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["miami"], "topic": "Miami", "heat": 76.2, "sources": ["factcheck", "googlenews", "googletrends", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["avengers doomsday"], "topic": "Avengers: Doomsday", "heat": 74.3, "sources": ["googlenews", "wikipedia", "youtube"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["king"], "topic": "King", "heat": 70.2, "sources": ["googlenews", "x", "youtube"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["apple"], "topic": "Apple", "heat": 65.7, "sources": ["googlenews", "x", "youtube"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["brian", "killing of brian thompson"], "topic": "Killing of Brian Thompson", "heat": 65.0, "sources": ["wikipedia", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["dune", "dune 2021 film", "dune messiah", "dune part three", "dune part two"], "topic": "Dune: Part Three", "heat": 64.9, "sources": ["googlenews", "oddities", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["eagles"], "topic": "Eagles", "heat": 64.2, "sources": ["factcheck", "googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["iowa"], "topic": "Iowa", "heat": 64.2, "sources": ["factcheck", "googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["tabby", "tabby stoecker"], "topic": "Tabby Stoecker", "heat": 63.9, "sources": ["wikipedia", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["avengers secret wars", "secret wars"], "topic": "Avengers: Secret Wars", "heat": 62.9, "sources": ["wikipedia", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["bills"], "topic": "Bills", "heat": 62.3, "sources": ["factcheck", "googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["the u"], "topic": "The U", "heat": 60.9, "sources": ["defense", "travel", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["doctor doom", "doom"], "topic": "Doctor Doom", "heat": 58.6, "sources": ["wikipedia", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["bucks"], "topic": "Bucks", "heat": 57.3, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["arsenal"], "topic": "Arsenal", "heat": 57.0, "sources": ["googletrends", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["daniel betancourth"], "topic": "Daniel Betancourth", "heat": 55.4, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["list of marvel cinematic universe films", "lmcu", "marvel"], "topic": "List of Marvel Cinematic Universe films", "heat": 54.6, "sources": ["wikipedia", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["ray gunn"], "topic": "Ray Gunn", "heat": 53.7, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["world championship"], "topic": "World Championship", "heat": 53.3, "sources": ["chess", "googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["genevieve bujold"], "topic": "Geneviève Bujold", "heat": 51.4, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["grand theft auto"], "topic": "Grand Theft Auto", "heat": 51.1, "sources": ["googlenews", "oddities", "youtube"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["tiago nunes"], "topic": "Tiago Nunes", "heat": 49.8, "sources": ["wikipedia", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["real sociedad"], "topic": "Real Sociedad", "heat": 49.0, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["maria del carmen albarran"], "topic": "María Del Carmen Albarrán", "heat": 47.6, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["pedro raul"], "topic": "Pedro Raul", "heat": 47.2, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["lords"], "topic": "Lords", "heat": 46.3, "sources": ["factcheck", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["brasil"], "topic": "Brasil", "heat": 46.1, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["mexico merece mas"], "topic": "México Merece Más", "heat": 45.5, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["hermosillo guaymas"], "topic": "Hermosillo-Guaymas", "heat": 45.4, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["anna s archive"], "topic": "Anna's Archive", "heat": 43.5, "sources": ["hackernews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["seahawks"], "topic": "Seahawks", "heat": 43.5, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["air force"], "topic": "Air Force", "heat": 43.3, "sources": ["defense", "oddities", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["pueblo yaqui"], "topic": "Pueblo Yaqui", "heat": 43.3, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["ari telch"], "topic": "Ari Telch", "heat": 42.1, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["jd vance"], "topic": "JD Vance", "heat": 40.9, "sources": ["factcheck", "googlenews"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["castellanos"], "topic": "Castellanos", "heat": 40.5, "sources": ["chess", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["northern lights"], "topic": "Northern Lights", "heat": 40.4, "sources": ["factcheck", "googlenews"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["star of bethlehem"], "topic": "Star of Bethlehem", "heat": 40.2, "sources": ["googlenews", "oddities"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["el nino"], "topic": "El Niño", "heat": 40.0, "sources": ["googlenews", "oddities"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["root"], "topic": "Root", "heat": 39.1, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["timothee chalamet"], "topic": "Timothée Chalamet", "heat": 37.5, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["kelly slater"], "topic": "Kelly Slater", "heat": 36.9, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["burnham"], "topic": "Burnham", "heat": 35.4, "sources": ["travel", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["going postal"], "topic": "Going postal", "heat": 34.9, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["spurs"], "topic": "Spurs", "heat": 34.2, "sources": ["travel", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["delta goodrem"], "topic": "Delta Goodrem", "heat": 34.1, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["donald trump"], "topic": "Donald Trump", "heat": 34.0, "sources": ["factcheck", "googlenews"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["batman"], "topic": "Batman", "heat": 33.7, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["gta 6"], "topic": "GTA VI", "heat": 33.7, "sources": ["googlenews", "youtube"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["bear bachmeier"], "topic": "Bear Bachmeier", "heat": 33.6, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["nick cannon"], "topic": "Nick Cannon", "heat": 33.4, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["google deepmind"], "topic": "Google DeepMind", "heat": 33.1, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["bigg boss", "bigg boss season 10", "bigg boss season 20", "bigg boss tamil tv series season 10"], "topic": "Bigg Boss (Tamil TV series) season 10", "heat": 33.1, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["virat kohli"], "topic": "Virat Kohli", "heat": 32.5, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["kirk ferentz"], "topic": "Kirk Ferentz", "heat": 32.3, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["justin timberlake"], "topic": "Justin Timberlake", "heat": 32.1, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["mark karmalita"], "topic": "Mark Karmalita", "heat": 32.1, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["christmas eve"], "topic": "Christmas Eve", "heat": 32.0, "sources": ["googlenews", "oddities"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["kalani sitake"], "topic": "Kalani Sitake", "heat": 31.8, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["john nellis"], "topic": "John Nellis", "heat": 31.1, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["data shows"], "topic": "Data Shows", "heat": 30.6, "sources": ["factcheck", "travel"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["davido"], "topic": "Davido", "heat": 30.2, "sources": ["x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["forever proud of 2tee"], "topic": "FOREVER PROUD OF 2TEE", "heat": 30.0, "sources": ["x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["bears"], "topic": "Bears", "heat": 29.6, "sources": ["x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["katya jones"], "topic": "Katya Jones", "heat": 29.5, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["ranulph fiennes"], "topic": "Ranulph Fiennes", "heat": 28.8, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["aewworlds end", "aewworldsend"], "topic": "#AEWWorldsEnd", "heat": 28.1, "sources": ["x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["luis landriscina"], "topic": "Luis Landriscina", "heat": 28.0, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["texas tech"], "topic": "Texas Tech", "heat": 27.7, "sources": ["x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["space force"], "topic": "Space Force", "heat": 27.7, "sources": ["oddities", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["josh allen"], "topic": "Josh Allen", "heat": 27.2, "sources": ["x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["emiliano vecchio"], "topic": "Emiliano Vecchio", "heat": 27.2, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["gemini helium"], "topic": "Gemini Helium", "heat": 26.8, "sources": ["googlenews", "x"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["pinhole panorama solargraph"], "topic": "Pinhole Panorama Solargraph", "heat": 26.5, "sources": ["googlenews", "space"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["gustavo alvarez entrenador"], "topic": "Gustavo Álvarez (entrenador)", "heat": 26.4, "sources": ["wikipedia"]}
+{"t": "2026-12-20T12:04:55+00:00", "keys": ["special forces soldier convicted"], "topic": "Special Forces Soldier Convicted", "heat": 26.1, "sources": ["defense", "x"]}
