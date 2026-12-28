@@ -359,8 +359,6 @@
    "heat_yesterday": 85.0,
    "why_hot": "8 source(s): defense, factcheck, googlenews, hackernews, oddities, travel, wikipedia, x; Wikipedia views 73.0x vs prior 4-day avg; trending in 5 regions (BR, GB, MX, US, pt-wiki); wiki_pt #16, 2,883 views, 73.0x vs prior-days avg; X trend GB #18, 278,825 posts; gnews_pt #15, G1",
    "sources": [
-    "defense",
-    "factcheck",
     "googlenews",
     "hackernews",
     "oddities",
@@ -435,7 +433,11 @@
      "weak": [
       "opening"
      ],
-     "angle_hint": null
+     "weak": [
+      "delays",
+      "strike"
+     ],
+     "angle_hint": "Skip the famous one, go here instead: a Christmas Day alternative with fewer crowds"
     },
     "military-unclassified": {
      "score": 0,
@@ -1586,12 +1588,9 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 38,
+      "hits": 0,
       "url": "https://www.loc.gov/film-and-videos/?q=Harry%20Potter%20TV%20series",
-      "examples": [
-       "http://www.loc.gov/item/2024697385/",
-       "http://www.loc.gov/item/2024698260/"
-      ],
+      "examples": [],
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -1601,7 +1600,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "high",
+    "confidence": "medium",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -1887,7 +1886,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "high",
+    "confidence": "medium",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -2228,31 +2227,36 @@
    "heat_yesterday": 85.0,
    "why_hot": "3 source(s): factcheck, googlenews, x; X trend MX #14, 286,211 posts; World #15, 5 outlets in cluster",
    "sources": [
-    "factcheck",
     "googlenews",
+    "travel",
     "x"
    ],
    "regions": [
-    "MX"
+    "MX",
+    "US"
    ],
    "broad_appeal": {
     "n_sources": 3,
-    "n_regions": 1
+    "n_regions": 2
    },
-   "entity": null,
-   "paradox_signals": [
-    "record",
-    "secret"
-   ],
+   "entity": {
+    "qid": "Q204862",
+    "type": "sports_team",
+    "description": "American football team",
+    "matched_via": "wikidata search 'Cowboys' -> Dallas Cowboys",
+    "url": "https://www.wikidata.org/wiki/Q204862"
+   },
+   "paradox_signals": [],
    "best_channel": null,
    "channel_fit": {
     "go-there-instead": {
      "score": 0,
-     "strong": [],
-     "weak": [
-      "island"
+     "strong": [
+      "travel"
      ],
-     "angle_hint": null
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
     },
     "intern-broke-it": {
      "score": 0,
@@ -2275,9 +2279,7 @@
     "silver-paradox": {
      "score": 0,
      "strong": [],
-     "weak": [
-      "secret"
-     ],
+     "weak": [],
      "angle_hint": null
     },
     "chess-blunder-club": {
@@ -2351,11 +2353,11 @@
     }
    ],
    "keys": [
-    "iran"
+    "cowboys"
    ],
    "related_topics": [],
    "footage": {
-    "query": "Irán",
+    "query": "Cowboys",
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
@@ -2374,25 +2376,27 @@
      },
      {
       "source": "NASA Image & Video Library (video)",
-      "hits": 0,
-      "url": "https://images.nasa.gov/search?q=Ir%C3%A1n&page=1&media=video",
-      "examples": [],
+      "hits": 1,
+      "url": "https://images.nasa.gov/search?q=Cowboys&page=1&media=video",
+      "examples": [
+       "https://images.nasa.gov/details/ksc_071005_114_hire-6"
+      ],
       "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 722,
-      "url": "https://www.loc.gov/film-and-videos/?q=Ir%C3%A1n",
+      "hits": 480,
+      "url": "https://www.loc.gov/film-and-videos/?q=Cowboys",
       "examples": [
-       "http://www.loc.gov/item/2021690756/",
-       "http://www.loc.gov/item/2021689466/"
+       "http://www.loc.gov/item/2025661184/",
+       "http://www.loc.gov/item/96506156/"
       ],
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
     "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Ir%C3%A1n&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Ir%C3%A1n&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Cowboys&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Cowboys&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
@@ -2485,7 +2489,6 @@
    "keys": [
     "rashford"
    ],
-   "related_topics": [],
    "footage": {
     "query": "Rashford",
     "checked": [
@@ -2790,6 +2793,7 @@
     "Cuba",
     "Trump"
    ],
+   "related_topics": [],
    "footage": {
     "query": "La Habana",
     "checked": [
@@ -3673,6 +3677,102 @@
    },
    "paradox_signals": [
     "record"
+   ],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [
+      "chips"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googlenews",
+     "title": "China advierte represalias inmediatas contra EE. UU. si Donald Trump promulga la ley que frena exportación de chips de IA y amenaza el consenso de Shenzhen, las cadenas globales de suministro y la tregua comercial entre ambas potencias",
+     "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOYzU2YWZ0cnJQeWk2UWVBZEFuVGJfaWN3WFhUUE9aVVdJeWN6VzZFN256TTMzdGE4Q0NfWU10NHRBbXJ6LVVzZTUwQkdpUEQyX3ZEc1Bmczk4aGJnaFA0TWFMcWhWODFXbnRSQ1BUU2E1eWhRMnRpdmZHRm4xZ1g2T2hUellPZC05Tnh2clYtZlF5YUpld3VuT2dmeVRLaHFBOEVsNmZfMDczRTBBOVBWbzlwckFnTV9vc011T0RtRHRwT2tPdXBTeEppWU03RmpRZG1JNmN0RmJ5QkhVdEtrVzVUV1pIWmhscVZYUjhzc3NNd0NTNk5jR1RkMHRvMld4ZVMzZU01ZTEyZ1hUWFpIWHdHNjA0SVpQTUJEWHcyNm4wWk5YYkFPT1FBOF85bW96SXhLbURlVGl2ZF8tQzJWbkwyenpWN1RSX0ZxQlRmNGg2UWhkNXdMcG5VeUwyV1ROU3R3blU1aVdaaXNGdU1EcUQzN09nX1FRVzlnanZibWRkXzZuZkpON1NTNXQ5aG8?oc=5",
+     "metric": "gnews_es #4, El Imparcial"
+    },
+    {
+     "source": "x",
+     "title": "EE. UU",
+     "url": "https://x.com/search?q=EE.%20UU",
+     "metric": "X trend MX #11, 24,569 posts"
+    }
+   ],
+   "keys": [
+    "ee uu"
+   ],
+   "related_topics": [
+    "Donald Trump",
+    "Trump",
+    "China"
+   ]
+  },
+  {
+   "rank": 28,
+   "topic": "Rubio",
+   "heat": 50.0,
+   "status": "new",
+   "velocity": 0.0,
+   "first_seen": "2026-12-09T23:25:49+00:00",
+   "days_trending": 3,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): factcheck, x; X trend GB #50, 127,031 posts",
+   "sources": [
+    "factcheck",
+    "x"
+   ],
+   "regions": [
+    "GB"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": {
+    "qid": "Q20018784",
+    "type": "other",
+    "description": "family name",
+    "matched_via": "wikidata search 'Rubio' -> Rubio",
+    "url": "https://www.wikidata.org/wiki/Q20018784"
+   },
+   "paradox_signals": [
+    "how"
    ],
    "best_channel": null,
    "channel_fit": {
@@ -4672,21 +4772,110 @@
    "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 1.6x vs prior 4-day avg; wiki_es #18, 7,027 views, 1.6x vs prior-days avg; Business #3, 5 outlets in cluster",
    "sources": [
     "googlenews",
-    "wikipedia"
+    "x"
    ],
    "regions": [
-    "es-wiki"
+    "BR"
    ],
    "broad_appeal": {
     "n_sources": 2,
     "n_regions": 1
    },
    "entity": {
-    "qid": "Q17503525",
-    "type": "person",
-    "description": "American biotechnology entrepreneur convicted of fraud",
-    "matched_via": "wikidata search 'Elizabeth Holmes' -> Elizabeth Holmes",
-    "url": "https://www.wikidata.org/wiki/Q17503525"
+    "qid": "Q180861",
+    "type": "actor",
+    "description": "English musician, co-founder of Pink Floyd (born 1943)",
+    "matched_via": "wikidata search 'Roger Waters' -> Roger Waters",
+    "url": "https://www.wikidata.org/wiki/Q180861"
+   },
+   "paradox_signals": [
+    "how"
+   ],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googlenews",
+     "title": "Após intimação da Justiça, EBC diz que avalia exibir show de Roger Waters na posse de Lula",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX2YzV19Ma2Z4Rm1SamRTMnFLVUxTY1pLVHZhMC1HWDJFSEZzZHdlN2g0czZTUDFUc2NWbm5QSEJXaXBGMzlYS3BsdkJFWHVoTzliLXZHYWtsQzlwV1lmVzAwajNqbG4tN2dlTmJ6SHZTU3h1dWg4a29DWnVneVhxOHFVbC1iQWxTcC1kOXBlZnBKcVVyejFpU0N5R1BpRXR3eDNKNXlQYlh4RFo0Q2ZsVEppbzdPWExQYWt4TjA5WlI?oc=5",
+     "metric": "gnews_pt #25, Jovem Pan"
+    },
+    {
+     "source": "x",
+     "title": "Roger Waters Praises Cuba Over U.S. in Christmas Video, Draws Backlash",
+     "url": "https://x.com/i/trending/2137360376551645458",
+     "metric": "X news story (Music)"
+    }
+   ],
+   "keys": [
+    "roger waters"
+   ],
+   "related_topics": [
+    "Cuba"
+   ]
+  },
+  {
+   "rank": 37,
+   "topic": "Werwulf",
+   "heat": 40.6,
+   "status": "cooling",
+   "velocity": 0.06,
+   "first_seen": "2026-12-11T05:49:48+00:00",
+   "days_trending": 6,
+   "heat_yesterday": 66.9,
+   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 1.2x vs prior 4-day avg; 320,848 views, 1.2x vs prior 4-day avg; Top #23, 5 outlets in cluster",
+   "sources": [
+    "googlenews",
+    "wikipedia"
+   ],
+   "regions": [],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 0
+   },
+   "entity": {
+    "qid": "Q131853471",
+    "type": "film",
+    "description": "2026 film directed by Robert Eggers",
+    "matched_via": "wikipedia article",
+    "url": "https://www.wikidata.org/wiki/Q131853471"
    },
    "paradox_signals": [],
    "best_channel": null,
@@ -4743,7 +4932,231 @@
     }
    ],
    "keys": [
-    "elizabeth holmes"
+    "werwulf"
+   ],
+   "related_topics": [
+    "Avengers: Doomsday"
+   ]
+  },
+  {
+   "rank": 38,
+   "topic": "F-35",
+   "heat": 40.6,
+   "status": "new",
+   "velocity": 0.0,
+   "first_seen": null,
+   "days_trending": 0,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): defense, x; X trend MX #6, 16,011 posts",
+   "sources": [
+    "defense",
+    "x"
+   ],
+   "regions": [
+    "MX"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": {
+    "qid": "Q29261",
+    "type": "other",
+    "description": "American stealth multirole fighter aircraft",
+    "matched_via": "wikidata search 'F-35' -> Lockheed Martin F-35 Lightning II",
+    "url": "https://www.wikidata.org/wiki/Q29261"
+   },
+   "paradox_signals": [],
+   "best_channel": "military-unclassified",
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "delays"
+     ],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [
+      "tornado"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 100,
+     "strong": [
+      "pentagon",
+      "f-35",
+      "lockheed martin"
+     ],
+     "weak": [
+      "weapons",
+      "missile",
+      "drone",
+      "fighter",
+      "submarines",
+      "stealth"
+     ],
+     "angle_hint": "Military engineering explainer: how F-35 works, and the part that was classified until recently"
+    }
+   },
+   "links": [
+    {
+     "source": "defense",
+     "title": "Lockheed Martin F-35 Lightning II",
+     "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+     "metric": "wiki_military_watch #2, 4,402 views, 0.9x vs prior-days avg"
+    },
+    {
+     "source": "defense",
+     "title": "Iceye demonstrates space-based ISR for Finland F-35 program",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHkxYldlbVRFUm1OTFZBSXlGclYyZ0NzUjZxczMtdUlQRWk0ZXZoTkc3RTdVRlhaWktBZDVRTzBOVlJ1WUZEdXNLQkVubFpMd0NPZzZVallXenY1TlFuR05uX2NzSEhXR1dPdWdSVVh1TERScGV0a0hMb21TREQ3ZWsyZmR5dGVIRUE?oc=5",
+     "metric": "gnews_weapons_tech #3, SpaceNews"
+    },
+    {
+     "source": "defense",
+     "title": "New Simulator Add-On Aimed at F-35 Engine Mechanics",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFllWDY1djI4dGd6WmJRT3NuLVJSTThZTXpQbHkyOWFwdHJxS2xCcmRVTUNZcDAyLWRMNjVBaG14bjVfWTRLNFFXSk5icW12QzVjWUQtUUJqSmRYWHhrQVNxTzZmaTlaXzUyNVdESk5VZUoyRE0zclJKVVZHdXk0R3VDUzhSeFN1REVUZmtpRUlnVXpFUkF4RWFNcUk5STh6aFFYUnFrXzNzMjliTlE?oc=5",
+     "metric": "gnews_weapons_tech #4, National Defense Magazine"
+    },
+    {
+     "source": "x",
+     "title": "F-35",
+     "url": "https://x.com/search?q=F-35",
+     "metric": "X trend MX #6, 16,011 posts"
+    },
+    {
+     "source": "defense",
+     "title": "US Presses Belgium to Approve Lockheed Martin F-35 Purchase",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObG9fX0s2eGxUclZ2MVFHSTQxaUM5dHNKMGRfaFM2VUdMMUFVb1FUVkt3ZVB6cHRJU1M0bm9OQ2IwNmx6Z0JlTnpJQU5FZ0hlUElnVXg0WEJOME02NXVkTmwwM1pfOW5EdTUxQzdlZTRtU1Z5RTBEOExob0JzNHJnS2gzMG9kTVpBVGw4ckR3bGs3NF8zaVJHQWUyT2tOWnlsekx5bTI3SWUwTXhqdFZhTFFKaGE?oc=5",
+     "metric": "gnews_weapons_tech #13, Bloomberg.com"
+    },
+    {
+     "source": "defense",
+     "title": "Trump ready to deliver F-35 jets to Türkiye if S-400s removed: Former US envoy",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmNoajZaZmpFbG45MzZwck1oXzNCU2JBcERBZU9BbjBQMG1MdDZxeUh3QnFRajJ4TEFnbkxJT2VxRXZvS25COURDYUhXdG90TVVGUmg3RmhYSThsX2gxRU9kc3IzeFBRY3R2V2hlLWpBSzlWRnVKLV81bF9tWkJ1eDJCQW1KS1Awb3E5SUxuM0RhSllsQnNqUmZ4TXF0QXJEbUk4VXZVOWc0TXZNTGg1dWJPeDB1QjBQV0RkQg?oc=5",
+     "metric": "gnews_weapons_tech #17, Türkiye Today"
+    },
+    {
+     "source": "defense",
+     "title": "F-35 Block 4 by the Numbers: Cost, Delays, and New Weapons",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNEt1RGFtVGhRRUxDTEg2WHNqU214dUVVRmk3MmRoTmxUcy1mTlNkdXhId3RiN1Y0UmpPejFwWDZSczEtNGJSWGFvWDVoYkxmQUdZaUgtcTJNQlpjN1VUVnJjQmhYWjVIWmhJZHRaQlRYb1lmaDRScE1Pa2VMcDlJb1pBMndGbE9oTG9jWk53YkFKTmlLYXNZOFVR?oc=5",
+     "metric": "gnews_weapons_tech #18, The Defense Post"
+    },
+    {
+     "source": "defense",
+     "title": "US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1luWFVaYmhLc3VLMGdKc3NNdV84NlhZcmdpOG9xeThsd2VoSnIyT212M0VscEZ5UUJvVHJuS21PYUUzcUtzN01La3AyLV9PTDVNZy14bDFjY0RIc1lJVzFWVkpidnM0RGRKb1Rjb1JDakhwTFBXcWdWaFN0MG9kWkdFdlpWS0FhNzNiaFZVaV9MSkN2U2oyelBQSGZ2dWxkT1hr?oc=5",
+     "metric": "gnews_weapons_tech #22, The Kyiv Independent"
+    }
+   ],
+   "keys": [
+    "f 35"
+   ],
+   "related_topics": [
+    "Trump"
+   ]
+  },
+  {
+   "rank": 39,
+   "topic": "Guantanamo",
+   "heat": 39.0,
+   "status": "new",
+   "velocity": 0.0,
+   "first_seen": "2026-12-18T23:21:51+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): travel, x; X trend US #37, 14,105 posts",
+   "sources": [
+    "travel",
+    "x"
+   ],
+   "regions": [
+    "US"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": null,
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "travel",
+     "title": "Guantánamo Bay",
+     "url": "https://en.wikivoyage.org/wiki/Guantánamo_Bay",
+     "metric": "wikivoyage_top #20, 102 views"
+    },
+    {
+     "source": "x",
+     "title": "Guantanamo",
+     "url": "https://x.com/search?q=Guantanamo",
+     "metric": "X trend US #37, 14,105 posts"
+    }
+   ],
+   "keys": [
+    "guantanamo"
    ],
    "related_topics": []
   },
@@ -5330,18 +5743,135 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 6855,
-      "url": "https://www.loc.gov/film-and-videos/?q=New%20Year%20s%20Day",
-      "examples": [
-       "http://www.loc.gov/item/2015600155/",
-       "http://www.loc.gov/item/afc2022010_004_mv001/"
-      ],
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
     "to_verify": [
      "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=New%20Year%20s%20Day&filter%5Btype%5D=video (API needs a key; not auto-checked)",
      "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=New%20Year%20s%20Day&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "medium",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
+  },
+  {
+   "name": "New Year's Eve (Times Square ball drop, worldwide celebrations)",
+   "date": "2026-12-31",
+   "category": "holiday",
+   "source_url": "https://en.wikipedia.org/wiki/Times_Square_Ball",
+   "verified": true,
+   "verify_note": "date text found on source",
+   "rule": null,
+   "tags": [
+    "new year",
+    "holiday",
+    "resolutions",
+    "history"
+   ],
+   "origin": "curated",
+   "hype_now": {
+    "article": "Times_Square_Ball",
+    "avg_daily_views_7d": 744,
+    "avg_daily_views_prior_28d": 331,
+    "trend_ratio": 2.25,
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Times_Square_Ball&range=latest-60"
+   },
+   "last_year": {
+    "article": "Times_Square_Ball",
+    "window": "2025-12-28..2026-01-03",
+    "peak_daily_views": 46850,
+    "total_views": 92800,
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Times_Square_Ball&start=2025-12-28&end=2026-01-03"
+   },
+   "days_until": 3,
+   "likely_heat": 80.2,
+   "category_tags": [
+    "holiday",
+    "culture"
+   ],
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "history"
+     ],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "best_channel": null,
+   "footage": {
+    "query": "Times Square Ball",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "error": "'query'",
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 15,
+      "url": "https://archive.org/search?query=title%3A%28Times%20Square%20Ball%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/ts-2021-balloon-inflation",
+       "https://archive.org/details/ts-2023-nye-ball-test"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 0,
+      "url": "https://images.nasa.gov/search?q=Times%20Square%20Ball&page=1&media=video",
+      "examples": [],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "hits": 268,
+      "url": "https://www.loc.gov/film-and-videos/?q=Times%20Square%20Ball",
+      "examples": [
+       "http://www.loc.gov/item/2025661446/",
+       "http://www.loc.gov/item/2021690013/"
+      ],
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Times%20Square%20Ball&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Times%20Square%20Ball&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
@@ -5995,9 +6525,7 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "hits": 0,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Children%20of%20Blood%20and%20Bone%20film%20filetype%3Avideo&ns6=1",
-      "examples": [],
+      "error": "'query'",
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -6113,7 +6641,11 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "error": "'query'",
+      "hits": 1,
+      "url": "https://commons.wikimedia.org/w/index.php?search=2026%20NFL%20season%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:AFN_TV_Story-_48th_Fighter_Wing_Airmen_Represent_U_S_Military_at_NFL_London_Game_(1025561).webm"
+      ],
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -6555,12 +7087,7 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "hits": 25,
-      "url": "https://commons.wikimedia.org/w/index.php?search=American%20Revolutionary%20War%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:Great_American_Paradox.webm",
-       "https://commons.wikimedia.org/wiki/File:8_Bells_Lecture_-_Christian_McBurney-_Spies_in_Revolutionary_Rhode_Island.webm"
-      ],
+      "error": "'query'",
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -6806,7 +7333,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 856,
+      "hits": 857,
       "url": "https://www.loc.gov/film-and-videos/?q=Louis%20B.%20Mayer",
       "examples": [
        "http://www.loc.gov/item/2021689427/",
@@ -8479,7 +9006,6 @@
     "heat": 55.4,
     "fit": 98,
     "strong": [
-     "chess",
      "fide",
      "gukesh",
      "magnus carlsen",
