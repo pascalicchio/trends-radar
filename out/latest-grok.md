@@ -1,6 +1,6 @@
-# X trends + cross-source radar: 2026-12-30 06:25 AM ET
+# X trends + cross-source radar: 2026-12-30 09:13 AM ET
 
-Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status: ok - snapshot captured 2026-12-30T11:24:52+00:00 (0h ago)
+Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status: ok - snapshot captured 2026-12-30T11:24:52+00:00 (3h ago)
 
 ## X trends: US
 
@@ -139,28 +139,28 @@ Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status:
 
 ## Rising international
 
-- **Fidel Castro** (heat 100.0; regions: GB, MX, US, es-wiki, pt-wiki) - 5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 3.2x vs prior 4-day avg; 147,983 views, 3.7x vs prior 4-day avg; X trend US #6, 307,790 posts; Top #8, 5 outlets in cluster
-- **China** (heat 94.0; regions: GB, MX) - 6 source(s): defense, factcheck, googlenews, oddities, travel, x; trending in 2 regions (GB, MX); X trend MX #28, 334,087 posts; Technology #5, 5 outlets in cluster
-- **America** (heat 94.0; regions: GB, MX) - 6 source(s): chess, defense, factcheck, googlenews, travel, x; trending in 2 regions (GB, MX); X trend GB #3, 639,555 posts; gnews_es #27, El Sol de México
-- **Florida** (heat 94.0; regions: GB, US) - 5 source(s): defense, factcheck, googlenews, travel, x; trending in 2 regions (GB, US); X trend US #18, 161,919 posts; Nation #13, 5 outlets in cluster
-- **Marco Rubio** (heat 94.0; regions: US, es-wiki, pt-wiki) - 5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.1x vs prior 4-day avg; 76,402 views, 2.1x vs prior 4-day avg; X trend US #45, 229,047 posts; Top #1, 5 outlets in cluster
-- **Russia** (heat 94.0; regions: GB, US) - 4 source(s): defense, googlenews, travel, x; trending in 2 regions (GB, US); X trend US #10, 206,104 posts; World #5, 5 outlets in cluster
-- **Havana** (heat 94.0; regions: GB, US) - 4 source(s): defense, googlenews, travel, x; trending in 2 regions (GB, US); X trend US #9, 160,793 posts; Business #12, 5 outlets in cluster
-- **Brasil** (heat 85.6; regions: BR, pt-wiki) - 4 source(s): chess, factcheck, googlenews, wikipedia; Wikipedia views 1.0x vs prior 4-day avg; Wikipedia views 0.9x vs prior 4-day avg; wiki_pt #9, 3,677 views, 1.0x vs prior-days avg; gnews_pt #14, Agência Brasil
-- **México** (heat 85.0; regions: MX) - 5 source(s): defense, factcheck, googlenews, travel, x; X trend MX #2, 320,953 posts; gnews_es #2, El Financiero
-- **Miguel Díaz-Canel** (heat 80.7; regions: MX, es-wiki, pt-wiki) - 3 source(s): googlenews, wikipedia, x; Wikipedia views 2.0x vs prior 4-day avg; Wikipedia views 1.8x vs prior 4-day avg; 89,447 views, 2.0x vs prior 4-day avg; X trend MX #24, 51,728 posts; gnews_es #12, La Jornada
-- **Clint Eastwood** (heat 78.0; regions: MX, es-wiki, pt-wiki) - 3 source(s): factcheck, googlenews, wikipedia; Wikipedia views 0.7x vs prior 4-day avg; Wikipedia views 0.4x vs prior 4-day avg; 164,781 views, 0.7x vs prior 4-day avg; gnews_es #24, Sin Embargo
-- **Jeffrey Epstein** (heat 77.0; regions: GB, MX, pt-wiki) - 3 source(s): factcheck, wikipedia, x; Wikipedia views 2.5x vs prior 4-day avg; trending in 3 regions (GB, MX, pt-wiki); wiki_pt #17, 2,558 views, 2.5x vs prior-days avg; X trend MX #48, 346,547 posts
+- **Donald Trump** (heat 100.0; regions: GB, MX, US, es-wiki, pt-wiki) - 4 source(s): defense, factcheck, wikipedia, x; Wikipedia views 1.4x vs prior 4-day avg; Wikipedia views 1.7x vs prior 4-day avg; wiki_es #22, 5,940 views, 1.4x vs prior-days avg; X trend US #3, 2,024,182 posts
+- **Cuba** (heat 95.0; regions: GB, MX, US, es-wiki, pt-wiki) - 5 source(s): factcheck, travel, wikipedia, x, youtube; Wikipedia views 1.9x vs prior 4-day avg; Wikipedia views 0.7x vs prior 4-day avg; 177,047 views, 1.9x vs prior 4-day avg; X trend US #1, 3,585,851 posts; YouTube most popular US/overall #18: 592,661 views, 39h old, Jesse Welles
+- **America** (heat 94.0; regions: GB, US) - 5 source(s): chess, defense, googletrends, travel, x; trending in 2 regions (GB, US); US: 200+ searches; X trend GB #3, 639,555 posts
+- **China** (heat 94.0; regions: GB, MX) - 4 source(s): defense, oddities, travel, x; trending in 2 regions (GB, MX); X trend MX #28, 334,087 posts
+- **Fidel Castro** (heat 68.4; regions: GB, MX, US, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 3.2x vs prior 4-day avg; 147,983 views, 3.7x vs prior 4-day avg; X trend US #6, 307,790 posts
+- **Marco Rubio** (heat 60.4; regions: US, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.1x vs prior 4-day avg; 76,402 views, 2.1x vs prior 4-day avg; X trend US #45, 229,047 posts
+- **Miguel Díaz-Canel** (heat 57.9; regions: MX, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 2.0x vs prior 4-day avg; Wikipedia views 1.8x vs prior 4-day avg; 89,447 views, 2.0x vs prior 4-day avg; X trend MX #24, 51,728 posts
+- **Clint Eastwood** (heat 53.3; regions: es-wiki, pt-wiki) - 2 source(s): factcheck, wikipedia; Wikipedia views 0.7x vs prior 4-day avg; Wikipedia views 0.4x vs prior 4-day avg; 164,781 views, 0.7x vs prior 4-day avg
+- **Havana** (heat 51.8; regions: GB, US) - 2 source(s): travel, x; trending in 2 regions (GB, US); X trend US #9, 160,793 posts
+- **Fulgencio Batista** (heat 51.6; regions: GB, US, es-wiki, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 3.3x vs prior 4-day avg; Wikipedia views 3.6x vs prior 4-day avg; wiki_es #13, 11,738 views, 3.3x vs prior-days avg; X trend US #49, 33,461 posts
+- **Gerónimo Rulli** (heat 50.5; regions: GB, es-wiki) - 2 source(s): wikipedia, x; Wikipedia views 8.3x vs prior 4-day avg; trending in 2 regions (GB, es-wiki); wiki_es #39, 4,391 views, 8.3x vs prior-days avg; X trend GB #26, 23,630 posts
+- **Jeffrey Epstein** (heat 48.3; regions: GB, MX, pt-wiki) - 2 source(s): wikipedia, x; Wikipedia views 2.5x vs prior 4-day avg; trending in 3 regions (GB, MX, pt-wiki); wiki_pt #17, 2,558 views, 2.5x vs prior-days avg; X trend MX #48, 346,547 posts
 
 ## Cross-source top 5 (by heat)
 
-1. **Fidel Castro** (heat 100.0, 5 sources) - 5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 3.2x vs prior 4-day avg; 147,983 views, 3.7x vs prior 4-day avg; X trend US #6, 307,790 posts; Top #8, 5 outlets in cluster
-   - [x](https://x.com/search?q=Castro) · [x](https://x.com/search?q=Castro) · [x](https://x.com/search?q=Castro) · [factcheck](https://news.google.com/rss/articles/CBMiVkFVX3lxTE53QjBwQkwweWRXNV9VY2tQcmNLU1gxSnJjWnhaOHpNczN1UnllNExtNTVIS0szM0NndkhTcU1Fd3hpSmdQMFNZN2xKVngwRGpEVHZ1cWRR?oc=5)
-2. **China** (heat 94.0, 6 sources) - 6 source(s): defense, factcheck, googlenews, oddities, travel, x; trending in 2 regions (GB, MX); X trend MX #28, 334,087 posts; Technology #5, 5 outlets in cluster
-   - [x](https://x.com/search?q=China) · [x](https://x.com/search?q=China) · [travel](https://en.wikivoyage.org/wiki/China) · [oddities](https://www.livescience.com/planet-earth/how-china-is-engineering-its-way-out-of-a-water-crisis)
-3. **America** (heat 94.0, 6 sources) - 6 source(s): chess, defense, factcheck, googlenews, travel, x; trending in 2 regions (GB, MX); X trend GB #3, 639,555 posts; gnews_es #27, El Sol de México
-   - [x](https://x.com/search?q=America) · [travel](https://en.wikivoyage.org/wiki/North_America) · [travel](https://en.wikivoyage.org/wiki/Central_America) · [travel](https://en.wikivoyage.org/wiki/South_America)
-4. **Florida** (heat 94.0, 5 sources) - 5 source(s): defense, factcheck, googlenews, travel, x; trending in 2 regions (GB, US); X trend US #18, 161,919 posts; Nation #13, 5 outlets in cluster
-   - [x](https://x.com/search?q=Florida) · [x](https://x.com/search?q=Florida) · [defense](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTlpZM3dTZDVvdWg1VXRncDVpdUN1dHhMVmg1bFNCNkh2M3lURmxUbGFudEV3dVR5WGdxdVRSM0MzbzFDUUxtVlRmWFNBbS1KYnFmcEU4VHNNVW1raGdlRVhtRWZVNkhxNXhNSHBHdXZORVo1WDMzWS04YXU2Y00tTF9rQ20tRmlOdmVhZURQRjBTbU5fYVpKWHlFaGNUMktPa09BSDFUbFhjakFfa3Vsa1dVWVpqdklJMGZWWU0xRlc1Rlc2VWRlX2JmWk5URnB0N2N5aENIV3ROWmRGdjlkUV8xaEZUdmc?oc=5) · [travel](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS1ZaZnZFRERvMTVHaUx6QXhxRGVjbnUxTTJ0a2JaX3N3S01tSFFnSElYdTVjdFJUNGgxaWtiaDU0WERJQ1dESk9yM0N0T2JsUUU4WjByaXl2Tm1NUWZ3dURHdERyeFFycnNzY2hzWG5hLWhGaHBOT24xc0ZNUzFVVWNmbDZ3amhXWnBRU19INTA0emFiUXcxWUxwZVREY0dKN0ltdTJOU3IzZXVxSVc4eDA5S0ZXak5fendyMmRZME9lMW9vdHBlOWhiZE1ULS05anVGVV9n?oc=5)
-5. **Marco Rubio** (heat 94.0, 5 sources) - 5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.1x vs prior 4-day avg; 76,402 views, 2.1x vs prior 4-day avg; X trend US #45, 229,047 posts; Top #1, 5 outlets in cluster
-   - [factcheck](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX0E2a2hlMnc3RS1iU0FIc2d3a3FUZzktck5fQjctaWYwNWZ0dExhUWJsVjdiMXYwd1FDRzVvNHV4NURfYWNmc3o0YTVXM3gxY2dOd0JORGJHMXlkSXRKT2Z1NXUxSXdBSFplVktxZ3ZzeFZSQWRQYjVIeXFsaC1DSXdTTXVfbDFiS3FGOEEydVZLVUF0NHM5dzdlTDlZcktTaFBuRDFqN3dHSDlUTUh3elprNEhTX1YxZF90X0syekNHSWNMVFMyMG9aTWdMTklrSExJVXIyd01aRElCOEE?oc=5) · [x](https://x.com/search?q=Rubio) · [wikipedia](https://en.wikipedia.org/wiki/Marco_Rubio) · [googlenews](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWctem10WEdpNHN4MlpRRm4xVFR5UzdZTW12UmNubG1wcm5zd1g2ZTR2blhqXzhpMk9SUEc1OFUxLWhEclRlSzM2VnRBTE9fR0tpRVctSWgzOEY0TmdnbGRacl8tT19iZHVfLVVwQ19SVnhaZ1Ata2tJUGhWWkNGNGhIZ3MwS0YzeWI2MGRoejh2QTlBclJkR05TSl90SldFNnJBb2wtdWlycVJFRGV6Tk9n?oc=5)
+1. **Donald Trump** (heat 100.0, 4 sources) - 4 source(s): defense, factcheck, wikipedia, x; Wikipedia views 1.4x vs prior 4-day avg; Wikipedia views 1.7x vs prior 4-day avg; wiki_es #22, 5,940 views, 1.4x vs prior-days avg; X trend US #3, 2,024,182 posts
+   - [x](https://x.com/search?q=Trump) · [x](https://x.com/search?q=Trump) · [x](https://x.com/search?q=Trump) · [factcheck](https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/)
+2. **Cuba** (heat 95.0, 5 sources) - 5 source(s): factcheck, travel, wikipedia, x, youtube; Wikipedia views 1.9x vs prior 4-day avg; Wikipedia views 0.7x vs prior 4-day avg; 177,047 views, 1.9x vs prior 4-day avg; X trend US #1, 3,585,851 posts; YouTube most popular US/overall #18: 592,661 views, 39h old, Jesse Welles
+   - [x](https://x.com/search?q=Cuba) · [factcheck](https://www.snopes.com/news/2026/12/29/trump-congress-approval-cuba-strikes/) · [x](https://x.com/search?q=Cuba) · [x](https://x.com/search?q=Cuba)
+3. **America** (heat 94.0, 5 sources) - 5 source(s): chess, defense, googletrends, travel, x; trending in 2 regions (GB, US); US: 200+ searches; X trend GB #3, 639,555 posts
+   - [x](https://x.com/search?q=America) · [travel](https://en.wikivoyage.org/wiki/North_America) · [chess](https://www.chess.com/news/view/tani-adewumi-grandmaster-2026-north-american-junior-championship) · [x](https://x.com/i/trending/2137616371940790597)
+4. **China** (heat 94.0, 4 sources) - 4 source(s): defense, oddities, travel, x; trending in 2 regions (GB, MX); X trend MX #28, 334,087 posts
+   - [x](https://x.com/search?q=China) · [x](https://x.com/search?q=China) · [oddities](https://www.livescience.com/planet-earth/how-china-is-engineering-its-way-out-of-a-water-crisis) · [travel](https://en.wikivoyage.org/wiki/China)
+5. **Fidel Castro** (heat 68.4, 2 sources) - 2 source(s): wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 3.2x vs prior 4-day avg; 147,983 views, 3.7x vs prior 4-day avg; X trend US #6, 307,790 posts
+   - [x](https://x.com/search?q=Castro) · [x](https://x.com/search?q=Castro) · [x](https://x.com/search?q=Castro) · [wikipedia](https://en.wikipedia.org/wiki/Fidel_Castro)
