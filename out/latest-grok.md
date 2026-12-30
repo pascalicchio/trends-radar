@@ -1,166 +1,166 @@
-# X trends + cross-source radar: 2026-12-30 05:05 PM ET
+# X trends + cross-source radar: 2026-12-30 06:19 PM ET
 
-Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status: ok - snapshot captured 2026-12-30T11:24:52+00:00 (11h ago)
+Source: Trends Radar (https://trends-radar.pascalicchio.workers.dev/). X status: ok - snapshot captured 2026-12-30T23:19:22+00:00 (0h ago)
 
 ## X trends: US
 
-1. [Cuba](https://x.com/search?q=Cuba)
-2. [Draymond](https://x.com/search?q=Draymond)
-3. [Trump](https://x.com/search?q=Trump)
-4. [Schumer](https://x.com/search?q=Schumer)
-5. [Clemson](https://x.com/search?q=Clemson)
-6. [Castro](https://x.com/search?q=Castro)
-7. [Fetterman](https://x.com/search?q=Fetterman)
-8. [Warriors](https://x.com/search?q=Warriors)
-9. [Havana](https://x.com/search?q=Havana)
-10. [Russia](https://x.com/search?q=Russia)
-11. [Communist](https://x.com/search?q=Communist)
-12. [Good Wednesday](https://x.com/search?q=Good%20Wednesday)
-13. [#PopTartsBowl](https://x.com/search?q=%23PopTartsBowl)
-14. [Wizards](https://x.com/search?q=Wizards)
-15. [Venezuela](https://x.com/search?q=Venezuela)
-16. [Steph](https://x.com/search?q=Steph)
-17. [Happy New Year](https://x.com/search?q=Happy%20New%20Year)
-18. [Florida](https://x.com/search?q=Florida)
-19. [Anthony Davis](https://x.com/search?q=Anthony%20Davis)
-20. [Giants](https://x.com/search?q=Giants)
-21. [Minchey](https://x.com/search?q=Minchey)
-22. [Cooper Flagg](https://x.com/search?q=Cooper%20Flagg)
-23. [Canada](https://x.com/search?q=Canada)
-24. [The UN](https://x.com/search?q=The%20UN)
-25. [Taiwan](https://x.com/search?q=Taiwan)
+1. [Penn State](https://x.com/search?q=Penn%20State)
+2. [Kucherov](https://x.com/search?q=Kucherov)
+3. [Matt Campbell](https://x.com/search?q=Matt%20Campbell)
+4. [Kentucky](https://x.com/search?q=Kentucky)
+5. [Liverpool](https://x.com/search?q=Liverpool)
+6. [Happy New Year](https://x.com/search?q=Happy%20New%20Year)
+7. [Wirtz](https://x.com/search?q=Wirtz)
+8. [Manske](https://x.com/search?q=Manske)
+9. [Oregon State](https://x.com/search?q=Oregon%20State)
+10. [Rocco Becht](https://x.com/search?q=Rocco%20Becht)
+11. [Auburn](https://x.com/search?q=Auburn)
+12. [Legree](https://x.com/search?q=Legree)
+13. [Caicedo](https://x.com/search?q=Caicedo)
+14. [Louisville](https://x.com/search?q=Louisville)
+15. [Rashford](https://x.com/search?q=Rashford)
+16. [Villa](https://x.com/search?q=Villa)
+17. [Pope](https://x.com/search?q=Pope)
+18. [Mings](https://x.com/search?q=Mings)
+19. [Isak](https://x.com/search?q=Isak)
+20. [Trey Nyoni](https://x.com/search?q=Trey%20Nyoni)
+21. [Maximo Adams](https://x.com/search?q=Maximo%20Adams)
+22. [Chiesa](https://x.com/search?q=Chiesa)
+23. [Utah](https://x.com/search?q=Utah)
+24. [Morgan Rogers](https://x.com/search?q=Morgan%20Rogers)
+25. [#MusicCityBowl](https://x.com/search?q=%23MusicCityBowl)
 
 ## X trends: Worldwide
 
-1. [#日本レコード大賞](https://x.com/search?q=%23%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E)
-2. [EBiDAN](https://x.com/search?q=EBiDAN)
-3. [#レコ大](https://x.com/search?q=%23%E3%83%AC%E3%82%B3%E5%A4%A7)
-4. [#レコ大](https://x.com/search?q=%23%E3%83%AC%E3%82%B3%E5%A4%A7)
-5. [#みんなに感謝の好きすぎて滅](https://x.com/search?q=%23%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AB%E6%84%9F%E8%AC%9D%E3%81%AE%E5%A5%BD%E3%81%8D%E3%81%99%E3%81%8E%E3%81%A6%E6%BB%85)
-6. [最優秀新人賞](https://x.com/search?q=%E6%9C%80%E5%84%AA%E7%A7%80%E6%96%B0%E4%BA%BA%E8%B3%9E)
-7. [安住さん](https://x.com/search?q=%E5%AE%89%E4%BD%8F%E3%81%95%E3%82%93)
-8. [#さあリエネルの授賞式はじまるよ](https://x.com/search?q=%23%E3%81%95%E3%81%82%E3%83%AA%E3%82%A8%E3%83%8D%E3%83%AB%E3%81%AE%E6%8E%88%E8%B3%9E%E5%BC%8F%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8B%E3%82%88)
-9. [Yes!東京](https://x.com/search?q=Yes%21%E6%9D%B1%E4%BA%AC)
-10. [TFO COUNTDOWN ICONSIAM](https://x.com/search?q=TFO%20COUNTDOWN%20ICONSIAM)
-11. [ガチ夢中](https://x.com/search?q=%E3%82%AC%E3%83%81%E5%A4%A2%E4%B8%AD)
-12. [Lienel](https://x.com/search?q=Lienel)
-13. [Juice](https://x.com/search?q=Juice)
-14. [生バンド](https://x.com/search?q=%E7%94%9F%E3%83%90%E3%83%B3%E3%83%89)
-15. [LOVEマシーン](https://x.com/search?q=LOVE%E3%83%9E%E3%82%B7%E3%83%BC%E3%83%B3)
-16. [エビダン](https://x.com/search?q=%E3%82%A8%E3%83%93%E3%83%80%E3%83%B3)
-17. [安住アナ](https://x.com/search?q=%E5%AE%89%E4%BD%8F%E3%82%A2%E3%83%8A)
-18. [谷本さん](https://x.com/search?q=%E8%B0%B7%E6%9C%AC%E3%81%95%E3%82%93)
-19. [lulu](https://x.com/search?q=lulu)
-20. [うどん自販機](https://x.com/search?q=%E3%81%86%E3%81%A9%E3%82%93%E8%87%AA%E8%B2%A9%E6%A9%9F)
-21. [ハロー!プロジェクト](https://x.com/search?q=%E3%83%8F%E3%83%AD%E3%83%BC%21%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
-22. [HANA](https://x.com/search?q=HANA)
-23. [GET WELL SOON JEO](https://x.com/search?q=GET%20WELL%20SOON%20JEO)
-24. [ミ・アモーレ](https://x.com/search?q=%E3%83%9F%E3%83%BB%E3%82%A2%E3%83%A2%E3%83%BC%E3%83%AC)
-25. [モー娘。](https://x.com/search?q=%E3%83%A2%E3%83%BC%E5%A8%98%E3%80%82)
+1. [Liverpool](https://x.com/search?q=Liverpool)
+2. [Wirtz](https://x.com/search?q=Wirtz)
+3. [Mings](https://x.com/search?q=Mings)
+4. [Isak](https://x.com/search?q=Isak)
+5. [Rashford](https://x.com/search?q=Rashford)
+6. [Caicedo](https://x.com/search?q=Caicedo)
+7. [Villa](https://x.com/search?q=Villa)
+8. [Chiesa](https://x.com/search?q=Chiesa)
+9. [Rogers](https://x.com/search?q=Rogers)
+10. [Trey Nyoni](https://x.com/search?q=Trey%20Nyoni)
+11. [#大晦日](https://x.com/search?q=%23%E5%A4%A7%E6%99%A6%E6%97%A5)
+12. [#AVLLIV](https://x.com/search?q=%23AVLLIV)
+13. [Kucherov](https://x.com/search?q=Kucherov)
+14. [最後の日](https://x.com/search?q=%E6%9C%80%E5%BE%8C%E3%81%AE%E6%97%A5)
+15. [Happy New Year](https://x.com/search?q=Happy%20New%20Year)
+16. [Sunderland](https://x.com/search?q=Sunderland)
+17. [Ipswich](https://x.com/search?q=Ipswich)
+18. [STC Bank](https://x.com/search?q=STC%20Bank)
+19. [キエーザ](https://x.com/search?q=%E3%82%AD%E3%82%A8%E3%83%BC%E3%82%B6)
+20. [Koumas](https://x.com/search?q=Koumas)
+21. [Joao Pedro](https://x.com/search?q=Joao%20Pedro)
+22. [ليفربول](https://x.com/search?q=%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84)
+23. [Fulham](https://x.com/search?q=Fulham)
+24. [Barcola](https://x.com/search?q=Barcola)
+25. [#IPSCHE](https://x.com/search?q=%23IPSCHE)
 
 ## X trends: MX
 
 1. [Cuba](https://x.com/search?q=Cuba)
-2. [México](https://x.com/search?q=M%C3%A9xico)
-3. [Trump](https://x.com/search?q=Trump)
-4. [Hobi](https://x.com/search?q=Hobi)
-5. [#HappyBirthdayTaehyung](https://x.com/search?q=%23HappyBirthdayTaehyung)
-6. [Julián Quiñones](https://x.com/search?q=Juli%C3%A1n%20Qui%C3%B1ones)
-7. [Unicornio Negro](https://x.com/search?q=Unicornio%20Negro)
-8. [#HAPPYVDAY](https://x.com/search?q=%23HAPPYVDAY)
-9. [La Habana](https://x.com/search?q=La%20Habana)
-10. [EEUU](https://x.com/search?q=EEUU)
-11. [#veratwt](https://x.com/search?q=%23veratwt)
+2. [Trump](https://x.com/search?q=Trump)
+3. [Año Nuevo](https://x.com/search?q=A%C3%B1o%20Nuevo)
+4. [Américas](https://x.com/search?q=Am%C3%A9ricas)
+5. [Servicio Universal de Salud](https://x.com/search?q=Servicio%20Universal%20de%20Salud)
+6. [Escudo](https://x.com/search?q=Escudo)
+7. [Yuya](https://x.com/search?q=Yuya)
+8. [Diógenes Vinicius](https://x.com/search?q=Di%C3%B3genes%20Vinicius)
+9. [Gilbertona](https://x.com/search?q=Gilbertona)
+10. [Noroña](https://x.com/search?q=Noro%C3%B1a)
+11. [Búzios](https://x.com/search?q=B%C3%BAzios)
 12. [#exodisband](https://x.com/search?q=%23exodisband)
-13. [Catemaco](https://x.com/search?q=Catemaco)
-14. [Consejo de Seguridad](https://x.com/search?q=Consejo%20de%20Seguridad)
+13. [#ComitésVecinalesDGO](https://x.com/search?q=%23Comit%C3%A9sVecinalesDGO)
+14. [Exterior](https://x.com/search?q=Exterior)
 15. [baekhyun](https://x.com/search?q=baekhyun)
-16. [pablo lyle](https://x.com/search?q=pablo%20lyle)
-17. [#HappyBirthdayV](https://x.com/search?q=%23HappyBirthdayV)
-18. [Año Nuevo](https://x.com/search?q=A%C3%B1o%20Nuevo)
-19. [Noroña](https://x.com/search?q=Noro%C3%B1a)
-20. [Ana Gabriela](https://x.com/search?q=Ana%20Gabriela)
-21. [Castro](https://x.com/search?q=Castro)
-22. [Ámsterdam](https://x.com/search?q=%C3%81msterdam)
-23. [Sinaloa](https://x.com/search?q=Sinaloa)
-24. [Canel](https://x.com/search?q=Canel)
-25. [Xiumin](https://x.com/search?q=Xiumin)
+16. [Instituto de Mexicanas](https://x.com/search?q=Instituto%20de%20Mexicanas)
+17. [Sinaloa](https://x.com/search?q=Sinaloa)
+18. [Mazatlán](https://x.com/search?q=Mazatl%C3%A1n)
+19. [Chiesa](https://x.com/search?q=Chiesa)
+20. [Unicornio Negro](https://x.com/search?q=Unicornio%20Negro)
+21. [#StayWithSeungmin](https://x.com/search?q=%23StayWithSeungmin)
+22. [La Pochota](https://x.com/search?q=La%20Pochota)
+23. [Ámsterdam](https://x.com/search?q=%C3%81msterdam)
+24. [EEUU](https://x.com/search?q=EEUU)
+25. [#FelizMiércoles](https://x.com/search?q=%23FelizMi%C3%A9rcoles)
 
 ## X trends: GB
 
-1. [Cuba](https://x.com/search?q=Cuba)
-2. [Trump](https://x.com/search?q=Trump)
-3. [America](https://x.com/search?q=America)
-4. [Trainline](https://x.com/search?q=Trainline)
-5. [The US](https://x.com/search?q=The%20US)
-6. [Communist](https://x.com/search?q=Communist)
-7. [Iran](https://x.com/search?q=Iran)
-8. [Porro](https://x.com/search?q=Porro)
-9. [Draymond](https://x.com/search?q=Draymond)
-10. [Rob Cross](https://x.com/search?q=Rob%20Cross)
-11. [Soots](https://x.com/search?q=Soots)
-12. [Havana](https://x.com/search?q=Havana)
-13. [Castro](https://x.com/search?q=Castro)
-14. [David Marshall](https://x.com/search?q=David%20Marshall)
-15. [#EVEMCI](https://x.com/search?q=%23EVEMCI)
-16. [Alcaraz](https://x.com/search?q=Alcaraz)
-17. [Russia](https://x.com/search?q=Russia)
-18. [Leeds](https://x.com/search?q=Leeds)
-19. [Brighton](https://x.com/search?q=Brighton)
-20. [Epstein](https://x.com/search?q=Epstein)
-21. [PTSD](https://x.com/search?q=PTSD)
-22. [#LUFC](https://x.com/search?q=%23LUFC)
-23. [Preston](https://x.com/search?q=Preston)
-24. [Littler](https://x.com/search?q=Littler)
-25. [Happy New Year](https://x.com/search?q=Happy%20New%20Year)
+1. [Mings](https://x.com/search?q=Mings)
+2. [Wirtz](https://x.com/search?q=Wirtz)
+3. [Villa](https://x.com/search?q=Villa)
+4. [Isak](https://x.com/search?q=Isak)
+5. [Nyoni](https://x.com/search?q=Nyoni)
+6. [#AVFC](https://x.com/search?q=%23AVFC)
+7. [Chiesa](https://x.com/search?q=Chiesa)
+8. [#NUFC](https://x.com/search?q=%23NUFC)
+9. [#AVLLIV](https://x.com/search?q=%23AVLLIV)
+10. [Dan Burn](https://x.com/search?q=Dan%20Burn)
+11. [Rashford](https://x.com/search?q=Rashford)
+12. [Koumas](https://x.com/search?q=Koumas)
+13. [Rogers](https://x.com/search?q=Rogers)
+14. [#itfc](https://x.com/search?q=%23itfc)
+15. [#nffc](https://x.com/search?q=%23nffc)
+16. [Macca](https://x.com/search?q=Macca)
+17. [Tsimikas](https://x.com/search?q=Tsimikas)
+18. [Caicedo](https://x.com/search?q=Caicedo)
+19. [Mac Allister](https://x.com/search?q=Mac%20Allister)
+20. [Ipswich](https://x.com/search?q=Ipswich)
+21. [Sunderland](https://x.com/search?q=Sunderland)
+22. [Frimpong](https://x.com/search?q=Frimpong)
+23. [Odegaard](https://x.com/search?q=Odegaard)
+24. [Leoni](https://x.com/search?q=Leoni)
+25. [Iraola](https://x.com/search?q=Iraola)
 
 ## X news stories
 
-- [Hegseth Outlines Greater North America Security Perimeter](https://x.com/i/trending/2137616371940790597): In a speech at a Florida conference, Defense Secretary Pete Hegseth mapped out a vast U.S. security zone stretching from Greenland to the Panama Canal, calling it Greater North America.
+- [Latin Americans Challenge U.S. Claims of Uniquely Deadly Policing](https://x.com/i/trending/2138294187267117409): A Brazilian user shared stark photos of armored officers charging crowds in tight streets, pushing back against talk of 'soft police' in the U.S.
 - [Texans Celebrate 181st Statehood Anniversary on December 29](https://x.com/i/trending/2137902235308667275): On December 29, 1845, President James K. Polk signed the papers that welcomed the Republic of Texas into the Union as the 28th state. Nearly two centuries later, people across Texas shared that proud history online.
-- [Online Debates Challenge Views on Citizenship for Undocumented Immigrants](https://x.com/i/trending/2137305985576223062): A simple desert sign near the border wall poses a tough question: Should someone who crossed illegally but lives crime-free earn U.S. citizenship?
-- [Elon Musk Tells Hasan Piker to Leave US After Old Rant Resurfaces](https://x.com/i/trending/2137634767801930131): A two-year-old clip of Hasan Piker venting fury at America's internet woes and foreign policy exploded back online, prompting Elon Musk's blunt two-word reply: 'Then he should gtfo.'
-- [Roger Waters Praises Cuba Over U.S. Amid Strikes](https://x.com/i/trending/2137360376551645458): In a Christmas video, Pink Floyd's Roger Waters claimed Cuba outperforms the U.S. in education and health, just as Trump ordered strikes on the island.
+- [Young Men Visit Bars Far Less Than Decades Ago](https://x.com/i/trending/2138077391084032198): Remember when bars buzzed with young guys unwinding together? New data reveals that scene has faded sharply since the 1980s.
+- [Marking 104th Anniversary of Soviet Union's Founding](https://x.com/i/trending/2138268799883522052): On December 30, 1922, four republics united in Moscow to form the USSR, a move still sparking shared images and sharp debates today.
+- [14-Year-Old Syrian Girl Killed in Honor Killing After Rescue](https://x.com/i/trending/2138385716694430085): Nada Atiya, just 14, was rescued from kidnappers and returned home with her family's safety pledge—only to be shot seven times by a relative weeks later over virginity doubts.
+- [Debate Heats Up Over U.S. vs. Cuba Social and Economic Charts](https://x.com/i/trending/2138306489299443839): Infographics comparing U.S. and Cuban stats have people passionately weighing literacy rates and doctor numbers against wages and GDP gaps.
+- [Academia's Interconnected Crises Defy Simple Fixes](https://x.com/i/trending/2138390203203195152): Temple University geographer Jacob Shell mapped out how falling enrollments, partisan divides, AI disruptions, and administrative bloat trap American universities in a tangled bind, much like the Austro-Hungarian Empire's rigid complexities
+- [Debate Erupts Over Americans Pretending to Be Canadian Abroad](https://x.com/i/trending/2138394634590015758): A Canadian's claim that Americans fake Canadian identities to dodge backlash abroad sparked sharp pushback from U.S. travelers sharing their own stories.
+- [Malliotakis Warns Against Adopting Cuba's Policies in U.S.](https://x.com/i/trending/2138390205656883566): Rep. Nicole Malliotakis, whose mother fled Cuba's dictatorship in 1959, shared her firsthand knowledge of the island's struggles during a time of rising U.S. tensions.
+- [U.S. Strikes on Cuba Spark International Law Debate](https://x.com/i/trending/2138381156056015280): U.S. military strikes hit Cuban facilities in Havana last month, prompting sharp divides over whether international law truly binds nations or just serves as diplomatic rhetoric.
+- [2022 Arkansas Police Video Resurfaces with Divided Reactions](https://x.com/i/trending/2138353029246263513): A bystander clip shows three officers kneeling on and striking a man pinned to the pavement outside a Mulberry gas station. Shared widely again, it has people debating the full story behind the struggle.
 - [Starfire's Dramatic Song Fuels Versatile Meme Template](https://x.com/i/trending/2138112555751018746): Starfire stands in a swirling blue vortex, eyes glowing green, dramatically singing about an island's mysterious side with eerie 'woo woo doo' sounds. Fans have turned this 2016 Teen Titans Go! clip into a go-to template for poking fun at o
 - [White House Unveils National Space Security Strategy](https://x.com/i/trending/2137988538792558716): The White House just laid out a bold plan to safeguard U.S. interests from Earth orbit to the Moon and beyond, leaning hard on private companies to make it happen.
+- [False Claims Link Bill Gates to January 2 U.S. Outbreak Warning](https://x.com/i/trending/2138348649902162206): Posts circulating online claim Bill Gates warned of a deadly disease hitting the U.S. on January 2, urging vaccines and preparations. Many carry labels like 'fictional scenario,' sparking a mix of panic and pushback.
+- [Cultissime's Quiz 694 Draws Scores and Smiles in Replies](https://x.com/i/trending/2138334798615847210): A simple 'Oui ☺️' or 'Non' captures the fun as people share their quiz results with grins and groans.
+- [16 States Raising Minimum Wages January 1, 2027](https://x.com/i/trending/2138325018526523394): Millions of workers in 16 states will see paychecks grow starting January 1, 2027, while the federal minimum wage lingers at $7.25 since 2009.
 - [Connecticut and Rhode Island Trade Playful State Pride Jabs](https://x.com/i/trending/2138006756554850645): A Rhode Island poster called out Connecticut folks for driving over just to relax on their beaches, sparking a wave of cheeky comebacks from both sides.
-- [Liguria Pizza's Cheesesteak Earns High Marks from Philly Club](https://x.com/i/trending/2137978699320320034): A cheesesteak club bit into Liguria Pizza's hefty offering in Fishtown, praising its flavorful meat and plentiful onions while noting the meat-spilling challenge.
-- [Stephen Miller's Communist Warnings Resurface Ahead of New Congress](https://x.com/i/trending/2137580619601203238): As the 120th Congress prepares to convene on January 3, 2027, old comments from Trump's chief of staff Stephen Miller about 'communists' in the Democratic Party have reignited online tensions.
-- [WWII History Fuels Debate Over French Criticism of U.S. Strikes on Cuba](https://x.com/i/trending/2137954141582635064): When French President Macron called out U.S. airstrikes on Cuba as illegal, Trump fired back about France's own problems—and online arguments quickly turned to who saved whom in World War II.
-- [Pink-Haired Cartoon Powers 'How I Describe' Memes](https://x.com/i/trending/2138097355731984631): A fierce cartoon character with pink hair and glowing green eyes stares intensely from a swirling vortex, perfectly capturing those over-the-top explanations we all give.
-- [Call to Expel U.S. from NATO Draws American Support Online](https://x.com/i/trending/2137983913079472231): A bold post demanding the U.S. be kicked out of NATO triggered a flood of replies from Americans saying they'd gladly go. Many highlighted their country's massive funding role in the alliance.
-- [Satirical Penguin Classics Meme Mocks 'Pedoponnesian Wars'](https://x.com/i/trending/2137932093141258549): A fake Penguin Classics cover swaps ancient Greek history for a biting pun on recent U.S. strikes and Epstein files, with Trump as the robed leader amid chariots and warriors.
-- [Young Unmarried Men Ditch Bars: 60% Drop Since 1970s](https://x.com/i/trending/2138219049247007151): Young unmarried men used to head to bars regularly for casual chats and drinks. Now, that habit has faded sharply, leaving many wondering about our indoor shift.
-- [Bewildered Man's Video Captures Lock-In Fatigue](https://x.com/i/trending/2137882262255386739): A man in a brown cap stares through blue reflective glasses, looking utterly confused with 'what is going on??' flashing on screen. His raw expression hits home for so many feeling the grind.
-- [U.S. Strikes on Cuba Spark Doubts Over International Law](https://x.com/i/trending/2137744306224210263): On December 28, 2026, U.S. forces hit Cuban military sites in Havana, citing threats from drones and missiles. The move quickly fueled online mockery of international law as powerless against big players.
-- [DOJ Orders Social Media Platforms to Reveal Critics of Trump Immigration Policies](https://x.com/i/trending/2137940967672217681): A federal judge's ruling lets the Justice Department peek behind anonymous online posts criticizing ICE operations, leaving users who spoke out feeling exposed.
-- [11-Year-Old U.S.-Born Boy Enthroned as Mongolia's Top Buddhist Leader](https://x.com/i/trending/2137775770927763578): An 11-year-old boy born in the U.S. sat on a golden throne in ornate robes, officially becoming Mongolia's highest Buddhist spiritual leader amid cheers from devotees.
-- [Viral Clip Champions Single Life for Men Tired of Relationship Demands](https://x.com/i/trending/2138011342678204804): A muscular guy looks straight into the camera and lists the endless calls, dates, meals, and money expected from men in relationships. He wraps up by praising the deep peace of staying single.
+- [Over 3 Million Illegal Immigrants Depart U.S. in 2026 via Deportations and Self-Exits](https://x.com/i/trending/2138206135999963569): As 2026 draws to a close, the White House highlighted a major milestone: more than 3 million illegal immigrants have left through forced removals and voluntary departures encouraged by new policies.
+- [Online Debates Highlight Social Security Strains and Wealth Gaps](https://x.com/i/trending/2137936351643537751): Younger Americans feel locked out of homeownership while older generations hold most of the wealth, fueling urgent talks about Social Security's shaky future.
+- [Stephen Miller's Old Warning Fuels Debate on Democratic Congress Seating](https://x.com/i/trending/2137580619601203238): Stephen Miller's fiery Fox News clip from August resurfaced, leaving people wondering if his words about 'communists' in power hint at blocking newly elected Democrats from taking their seats.
 
 ## Rising international
 
-- **Fidel Castro** (heat 100.0; regions: GB, MX, US, es-wiki, pt-wiki) - 5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 3.2x vs prior 4-day avg; 147,983 views, 3.7x vs prior 4-day avg; X trend US #6, 307,790 posts; Top #9, 5 outlets in cluster
-- **China** (heat 94.0; regions: GB, MX) - 7 source(s): chess, defense, factcheck, googlenews, oddities, travel, x; trending in 2 regions (GB, MX); X trend MX #28, 334,087 posts; gnews_es #14, La Jornada
-- **Florida** (heat 94.0; regions: GB, MX, US) - 6 source(s): defense, factcheck, googlenews, oddities, travel, x; trending in 3 regions (GB, MX, US); X trend US #18, 161,919 posts; gnews_es #12, CNN en Español
-- **Marco Rubio** (heat 94.0; regions: US, es-wiki, pt-wiki) - 4 source(s): defense, factcheck, wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.1x vs prior 4-day avg; 76,402 views, 2.1x vs prior 4-day avg; X trend US #45, 229,047 posts
-- **Russia** (heat 94.0; regions: GB, US) - 4 source(s): defense, googlenews, travel, x; trending in 2 regions (GB, US); X trend US #10, 206,104 posts; World #6, 5 outlets in cluster
-- **Havana** (heat 94.0; regions: BR, GB, US) - 4 source(s): defense, googlenews, travel, x; trending in 3 regions (BR, GB, US); X trend US #9, 160,793 posts; gnews_pt #4, CNN Brasil
-- **America** (heat 91.8; regions: GB, MX) - 4 source(s): defense, googlenews, travel, x; trending in 2 regions (GB, MX); X trend GB #3, 639,555 posts; gnews_es #27, TV Azteca
-- **Brasil** (heat 86.7; regions: BR, pt-wiki) - 4 source(s): chess, factcheck, googlenews, wikipedia; Wikipedia views 1.0x vs prior 4-day avg; Wikipedia views 0.9x vs prior 4-day avg; wiki_pt #9, 3,677 views, 1.0x vs prior-days avg; gnews_pt #26, Gshow
-- **México** (heat 85.0; regions: MX) - 5 source(s): defense, factcheck, googlenews, travel, x; X trend MX #2, 320,953 posts; gnews_es #2, El Financiero
-- **Miguel Díaz-Canel** (heat 80.7; regions: MX, es-wiki, pt-wiki) - 3 source(s): googlenews, wikipedia, x; Wikipedia views 2.0x vs prior 4-day avg; Wikipedia views 1.8x vs prior 4-day avg; 89,447 views, 2.0x vs prior 4-day avg; X trend MX #24, 51,728 posts; gnews_es #11, El Financiero
-- **Venezuela** (heat 80.7; regions: GB, MX, US) - 3 source(s): factcheck, googlenews, x; trending in 3 regions (GB, MX, US); X trend US #15, 243,398 posts; Top #4, 5 outlets in cluster
-- **Jeffrey Epstein** (heat 77.0; regions: GB, MX, pt-wiki) - 3 source(s): factcheck, wikipedia, x; Wikipedia views 2.5x vs prior 4-day avg; trending in 3 regions (GB, MX, pt-wiki); wiki_pt #17, 2,558 views, 2.5x vs prior-days avg; X trend MX #48, 346,547 posts
+- **China** (heat 94.0; regions: BR, MX) - 7 source(s): chess, defense, factcheck, googlenews, oddities, travel, x; trending in 2 regions (BR, MX); X trend MX #50, 295,938 posts; gnews_es #14, La Jornada
+- **Brasil** (heat 94.0; regions: BR, MX, pt-wiki) - 5 source(s): chess, factcheck, googlenews, wikipedia, x; Wikipedia views 1.0x vs prior 4-day avg; Wikipedia views 0.9x vs prior 4-day avg; wiki_pt #9, 3,677 views, 1.0x vs prior-days avg; X trend MX #39; gnews_pt #9, G1
+- **Río de Janeiro** (heat 85.5; regions: BR, MX) - 3 source(s): googlenews, travel, x; trending in 2 regions (BR, MX); X trend MX #37, 41,797 posts; gnews_pt #2, ESPN Brasil
+- **Ipswich** (heat 80.7; regions: BR, GB, MX, US, Worldwide) - 3 source(s): googlenews, googletrends, x; trending in 5 regions (BR, GB, MX, US, Worldwide); MX: 5000+ searches; X trend US #45, 35,543 posts; gnews_pt #27, ge
+- **Ataques de Estados Unidos contra Cuba de 2026** (heat 79.7; regions: MX, es-wiki, pt-wiki) - 3 source(s): googlenews, googletrends, wikipedia; Wikipedia views 0.5x vs prior 4-day avg; Wikipedia views 3.4x vs prior 4-day avg; wiki_es #21, 6,067 views, 0.5x vs prior-days avg; MX: 500+ searches; gnews_es #1, DW.com
+- **Venezuela** (heat 76.2; regions: MX) - 3 source(s): factcheck, googlenews, x; X trend MX #46, 199,355 posts; Nation #12, 5 outlets in cluster
+- **Clint Eastwood** (heat 76.0; regions: MX, es-wiki, pt-wiki) - 3 source(s): factcheck, googlenews, wikipedia; Wikipedia views 0.7x vs prior 4-day avg; Wikipedia views 0.4x vs prior 4-day avg; 164,781 views, 0.7x vs prior 4-day avg; gnews_es #24, Sin Embargo
+- **Kentucky** (heat 69.4; regions: MX, US, Worldwide) - 3 source(s): googlenews, googletrends, x; trending in 3 regions (MX, US, Worldwide); MX: 100+ searches; X trend US #4, 19,996 posts; Sports #9, 5 outlets in cluster
+- **Cuba** (heat 58.7; regions: MX) - 2 source(s): wikipedia, x; Wikipedia views 1.9x vs prior 4-day avg; 177,047 views, 1.9x vs prior 4-day avg; X trend MX #1, 2,582,482 posts
+- **Harry Potter (TV series)** (heat 58.6; regions: MX, es-wiki, pt-wiki) - 2 source(s): googlenews, wikipedia; Wikipedia views 0.5x vs prior 4-day avg; Wikipedia views 0.5x vs prior 4-day avg; 205,443 views, 0.5x vs prior 4-day avg; gnews_es #26, CNN en Español
+- **Dólar** (heat 57.2; regions: BR, MX) - 2 source(s): googlenews, googletrends; trending in 2 regions (BR, MX); MX: 1000+ searches; gnews_pt #17, G1
+- **EEUU** (heat 53.2; regions: MX) - 2 source(s): factcheck, x; X trend MX #24, 114,969 posts
 
 ## Cross-source top 5 (by heat)
 
-1. **Fidel Castro** (heat 100.0, 5 sources) - 5 source(s): defense, factcheck, googlenews, wikipedia, x; Wikipedia views 3.7x vs prior 4-day avg; Wikipedia views 3.2x vs prior 4-day avg; 147,983 views, 3.7x vs prior 4-day avg; X trend US #6, 307,790 posts; Top #9, 5 outlets in cluster
-   - [x](https://x.com/search?q=Castro) · [x](https://x.com/search?q=Castro) · [x](https://x.com/search?q=Castro) · [factcheck](https://news.google.com/rss/articles/CBMiVkFVX3lxTE53QjBwQkwweWRXNV9VY2tQcmNLU1gxSnJjWnhaOHpNczN1UnllNExtNTVIS0szM0NndkhTcU1Fd3hpSmdQMFNZN2xKVngwRGpEVHZ1cWRR?oc=5)
-2. **Social Media** (heat 94.1, 5 sources) - 5 source(s): defense, factcheck, googlenews, hackernews, x; X news story (Politics); Top #10, 5 outlets in cluster; 181 pts, 58 comments, 2h old
-   - [hackernews](https://news.ycombinator.com/item?id=51123718) · [factcheck](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYVR3N3BBRVAzNFdLLVM2M0x1ZnBmbHVGUUpsQmdBcDgzLV9uUTBUUF9YQ3lXOGtaUmRwb25WQUlpOGdnUnlmQlRTSGlEdjZWTjR3UWJ2V29Ebkx2SFd6d0pEWUlwMU55a0E3UWhmYU04YTBuTUxNWERmREtsaklrOTdnd1dlcnRUZkJRODh2Q0JPU0xGZkI2a1dDVFRxMmlqM0RpM2lZNDR0SWhXY1E?oc=5) · [factcheck](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mMURnWDEwQXJJYU9JQTZVeG4xMFozV1FMekx0TXhFLTl6WkdaeFU4OG1XNWNpcjhpUU5TOTJVTFBlTE1WN09yNHpUR3MyT1hHZjJVaGg1VTU?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2pGa3RDejc4SzMzTTJoNGFyOTd1Y2t5c3J2dnZvRndSUnJqb3VwYnZLZzIyQ01Jc3ZnS1BwSDBnUHR4RF80UDdBM2JKc0pmTjlNaDdzbDFjeG15YjNBVDJkN3FseFdUUkpvTmJyemhJTDJ2SW5YWTNDVDJ3a2xfY0xhNmpJYmNYaHdQWk5lWUpfX1dfMTh2QVRmUmJGVDhZbzVmeDlB0gGrAUFVX3lxTE1oRlVfNHVORnVmWjBsTnYyWFZyOUdIVXg4TG1zTXJHMUFwTGVDQVdMR3g4QmYySElyaGh6aDBGRjF5UVdqbHg5WG9ldFotZVVYY0VoeHJCQlBYbjNvcG9DcWtnUklDUndkZ1RCRTlDWTFCMmFkNEd0cHRUNlZBV3JCZUh0aWVoZHlxNlplQ0dJSmRHSXVoWnV5aVlvVWFLbE5GMXpldi1WMXZrbw?oc=5)
-3. **China** (heat 94.0, 7 sources) - 7 source(s): chess, defense, factcheck, googlenews, oddities, travel, x; trending in 2 regions (GB, MX); X trend MX #28, 334,087 posts; gnews_es #14, La Jornada
-   - [x](https://x.com/search?q=China) · [x](https://x.com/search?q=China) · [travel](https://en.wikivoyage.org/wiki/China) · [googlenews](https://news.google.com/rss/articles/CBMirwFBVV95cUxQNU9PdmUtR3FlNFIzendZb1dmd0Z2OFhzWFR3Z1pKSllzSmhHTm9DeWRmRWxjejFZWUVuQUhaMmRkdnlyZHBkU2NGSHg2em9rZVZZdmM2dzE0R2liWEFnZjVzMWctVmpQZHJnRktHOEx3eVpQd2RFNDdzdzd6N2RBcEpSelBkV3c5dk9lX09PSXZFOFdHU09GdnY5dF9rcXNkSXhSNGg0cDVmUG0tU0lj?oc=5)
-4. **Florida** (heat 94.0, 6 sources) - 6 source(s): defense, factcheck, googlenews, oddities, travel, x; trending in 3 regions (GB, MX, US); X trend US #18, 161,919 posts; gnews_es #12, CNN en Español
-   - [googlenews](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkNuRnFzOTRLWVpRakVaa0tQRGdXNzRhaDRZekN2Mkg0STUyY2Q2cHVzRFdvZmJGTkJGRTZKaEU3MzV0b1VpYk03Zl9DVEJfQWJ5MXFLZGNTOVJ6U1R1UVNTZVhWVzZFdGVBRDBUckRUUXV3MDdfOFVMTENtQ1hjM0JWSjIxWnFId0RFa3JIdTlBUmx1bmRNUQ?oc=5) · [x](https://x.com/search?q=Florida) · [x](https://x.com/search?q=Florida) · [defense](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTlpZM3dTZDVvdWg1VXRncDVpdUN1dHhMVmg1bFNCNkh2M3lURmxUbGFudEV3dVR5WGdxdVRSM0MzbzFDUUxtVlRmWFNBbS1KYnFmcEU4VHNNVW1raGdlRVhtRWZVNkhxNXhNSHBHdXZORVo1WDMzWS04YXU2Y00tTF9rQ20tRmlOdmVhZURQRjBTbU5fYVpKWHlFaGNUMktPa09BSDFUbFhjakFfa3Vsa1dVWVpqdklJMGZWWU0xRlc1Rlc2VWRlX2JmWk5URnB0N2N5aENIV3ROWmRGdjlkUV8xaEZUdmc?oc=5)
-5. **Marco Rubio** (heat 94.0, 4 sources) - 4 source(s): defense, factcheck, wikipedia, x; Wikipedia views 2.1x vs prior 4-day avg; Wikipedia views 2.1x vs prior 4-day avg; 76,402 views, 2.1x vs prior 4-day avg; X trend US #45, 229,047 posts
-   - [factcheck](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX0E2a2hlMnc3RS1iU0FIc2d3a3FUZzktck5fQjctaWYwNWZ0dExhUWJsVjdiMXYwd1FDRzVvNHV4NURfYWNmc3o0YTVXM3gxY2dOd0JORGJHMXlkSXRKT2Z1NXUxSXdBSFplVktxZ3ZzeFZSQWRQYjVIeXFsaC1DSXdTTXVfbDFiS3FGOEEydVZLVUF0NHM5dzdlTDlZcktTaFBuRDFqN3dHSDlUTUh3elprNEhTX1YxZF90X0syekNHSWNMVFMyMG9aTWdMTklrSExJVXIyd01aRElCOEE?oc=5) · [x](https://x.com/search?q=Rubio) · [wikipedia](https://en.wikipedia.org/wiki/Marco_Rubio) · [factcheck](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hY09SaG55TTQ2dWlWZlp4bUJsWnZscDUzVXM1c1FKaUZlTlROZXJ0Zm50a1l1X2pLYmo3cjlDTDRqR3NMdHJNbTl5bHdha0hRMXo4Ymd3?oc=5)
+1. **China** (heat 94.0, 7 sources) - 7 source(s): chess, defense, factcheck, googlenews, oddities, travel, x; trending in 2 regions (BR, MX); X trend MX #50, 295,938 posts; gnews_es #14, La Jornada
+   - [x](https://x.com/search?q=China) · [travel](https://en.wikivoyage.org/wiki/China) · [googlenews](https://news.google.com/rss/articles/CBMirwFBVV95cUxQNU9PdmUtR3FlNFIzendZb1dmd0Z2OFhzWFR3Z1pKSllzSmhHTm9DeWRmRWxjejFZWUVuQUhaMmRkdnlyZHBkU2NGSHg2em9rZVZZdmM2dzE0R2liWEFnZjVzMWctVmpQZHJnRktHOEx3eVpQd2RFNDdzdzd6N2RBcEpSelBkV3c5dk9lX09PSXZFOFdHU09GdnY5dF9rcXNkSXhSNGg0cDVmUG0tU0lj?oc=5) · [chess](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTjlsZ3h5S2w1QnJhR1pCemJGTlNaZTNnZW9SV0cwY1JrREpCOVBGenE4TTdFMGZnSVFacVhwR2ktZTY0aTdZS1loLWs4d3o1eGF4dWVpMVdaTGV6Q3ZkVThtREc3T3NqRUl0ZEhabjU5Mi05TjN5eFRzZFRrcnNqRmM2UzljaGs?oc=5)
+2. **Brasil** (heat 94.0, 5 sources) - 5 source(s): chess, factcheck, googlenews, wikipedia, x; Wikipedia views 1.0x vs prior 4-day avg; Wikipedia views 0.9x vs prior 4-day avg; wiki_pt #9, 3,677 views, 1.0x vs prior-days avg; X trend MX #39; gnews_pt #9, G1
+   - [googlenews](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcGFRZXdzU2ZrME9FVUJkeGJTYi1mbnhoS2tMOTM1ZVNYZTk2UWFacXNCdElfalVyNC1OWWQtMkstSUtvcHhjTnlFR2k5YS1pOEx2eGVXcE5FaVRJcHFjcEZYVXpsamgyeXI1QnM4UkpoVF9Eck1lckJWeWVXck5hNW1NSGxCdTBxZ2JCYW5TWnJ1T1RUYVhNUEt0UjBfNDVsR0gwN2M5M2hDWEpISzd1MzhWdWRoOTBvTjQxN3k4ZVFXQWlqdlljVDdhS18wT2VTQ1HSAeABQVVfeXFMUGNQbDY1UDV5MGxLbnRPZFZUX2psMXpiYXFORkhBaTBPenNNeFE2MVJ1N0U2Slo0RldyakxaZUoydXdoVWZIN1k2NjVFTFdoRG12VTVqSndObkc1VDNHNG10b1FtQWk1RHpRRTM2Sm44TEZ3Vjl6WUhpdHhSVzZRVnJEWVlnYVZsN21wUm92N25Wc0x2d3p1b05saTQ0dkg4ZVpPRVQxWkJHSXRsek9nN1pITklpcEM3MVljdjBhOVkxR1pHUzNIcUpOU0k1UnN5bW9obGpYX3lTOWxsS2FUQ1o?oc=5) · [chess](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0xNeFpVcVRQalFPR0FicS0xdmRYWEJ0RUlJV3lpcy1Vb0xnQlBJNE5uSW9ZQm01amptbEIzeGhwWVJURWVjOUlQMEwzWnpnb0JoRVAtNnprcEUxN0t0LWh5S1EtRDBlNUc3QnZsU3R2aUozSE9FUFBpUTdlOUthMVVMaFM1SlQxV1hZQ053WGotQzV5V3pUNTQxMnRmUFY0dTRiVUFSSQ?oc=5) · [chess](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYURDV3g1VVJJcUlNb0tNTjZ0ZDBRdHdsRTBadE0zeXFDX1hxTkR5WjN2TFczY3pUZGdOTkVNSFNiY0VoZ2FqeVFrSEVhdlQ4UVo5VjhCbHExSmZZem9OZnFha2pDM0RfNVkwMUtVNDhaM3hYcGhqWHFPM09JZWFrZWttSXRTOUpHQmpxSnEtVXpFNzFNRTFOTFNRMmxibWNFZXk4Z250TWRkczN5?oc=5) · [factcheck](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkS3I1NzlVSzIzOXY5WFM3b3FkZVBNa3ZrWkJyZFRwSVp5SHQ0S0hwZmZOaXRRQy1oNVV3V1pTWXNORlpLNWtlQVVBTlRxejI1YnFHRTd3?oc=5)
+3. **Cuba Strikes** (heat 86.2, 4 sources) - 4 source(s): defense, factcheck, googlenews, travel; Nation #1, 5 outlets in cluster
+   - [defense](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYkstYk1KZDJ6dGR1VzVUenZiQ01HV0FIN0R4Y24tUGNGNEpXLTUxNkc4M3NwTk5tR1ZySno3Vy0zejZhZzhQeENxbTJqRkZpVWR5cnp0N0w1cS1xbVh0TVl5NXZya190cExNQUpjdXNhNG92cVMxS0JHR2wzcXAtOWZ4ME9aV0xUWk9mQnNHOGZIcG81eUdnY25n0gGcAUFVX3lxTE11WEYwTDRkdnd3QUVGUnZhQklXU3QtSVgyVnh1ZF9FaG1Ba3d5dTVCQkQ5TThxZFF6UUoycFFCOHlrVmZLU3h2TFpXOVp1ZTk2UHhDQzJHLTY4bzJyZS1Wd2xrYk4xcUp4a29YM2tBVkROc3VlM3ZxekpUSEkwajM1NWdLaWkxZUkwU3BzeHV4dWJsQllnUHpLNFZmRA?oc=5) · [googlenews](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVpwZV9vWEJYcjRBcEhCaW5FX19xd0RHckFRRXcxQl83NHFLdFRvZF8xNnc3NUJ6d1FmZkZsSDRtdENnOGlhMndvaTlmSVFHUk5kTlZkdUZ5Qi1kRWY1ZVZHR0dGTWdKbkhQNUJCcnFkdk9GRDZVX3AtazlYYmc1YkYzTmtCUHU5bm53dXRlMWc3b1NPa0EzREk0TWs3cnptU0lVMU9INE4yRFBaeThaVFhNc3FmR3Qw0gG-AUFVX3lxTE5henJLREVfRnBlbHpfZjV3azloOEd4R2dudE1HQ1h0Y2JJcGZaMUgyWXE5clNVSDJxWmN0QWQ2SXJGZEliWHRTTDNEeXF4bTRWRGdoMTJWRXU0SnE3T29QN2dPQndmd2l0VVRPM2RxZ1BfXzlzNC1jbWExUFNpaTZDVWFRa2hGT1ZWZ2duaXRKb0kzcmZIZDhhZlZhMTgzYUN0REpiMzZTNTFCdFVEMVJBNWlralBlcEV3bGMxOEE?oc=5) · [travel](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTFKb280ck5LbDZUbF9ZdmwtUDkyN0ExTllXLTJiMmZJNVFkYXlrVVZZc2RDd1JYZXVzLTJOZ2w1T1lBamZIb2ZIZV9mOHJjWW5EWlFpTjFDREx5ZW5pN2h5cVo1VWNSVHJTVHg2ell6c3RVelR6Ui0xNXE1Zy1QNlNCaVltRVVFUFlaSHYwSUplZFFuejQ4SWVEcVQ2c2s0ajVoSWVTQzBKQmRNZlZ2SURQeHIzXzlFa1F3TnR3?oc=5) · [factcheck](https://www.snopes.com/news/2026/12/29/trump-congress-approval-cuba-strikes/)
+4. **Río de Janeiro** (heat 85.5, 3 sources) - 3 source(s): googlenews, travel, x; trending in 2 regions (BR, MX); X trend MX #37, 41,797 posts; gnews_pt #2, ESPN Brasil
+   - [googlenews](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSUZWUGRGR1g5QWZTRUdoRFRYQXNVU0ptTGQ1MXpSTUZaNGRIcDBFTndIMms1OHplOVQ0Z1d4NlQ0RVVMcUVFMk9PYzZhZDJEeHJOZDAzR3BJM2NncXBzR283eDliNzRuV0hGMEtnZ1ZhMU5ZWnRGVmZ5c2RES2VTUTA5NjQ0QU5qQ0F2di1UdHpzc1hYZEFhYWhrMXVyRkRHOUJBMHVGMjEzNUc3aGFIWGctb0dRVm9WOHZINTMwcmw1WmJMMm9BV290TQ?oc=5) · [x](https://x.com/search?q=R%C3%ADo%20de%20Janeiro) · [travel](https://news.google.com/rss/articles/CBMikgFBVV95cUxPR01PZThXUEQ2cnpmWmUwQTlnQTdTWFpYRlA3V1NkdkxOQVJkbDY4UDU0bXVGc0h5VWxlZXRyOXlCMFk5cGN2d0JSbUNXUWNlY2JsaFVYQmx4SXZwTFNSRk5tQ1prR2xlNnAtS05JaUE4alRtSU5uSGlaaUd4cGRuYVhEUFE2aERka19CYVdoX3JyUdIBlwFBVV95cUxQVUhFNG54d3lSQWpqUmFfMkljUjJLSVdBWVM1V0N3WU9kcUY0LWE0dlRjTmdwLWhrN3J3MWhaNV9UZDEzMXV5V05XandTRnl2Q3lfSHdnWVRlRkFlaWpPQ0RHYVl5N3ZLWmxJelEzaTNMdDhkM1BhQjl6NUZ4Zm03NHR2UWdFdDVDSVdDZzdYbV9vZXgxR2Rn?oc=5) · [travel](https://news.google.com/rss/articles/CBMipAFBVV95cUxNY181cTBVb3Jka2FPQ0syUjFJWkZFci1pUm9RWGZ4WGtpeS1ORkxJc0sxMWFFZVliZVRybTR1TDJRd0huOHBBQ0NVRmJ2bi1oTnphaU1Fa0tod0xUaDZqeEg5QXlxaE1nMTB2SmpBUFR4SElqQTA1STNlYXVjdHJQaFlaYW9jOXl1LXZPR3hYemxJN3dtQXpNNjc1X2hfdFNhQWdjRNIBqgFBVV95cUxPNzZXWVBXdlZHbzl5M2xGTkRwWEpsOFdnSEdYNVFKOTlUUE8wSEZYRDlIMlNMNUtEWEFNSEFYMmhvcVFDZEN1WVNnbjhsaEk5Um1EdlRrOVhwWXd6QTBzNXhVMnZGQi0yNThvNkRkZTZ2S3czSEN5SnNSQXJfZThqaU4yLUxLTXFXaFYzRGh4aFluYkUzVXRjdWNSZWFqVWVrMU1DM2kxUUN0dw?oc=5)
+5. **King (2026 film)** (heat 85.0, 4 sources) - 4 source(s): factcheck, googlenews, wikipedia, youtube; Wikipedia views 0.6x vs prior 4-day avg; 310,490 views, 0.6x vs prior 4-day avg; Health #13, 5 outlets in cluster; YouTube most popular US/overall #32: 5,380,228 views, 106h old, T-Series
+   - [wikipedia](https://en.wikipedia.org/wiki/King_(2026_film)) · [youtube](https://www.youtube.com/watch?v=unrCOPsPP7E) · [googlenews](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVUx4d3NNM0dLWklDODJSNlFQem9mZ09xSkxHUGlNSVRodDl3YnY5bnNrd0pReElMbTU4RUx4MGJMS051ZEgtem1BSkdtLTdhS3k4SHhfNDBIWHZsX05hVFctYWhXMFJ1bVFXV0xGVHVxdWtOZzRiMGVxcFBuN0RWT25rQS1mR3QxTllMYmFVZUlta1hsV3NiaWFlMUdaZjF3ZmFiazR0MGlKTFN2em9acVVVeTBZa3JpenZselk0T1lhWVc0X0RLSFZGeXdjTmhVRG1BMjhUNGo2RzQwTGNPSWhTVjBvQUdGdGcxa1RaUktDZnZHMk9GVHVBRHEyZDZOeFBnc21GNA?oc=5) · [factcheck](https://www.snopes.com/fact-check/talarico-church-rewrite-hymns-jesus/)

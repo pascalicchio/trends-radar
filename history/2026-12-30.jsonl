@@ -318,3 +318,83 @@
 {"t": "2026-12-30T22:05:24+00:00", "keys": ["philadelphia area"], "topic": "Philadelphia Area", "heat": 23.4, "sources": ["travel", "x"]}
 {"t": "2026-12-30T22:05:24+00:00", "keys": ["dave navarro"], "topic": "Dave Navarro", "heat": 23.4, "sources": ["wikipedia"]}
 {"t": "2026-12-30T22:05:24+00:00", "keys": ["fide world rapid"], "topic": "FIDE World Rapid", "heat": 23.1, "sources": ["chess", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["china"], "topic": "China", "heat": 94.0, "sources": ["chess", "defense", "factcheck", "googlenews", "oddities", "travel", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["brasil", "santos de brasil"], "topic": "Brasil", "heat": 94.0, "sources": ["chess", "factcheck", "googlenews", "wikipedia", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["cuba strikes"], "topic": "Cuba Strikes", "heat": 86.2, "sources": ["defense", "factcheck", "googlenews", "travel"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["rio de janeiro"], "topic": "Río de Janeiro", "heat": 85.5, "sources": ["googlenews", "travel", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["king", "king 2026 film"], "topic": "King (2026 film)", "heat": 85.0, "sources": ["factcheck", "googlenews", "wikipedia", "youtube"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["ipswich"], "topic": "Ipswich", "heat": 80.7, "sources": ["googlenews", "googletrends", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["ataques de estados unidos contra cuba de 2026", "estados unidos"], "topic": "Ataques de Estados Unidos contra Cuba de 2026", "heat": 79.7, "sources": ["googlenews", "googletrends", "wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["venezuela"], "topic": "Venezuela", "heat": 76.2, "sources": ["factcheck", "googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["clint eastwood"], "topic": "Clint Eastwood", "heat": 76.0, "sources": ["factcheck", "googlenews", "wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["kentucky"], "topic": "Kentucky", "heat": 69.4, "sources": ["googlenews", "googletrends", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["u s strikes"], "topic": "U.S. Strikes", "heat": 65.7, "sources": ["defense", "googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["cuba"], "topic": "Cuba", "heat": 58.7, "sources": ["wikipedia", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["harry potter", "harry potter tv series"], "topic": "Harry Potter (TV series)", "heat": 58.6, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["dolar"], "topic": "Dólar", "heat": 57.2, "sources": ["googlenews", "googletrends"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["eeuu"], "topic": "EEUU", "heat": 53.2, "sources": ["factcheck", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["fidel castro"], "topic": "Fidel Castro", "heat": 51.8, "sources": ["defense", "wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["kucherov"], "topic": "Kucherov", "heat": 51.5, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["magnus carlsen wins"], "topic": "Magnus Carlsen Wins", "heat": 50.5, "sources": ["chess", "x", "youtube"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["unicornio negro"], "topic": "Unicornio Negro", "heat": 48.6, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["utah"], "topic": "Utah", "heat": 48.4, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["fulham"], "topic": "Fulham", "heat": 47.1, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["attacks cuba"], "topic": "Attacks Cuba", "heat": 45.1, "sources": ["factcheck", "googlenews"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["liverpool"], "topic": "Liverpool", "heat": 44.8, "sources": ["travel", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["pablo lyle"], "topic": "Pablo Lyle", "heat": 44.4, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["diogenes vinicius"], "topic": "Diógenes Vinicius", "heat": 44.0, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["chiesa"], "topic": "Chiesa", "heat": 42.5, "sources": ["googletrends", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["pope"], "topic": "Pope", "heat": 42.2, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["sinaloa"], "topic": "Sinaloa", "heat": 42.1, "sources": ["defense", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["legree"], "topic": "Legree", "heat": 41.3, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["galaxy s27 ultra"], "topic": "Galaxy S27 Ultra", "heat": 40.3, "sources": ["googlenews", "youtube"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["donald trump"], "topic": "Donald Trump", "heat": 40.0, "sources": ["factcheck", "wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["elizabeth holmes"], "topic": "Elizabeth Holmes", "heat": 38.9, "sources": ["googlenews", "wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["sheikh hasina s"], "topic": "Sheikh Hasina's", "heat": 38.4, "sources": ["factcheck", "googlenews"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["kim jong un"], "topic": "Kim Jong-un", "heat": 38.3, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["auburn"], "topic": "Auburn", "heat": 38.2, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["amsterdam"], "topic": "Ámsterdam", "heat": 38.1, "sources": ["travel", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["bill gates"], "topic": "Bill Gates", "heat": 38.1, "sources": ["factcheck", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["aaron rodgers"], "topic": "Aaron Rodgers", "heat": 35.6, "sources": ["googlenews", "googletrends"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["jensen huang"], "topic": "Jensen Huang", "heat": 34.9, "sources": ["factcheck", "googlenews"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["accidental mexican christmas"], "topic": "Accidental Mexican Christmas", "heat": 34.2, "sources": ["factcheck", "travel"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["avengers secret wars"], "topic": "Avengers: Secret Wars", "heat": 34.1, "sources": ["wikipedia", "youtube"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["middle east"], "topic": "Middle East", "heat": 32.9, "sources": ["defense", "googlenews"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["eve brenner"], "topic": "Eve Brenner", "heat": 32.6, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["national payments corporation of india", "npci"], "topic": "National Payments Corporation of India", "heat": 32.5, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["mazzy star"], "topic": "Mazzy Star", "heat": 31.7, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["julian quinones"], "topic": "Julián Quiñones", "heat": 31.1, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["happy new year"], "topic": "Happy New Year", "heat": 31.1, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["jarman impey"], "topic": "Jarman Impey", "heat": 31.0, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["rogers"], "topic": "Rogers", "heat": 30.8, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["kendra scott"], "topic": "Kendra Scott", "heat": 30.6, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["villa"], "topic": "Villa", "heat": 30.4, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["rashford"], "topic": "Rashford", "heat": 29.9, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["artemis 3 short stack"], "topic": "Artemis III Short Stack", "heat": 29.7, "sources": ["space", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["sunderland"], "topic": "Sunderland", "heat": 29.6, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["rose bowl"], "topic": "Rose Bowl", "heat": 29.4, "sources": ["googlenews", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["avengers doomsday"], "topic": "Avengers: Doomsday", "heat": 29.2, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["palmer"], "topic": "Palmer", "heat": 29.1, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["joao pedro"], "topic": "Joao Pedro", "heat": 29.0, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["caicedo"], "topic": "Caicedo", "heat": 28.6, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["nuclear explosion"], "topic": "Nuclear Explosion", "heat": 28.2, "sources": ["googlenews", "oddities"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["julian andres quinones"], "topic": "Julián Andrés Quiñones", "heat": 28.2, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["wirtz"], "topic": "Wirtz", "heat": 28.2, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["madueke"], "topic": "Madueke", "heat": 27.8, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["isak"], "topic": "Isak", "heat": 27.3, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["raul castro"], "topic": "Raúl Castro", "heat": 27.0, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["ps plus"], "topic": "PS Plus", "heat": 26.8, "sources": ["googlenews"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["alina fernandez"], "topic": "Alina Fernández", "heat": 26.5, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["miguel diaz canel"], "topic": "Miguel Díaz-Canel", "heat": 26.4, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["odegaard"], "topic": "Odegaard", "heat": 26.4, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["maguire"], "topic": "Maguire", "heat": 26.3, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["che guevara"], "topic": "Che Guevara", "heat": 26.2, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["marco rubio"], "topic": "Marco Rubio", "heat": 26.1, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["avlliv"], "topic": "#AVLLIV", "heat": 26.0, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["dominic mclaughlin"], "topic": "Dominic McLaughlin", "heat": 25.9, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["real life"], "topic": "REAL LIFE", "heat": 25.7, "sources": ["oddities", "youtube"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["social security"], "topic": "Social Security", "heat": 25.5, "sources": ["factcheck", "x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["mings"], "topic": "Mings", "heat": 25.3, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["athenea perez"], "topic": "Athenea Pérez", "heat": 25.2, "sources": ["wikipedia"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["trey nyoni"], "topic": "Trey Nyoni", "heat": 25.0, "sources": ["x"]}
+{"t": "2026-12-30T23:19:37+00:00", "keys": ["notre dame"], "topic": "Notre Dame", "heat": 24.6, "sources": ["factcheck", "googlenews"]}
