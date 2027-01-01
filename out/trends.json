@@ -1,7 +1,7 @@
 {
  "schema": "trends-radar/v1.1",
- "generated_at": "2027-01-01T23:24:08+00:00",
- "generated_at_et": "2027-01-01 06:24 PM ET",
+ "generated_at": "2027-01-01T23:32:29+00:00",
+ "generated_at_et": "2027-01-01 06:32 PM ET",
  "urls": {
   "dashboard": "https://trends-radar.pascalicchio.workers.dev/",
   "json": "https://trends-radar.pascalicchio.workers.dev/trends.json",
@@ -22,7 +22,7 @@
   },
   "googlenews": {
    "status": "ok",
-   "items": 246,
+   "items": 245,
    "note": ""
   },
   "googletrends": {
@@ -42,7 +42,7 @@
   },
   "youtube": {
    "status": "ok",
-   "items": 99,
+   "items": 100,
    "note": ""
   },
   "feed:snopes": {
@@ -232,8 +232,8 @@
   },
   "wikidata_entity_typing": {
    "status": "ok",
-   "items": 159,
-   "note": "198 Wikimedia API calls, 0 failed"
+   "items": 160,
+   "note": "201 Wikimedia API calls, 0 failed"
   }
  },
  "coming_up_sources": {
@@ -308,19 +308,19 @@
  "top5_candidates": [
   {
    "rank": 1,
-   "topic": "New Year's Eve",
-   "heat": 94.2,
-   "best_channel": "intern-broke-it",
-   "angle_hint": "Skit: the intern pushed one tiny change and caused New Year's Eve",
+   "topic": "New Year's Day",
+   "heat": 90.1,
+   "best_channel": null,
+   "angle_hint": null,
    "footage_confidence": "high"
   },
   {
    "rank": 2,
-   "topic": "New Year's Day",
-   "heat": 90.7,
-   "best_channel": null,
-   "angle_hint": null,
-   "footage_confidence": "high"
+   "topic": "New Year's Eve",
+   "heat": 89.7,
+   "best_channel": "intern-broke-it",
+   "angle_hint": "Skit: the intern pushed one tiny change and caused New Year's Eve",
+   "footage_confidence": "medium"
   },
   {
    "rank": 3,
@@ -333,7 +333,7 @@
   {
    "rank": 4,
    "topic": "Artemis III",
-   "heat": 78.0,
+   "heat": 76.0,
    "best_channel": null,
    "angle_hint": null,
    "footage_confidence": "high"
@@ -341,34 +341,234 @@
   {
    "rank": 5,
    "topic": "Véspera de ano-novo",
-   "heat": 72.8,
+   "heat": 73.3,
    "best_channel": null,
    "angle_hint": null,
-   "footage_confidence": "medium"
+   "footage_confidence": "none-found"
   }
  ],
  "hot_now": [
   {
    "rank": 1,
+   "topic": "New Year's Day",
+   "heat": 90.1,
+   "status": "rising",
+   "velocity": 0.6,
+   "first_seen": "2026-12-26T09:50:18+00:00",
+   "days_trending": 2,
+   "heat_yesterday": null,
+   "why_hot": "4 source(s): defense, factcheck, googlenews, x; trending in 2 regions (US, Worldwide); X trend US #17, 104,500 posts; Business #10, 5 outlets in cluster",
+   "sources": [
+    "defense",
+    "factcheck",
+    "googlenews",
+    "x"
+   ],
+   "regions": [
+    "US",
+    "Worldwide"
+   ],
+   "broad_appeal": {
+    "n_sources": 4,
+    "n_regions": 2
+   },
+   "entity": {
+    "qid": "Q2237444",
+    "type": "music_work",
+    "description": "1983 single by U2",
+    "matched_via": "wikidata search 'New Year's Day' -> New Year's Day",
+    "url": "https://www.wikidata.org/wiki/Q2237444"
+   },
+   "paradox_signals": [
+    "why"
+   ],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "winter"
+     ],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [
+      "outage"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [
+      "tornado"
+     ],
+     "weak": [
+      "storm",
+      "snow",
+      "water",
+      "winter"
+     ],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "nuclear"
+     ],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [
+      "aircraft carrier"
+     ],
+     "weak": [
+      "carrier",
+      "nuclear"
+     ],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "New Year's Day",
+     "url": "https://x.com/search?q=New%20Year%27s%20Day",
+     "metric": "X trend Worldwide #25, 104,500 posts"
+    },
+    {
+     "source": "x",
+     "title": "New Year's Day",
+     "url": "https://x.com/search?q=New%20Year%27s%20Day",
+     "metric": "X trend US #17, 104,500 posts"
+    },
+    {
+     "source": "googlenews",
+     "title": "New Year's Day 2027: What's open and closed in New York?",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmdzeWZqbnZ5Q1dqVUkxcFM5Rl9rWXdOUHJTVXBUUlhzdUdkUUZ4QkhhT2Z4clRGSGtZT3VKMTZpeUlfX1llNkVqOW1RMVZlR1ZSZFhsaWVOakNwNHJBdkZNZm1UM3F2YWpIOG9RYU5TdjZ0TVNSNmtQa1VjdVVOVXFGMzl0VzJOYU5LeW5Ib1JmUGZubW5yYmpYNXBJbzdDYVB4Rg?oc=5",
+     "metric": "Business #10, 5 outlets in cluster"
+    },
+    {
+     "source": "factcheck",
+     "title": "Why do people in the US eat black-eyed peas on New Year's Day?",
+     "url": "https://www.snopes.com/articles/474725/black-eyed-peas-new-years/",
+     "metric": "snopes #9"
+    },
+    {
+     "source": "googlenews",
+     "title": "BYU vs. Georgia live updates, score: Follow College Football Playoff quarterfinals on New Year's Day",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObVpFZUg0RVdTQlBIUEQ4Y0VkSVhQLXU5d1RfVzk4T0tKZ0VRdEx5MWowSm5uWVdjUloyMjh1SWRvTVVBLVBZQW0yc1J1el9UQjB0SzJuNlF1YTNrZWZQN09BczVKUWdHRU9xa1dOUkRyR2hjR3pYNEZXY2lIeGx0Skh3MG5DVGhTQWt3eUFDaHE3aUJoYlNpdkJQTU93cTNqQlRWZmRRMEFEdTRReXJ6ZmFvT2E5VFVfdlE0eFhrN2x1b2pUOVR4eEx0YjdReklZUXZERnc1RXZtZ1RjbERpSzM1bVpMYXBwLTZPTEdEbw?oc=5",
+     "metric": "Top #27, 5 outlets in cluster"
+    },
+    {
+     "source": "x",
+     "title": "Krillion Players Share New Year's Day Scores and Rare Wins",
+     "url": "https://x.com/i/trending/2139136643651232139",
+     "metric": "X news story (Other)"
+    },
+    {
+     "source": "x",
+     "title": "Snow Disrupts Cheltenham Races on New Year's Day 2027",
+     "url": "https://x.com/i/trending/2138572736113037375",
+     "metric": "X news story (Natural Disasters)"
+    },
+    {
+     "source": "x",
+     "title": "Novi Sad Faces Power and Water Outage on New Year's Day",
+     "url": "https://x.com/i/trending/2139014160423776757",
+     "metric": "X news story (Natural Disasters)"
+    }
+   ],
+   "keys": [
+    "new year s day"
+   ],
+   "related_topics": [
+    "Georgia",
+    "2027",
+    "2027"
+   ],
+   "footage": {
+    "query": "New Year s Day",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "hits": 436,
+      "url": "https://commons.wikimedia.org/w/index.php?search=New%20Year%20s%20Day%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:Northern_Lights_to_Ring_in_the_New_Year_(CIRA_2025-01-02_-_nolabels).webm",
+       "https://commons.wikimedia.org/wiki/File:Northern_Lights_to_Ring_in_the_New_Year_(CIRA_2025-01-02_-_labels).webm"
+      ],
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 2,
+      "url": "https://archive.org/search?query=title%3A%28New%20Year%20s%20Day%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/youtube-F37pfSSX5Bo",
+       "https://archive.org/details/youtube-_9eL38ukwvg"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 3,
+      "url": "https://images.nasa.gov/search?q=New%20Year%20s%20Day&page=1&media=video",
+      "examples": [
+       "https://images.nasa.gov/details/NHQ20230413ARMD01",
+       "https://images.nasa.gov/details/JPL-20240425-VOYAGEf-0001-Voyager 1 Team Reacts to Receiving Engineering Data From Spacecraft"
+      ],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=New%20Year%20s%20Day&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=New%20Year%20s%20Day&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "high",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
+  },
+  {
+   "rank": 2,
    "topic": "New Year's Eve",
-   "heat": 94.2,
+   "heat": 89.7,
    "status": "steady",
    "velocity": 1.0,
    "first_seen": "2026-12-30T11:25:11+00:00",
    "days_trending": 3,
    "heat_yesterday": 99.0,
-   "why_hot": "6 source(s): chess, factcheck, googlenews, travel, wikipedia, x; Wikipedia views 20.4x vs prior 4-day avg; 92,074 views, 20.4x vs prior 4-day avg; X news story (Natural Disasters); Nation #29, 5 outlets in cluster",
+   "why_hot": "5 source(s): chess, factcheck, travel, wikipedia, x; Wikipedia views 20.4x vs prior 4-day avg; 92,074 views, 20.4x vs prior 4-day avg; X news story (Natural Disasters)",
    "sources": [
     "chess",
     "factcheck",
-    "googlenews",
     "travel",
     "wikipedia",
     "x"
    ],
    "regions": [],
    "broad_appeal": {
-    "n_sources": 6,
+    "n_sources": 5,
     "n_regions": 0
    },
    "entity": {
@@ -480,7 +680,7 @@
     {
      "source": "travel",
      "title": "【TRAVEL DIARY】++ Dream Destinations Known for Magical New Year's Eve Experiences",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmdGclZ1R21wdzNFZGlNZm5lX3BKdUxUbk5QUjdnclVTQWY1M1B5TW1PNnBaREtndHN3Y0RNVXRLckhsWHZrTDBOUW5fSFJjNWE2YU1tUm5jZkNfWXoyYjR4dVdhRHE4MW8xcVAwb2JhMW85SDRDemRLYU03Y3RxOS1nMkZIcnM?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3Jfc3RLOUp1dlFiRWFEbElZWHVqOFBxdVJfNVN6YWhGc29CSVhTOElhZzUxSEdONUtLemJIRGF2MzVac2lCSEp5QzNHUkJwallYZlRtdlNzU3Y3Y01QWks3a0x0U1VuZGlPbElqcnBjbGtTMUdnc2k4MUYtVUVmWV9VRnllUml1dnk5cEFBVHA4RUdOQURaaHFmYUk1ZURv?oc=5",
      "metric": "gnews_travel_news #28, Steady"
     },
     {
@@ -524,12 +724,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 508,
-      "url": "https://www.loc.gov/film-and-videos/?q=New%20Year%20s%20Eve",
-      "examples": [
-       "http://www.loc.gov/item/2015600155/",
-       "http://www.loc.gov/item/2021690310/"
-      ],
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -539,209 +734,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "high",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
-  },
-  {
-   "rank": 2,
-   "topic": "New Year's Day",
-   "heat": 90.7,
-   "status": "rising",
-   "velocity": 0.6,
-   "first_seen": "2026-12-26T09:50:18+00:00",
-   "days_trending": 2,
-   "heat_yesterday": null,
-   "why_hot": "4 source(s): defense, factcheck, googlenews, x; trending in 2 regions (US, Worldwide); X trend US #17, 104,500 posts; Business #9, 5 outlets in cluster",
-   "sources": [
-    "defense",
-    "factcheck",
-    "googlenews",
-    "x"
-   ],
-   "regions": [
-    "US",
-    "Worldwide"
-   ],
-   "broad_appeal": {
-    "n_sources": 4,
-    "n_regions": 2
-   },
-   "entity": {
-    "qid": "Q2237444",
-    "type": "music_work",
-    "description": "1983 single by U2",
-    "matched_via": "wikidata search 'New Year's Day' -> New Year's Day",
-    "url": "https://www.wikidata.org/wiki/Q2237444"
-   },
-   "paradox_signals": [
-    "why"
-   ],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "winter"
-     ],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [
-      "outage"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [
-      "tornado"
-     ],
-     "weak": [
-      "storm",
-      "snow",
-      "water",
-      "winter"
-     ],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "nuclear"
-     ],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [
-      "aircraft carrier"
-     ],
-     "weak": [
-      "carrier",
-      "nuclear"
-     ],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    }
-   },
-   "links": [
-    {
-     "source": "x",
-     "title": "New Year's Day",
-     "url": "https://x.com/search?q=New%20Year%27s%20Day",
-     "metric": "X trend Worldwide #25, 104,500 posts"
-    },
-    {
-     "source": "x",
-     "title": "New Year's Day",
-     "url": "https://x.com/search?q=New%20Year%27s%20Day",
-     "metric": "X trend US #17, 104,500 posts"
-    },
-    {
-     "source": "googlenews",
-     "title": "New Year's Day 2027: What's open and closed in New York?",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmdzeWZqbnZ5Q1dqVUkxcFM5Rl9rWXdOUHJTVXBUUlhzdUdkUUZ4QkhhT2Z4clRGSGtZT3VKMTZpeUlfX1llNkVqOW1RMVZlR1ZSZFhsaWVOakNwNHJBdkZNZm1UM3F2YWpIOG9RYU5TdjZ0TVNSNmtQa1VjdVVOVXFGMzl0VzJOYU5LeW5Ib1JmUGZubW5yYmpYNXBJbzdDYVB4Rg?oc=5",
-     "metric": "Business #9, 5 outlets in cluster"
-    },
-    {
-     "source": "googlenews",
-     "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA?oc=5",
-     "metric": "Nation #10, 5 outlets in cluster"
-    },
-    {
-     "source": "factcheck",
-     "title": "Why do people in the US eat black-eyed peas on New Year's Day?",
-     "url": "https://www.snopes.com/articles/474725/black-eyed-peas-new-years/",
-     "metric": "snopes #9"
-    },
-    {
-     "source": "googlenews",
-     "title": "BYU vs. Georgia live updates, score: Follow College Football Playoff quarterfinals on New Year's Day",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObVpFZUg0RVdTQlBIUEQ4Y0VkSVhQLXU5d1RfVzk4T0tKZ0VRdEx5MWowSm5uWVdjUloyMjh1SWRvTVVBLVBZQW0yc1J1el9UQjB0SzJuNlF1YTNrZWZQN09BczVKUWdHRU9xa1dOUkRyR2hjR3pYNEZXY2lIeGx0Skh3MG5DVGhTQWt3eUFDaHE3aUJoYlNpdkJQTU93cTNqQlRWZmRRMEFEdTRReXJ6ZmFvT2E5VFVfdlE0eFhrN2x1b2pUOVR4eEx0YjdReklZUXZERnc1RXZtZ1RjbERpSzM1bVpMYXBwLTZPTEdEbw?oc=5",
-     "metric": "Top #27, 5 outlets in cluster"
-    },
-    {
-     "source": "x",
-     "title": "Krillion Players Share New Year's Day Scores and Rare Wins",
-     "url": "https://x.com/i/trending/2139136643651232139",
-     "metric": "X news story (Other)"
-    },
-    {
-     "source": "x",
-     "title": "Snow Disrupts Cheltenham Races on New Year's Day 2027",
-     "url": "https://x.com/i/trending/2138572736113037375",
-     "metric": "X news story (Natural Disasters)"
-    }
-   ],
-   "keys": [
-    "new year s day"
-   ],
-   "related_topics": [
-    "Iran",
-    "Georgia",
-    "2027",
-    "2027"
-   ],
-   "footage": {
-    "query": "New Year s Day",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "error": "'query'",
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 2,
-      "url": "https://archive.org/search?query=title%3A%28New%20Year%20s%20Day%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/youtube-F37pfSSX5Bo",
-       "https://archive.org/details/youtube-_9eL38ukwvg"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 3,
-      "url": "https://images.nasa.gov/search?q=New%20Year%20s%20Day&page=1&media=video",
-      "examples": [
-       "https://images.nasa.gov/details/NHQ20230413ARMD01",
-       "https://images.nasa.gov/details/JPL-20240425-VOYAGEf-0001-Voyager 1 Team Reacts to Receiving Engineering Data From Spacecraft"
-      ],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "hits": 6857,
-      "url": "https://www.loc.gov/film-and-videos/?q=New%20Year%20s%20Day",
-      "examples": [
-       "http://www.loc.gov/item/2015600155/",
-       "http://www.loc.gov/item/afc2022010_004_mv001/"
-      ],
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=New%20Year%20s%20Day&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=New%20Year%20s%20Day&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "high",
+    "confidence": "medium",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -752,7 +745,7 @@
    "status": "steady",
    "velocity": 0.0,
    "first_seen": "2026-11-21T11:26:48+00:00",
-   "days_trending": 11,
+   "days_trending": 12,
    "heat_yesterday": 89.1,
    "why_hot": "4 source(s): factcheck, googlenews, googletrends, x; MX: 200+ searches; X trend MX #25, 336,003 posts; Top #4, 5 outlets in cluster",
    "sources": [
@@ -776,7 +769,7 @@
     "url": "https://www.wikidata.org/wiki/Q794"
    },
    "paradox_signals": [
-    "mystery"
+    "why"
    ],
    "best_channel": "military-unclassified",
    "channel_fit": {
@@ -784,8 +777,7 @@
      "score": 0,
      "strong": [],
      "weak": [
-      "island",
-      "strike"
+      "island"
      ],
      "angle_hint": null
     },
@@ -805,14 +797,11 @@
     },
     "silver-paradox": {
      "score": 0,
-     "strong": [
-      "mystery"
-     ],
+     "strong": [],
      "weak": [
       "nuclear"
      ],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
+     "angle_hint": null
     },
     "chess-blunder-club": {
      "score": 0,
@@ -848,6 +837,18 @@
      "metric": "Top #4, 5 outlets in cluster"
     },
     {
+     "source": "googlenews",
+     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTjNJdUktRHVYc2Frel9EZjMyby1fdTNubDRVb0taQndlQjdFdmVYM09ZQTdtNVFGcnBnRkVyVXA5VVFsa2VadXljVzUwVF9KMlItSE1seWxsMFJ2WmRLakppYXpQWTE3RDBpM1BNdTF2bU1K0gF6QVVfeXFMUENpa21PdDNrVzBzdF9PdmxCNWJkVXhOXzVEOWZoY29uVW53SDJ5Z0ZYNXM3UC1fRHJPN2lxVzlSWlFkVnZNOEtMLWUzWXc0dDZTWkpBMU1ldWphWEVJY3pXTWRjOTJaVzdidEVUSDFBQzR6dlQ5U25sM3c?oc=5",
+     "metric": "World #7, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "U.S. and Israel launch major strikes against Iran",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+     "metric": "Top #7, 5 outlets in cluster"
+    },
+    {
      "source": "factcheck",
      "title": "Fact Check: Time cover on Iran protests aftermath is not authentic",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbzdIOHJUZUJjaVdnN1N2YThNR2RaT3hna2RCemRBeGNMcmpvVjFzMV9zN1pfWGpLRi0wdTI1TzNlSV9ycE9PV29tY1VoYWpPZHpYRTdVTlh0MkVBOERSblhpWEp6b3ZWeTZtY2ZCRjZlQ3pfTzVUUF9GVHhSVEpxYm16bUdyOEVHak5rblcxTHFVOG5GeG5JVGFXdzg2aFk?oc=5",
@@ -861,33 +862,24 @@
     },
     {
      "source": "googlenews",
-     "title": "U.S. and Israel launch major strikes against Iran",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-     "metric": "Nation #17, 5 outlets in cluster"
-    },
-    {
-     "source": "googletrends",
-     "title": "iran",
-     "url": "https://trends.google.com/trends/explore?geo=MX&q=iran",
-     "metric": "MX: 200+ searches"
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnRnYTB0TnlyNTRTand4ZjlZSGhxU3RrbUhNeUNmTkdoeHhDRnktdUg3MzRKM2VGdU1LMGVYWjh3VjBfTl9lOEVBc1hvUFdJSzNmdi1GWDIyX1ROVW9uMnpzblNTY0FOYnYyc1ViWFNhZDdBaElkTWtXeEQ2NXpMSTI3N3plQ0d6LXBiMGdsTTVGRUJOX3kxZkhKdlZkNDQ?oc=5",
+     "metric": "World #14, 5 outlets in cluster"
     },
     {
      "source": "googlenews",
-     "title": "Iran renews threats to hit global economy if US strikes again",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-     "metric": "World #25, 5 outlets in cluster"
-    },
-    {
-     "source": "x",
-     "title": "Iran Claims Bust of Mossad-CIA Weapons Network, 18 Arrested",
-     "url": "https://x.com/i/trending/2138970785469595909",
-     "metric": "X news story (News, Crime)"
+     "title": "Trump says he’s considering new strikes against Cuba and Iran",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHA4VGMxVlJPakxXNFZzTGJMNl9HR1ZpOHRsYXBpdHhNcEhfeTQwVjhmN1gwRjN0cnB3VmxyMlFCT3ZEdkJlM19oU041clM4emw4eHdTSi1zRVNGbk1oVThuMHFUSEdBUU14dlhnbGZPY19KZ0luWVVOclZUR1FoWnU4TWRmbDRVOTJ1Z25hYWhKTGVZYnVIZF9oZllxSUZfbGNXUWR1VWo0NDZuenlSaEhB?oc=5",
+     "metric": "Nation #14, 5 outlets in cluster"
     }
    ],
    "keys": [
     "iran"
    ],
-   "related_topics": [],
+   "related_topics": [
+    "2027",
+    "2027"
+   ],
    "footage": {
     "query": "Iran",
     "checked": [
@@ -901,8 +893,8 @@
       "hits": 19267,
       "url": "https://archive.org/search?query=title%3A%28Iran%29&and[]=mediatype%3A%22movies%22",
       "examples": [
-       "https://archive.org/details/PRESSTV_20251109_203200_Iran__An_Insiders_View_of_the_Country_South_Khorasan_Castles__Shirvan...",
-       "https://archive.org/details/youtube-2_WwIA-F_oQ"
+       "https://archive.org/details/PRESSTV_20251113_043200_Iran__An_Insiders_View_of_the_Country_South_Khorasan_Castles__Shirvan...",
+       "https://archive.org/details/CSPAN_20260313_214400_Secy._Hegseth__Joint_Chiefs_Chair_Holds_Briefing_Amid_Iran_Conflict"
       ],
       "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
      },
@@ -937,9 +929,9 @@
   {
    "rank": 4,
    "topic": "Artemis III",
-   "heat": 78.0,
+   "heat": 76.0,
    "status": "rising",
-   "velocity": 0.68,
+   "velocity": 0.55,
    "first_seen": "2026-12-28T22:22:29+00:00",
    "days_trending": 4,
    "heat_yesterday": null,
@@ -1110,13 +1102,13 @@
   {
    "rank": 5,
    "topic": "Véspera de ano-novo",
-   "heat": 72.8,
+   "heat": 73.3,
    "status": "rising",
    "velocity": 1.0,
    "first_seen": "2027-01-01T11:26:24+00:00",
    "days_trending": 1,
    "heat_yesterday": null,
-   "why_hot": "3 source(s): chess, googlenews, wikipedia; Wikipedia views 10.3x vs prior 4-day avg; trending in 2 regions (BR, pt-wiki); wiki_pt #25, 2,053 views, 10.3x vs prior-days avg; gnews_pt #18, Gazeta do Povo",
+   "why_hot": "3 source(s): chess, googlenews, wikipedia; Wikipedia views 10.3x vs prior 4-day avg; trending in 2 regions (BR, pt-wiki); wiki_pt #25, 2,053 views, 10.3x vs prior-days avg; gnews_pt #14, Estadão",
    "sources": [
     "chess",
     "googlenews",
@@ -1184,6 +1176,12 @@
    },
    "links": [
     {
+     "source": "googlenews",
+     "title": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSlhXaVpuamlkU0JXLWFNWVNvUFdvcXFnd3hfbEp6NGxoQjZ2Mk5Sd003Nk5EY0RtSk5xeUkzcGdaNG5nd0Z5NGFxTl8xRVBaWHZlVGJmUnBVUEMtZHpHOU9acTBtbjdSc1c4dThDT3VHVl9mQ0ZVNEVIY01VYzBzRnlaVGxJYktzcjZWOG83aGhTMEhKMlZacDJYU0RDRU52Szdmb1p6VUI4bzBSRTFPcldoLW9ucWlhdFRVVDEyVU53NGdnWkFWd2FrcnA?oc=5",
+     "metric": "gnews_pt #14, Estadão"
+    },
+    {
      "source": "chess",
      "title": "Crianças filipinas saltam à meia-noite na véspera de Ano Novo para ficarem mais altas. Às 2 da manhã, o país está jogando quase o dobro de xadrez. / Notícias de Xadrez & Atualizações",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JYlJmR0loRTRTZXFaRGdEWVgxTjZTUmtnajFoVXpjWmlzR2JWU1cyc3pDOTRXVVdIZXhzRzBsSjNPbXNYWHowVGtaRDl2MTYzakxpRFc2LUV0RUt2Wmd5V3NwSGd1dEZoN2VCUTJxRQ?oc=5",
@@ -1207,6 +1205,8 @@
     "vespera de ano novo"
    ],
    "related_topics": [
+    "2027",
+    "2027",
     "Xadrez"
    ],
    "footage": {
@@ -1214,12 +1214,7 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "hits": 8,
-      "url": "https://commons.wikimedia.org/w/index.php?search=V%C3%A9spera%20de%20ano-novo%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:Ano_Novo_2023.webm",
-       "https://commons.wikimedia.org/wiki/File:Nyårsafton_Malmö_2020.webm"
-      ],
+      "error": "'query'",
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -1238,7 +1233,9 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "hits": 0,
+      "url": "https://www.loc.gov/film-and-videos/?q=V%C3%A9spera%20de%20ano-novo",
+      "examples": [],
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -1248,7 +1245,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "medium",
+    "confidence": "none-found",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -1350,7 +1347,9 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "error": "'query'",
+      "hits": 0,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Werwulf%20filetype%3Avideo&ns6=1",
+      "examples": [],
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -1539,7 +1538,12 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "hits": 11,
+      "url": "https://www.loc.gov/film-and-videos/?q=A%C3%B1o%20Nuevo",
+      "examples": [
+       "http://www.loc.gov/item/2021690627/",
+       "http://www.loc.gov/item/afc2022008_013/"
+      ],
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -1555,179 +1559,14 @@
   },
   {
    "rank": 8,
-   "topic": "Georgia",
-   "heat": 68.8,
-   "status": "new",
-   "velocity": 0.6,
-   "first_seen": "2026-12-05T23:23:47+00:00",
-   "days_trending": 1,
-   "heat_yesterday": null,
-   "why_hot": "3 source(s): googlenews, travel, x; trending in 3 regions (MX, US, Worldwide); X trend US #3, 54,664 posts; Sports #6, 1 outlets in cluster",
-   "sources": [
-    "googlenews",
-    "travel",
-    "x"
-   ],
-   "regions": [
-    "MX",
-    "US",
-    "Worldwide"
-   ],
-   "broad_appeal": {
-    "n_sources": 3,
-    "n_regions": 3
-   },
-   "entity": {
-    "qid": "Q1428",
-    "type": "other",
-    "description": "state of the United States of America",
-    "matched_via": "wikidata search 'Georgia' -> Georgia",
-    "url": "https://www.wikidata.org/wiki/Q1428"
-   },
-   "paradox_signals": [],
-   "best_channel": "go-there-instead",
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 90,
-     "strong": [
-      "travel",
-      "visa"
-     ],
-     "weak": [],
-     "angle_hint": "Travel news in 30s: what Georgia means for your trip, and the smarter place or route to pick instead"
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "x",
-     "title": "Georgia",
-     "url": "https://x.com/search?q=Georgia",
-     "metric": "X trend MX #49, 54,664 posts"
-    },
-    {
-     "source": "x",
-     "title": "Georgia",
-     "url": "https://x.com/search?q=Georgia",
-     "metric": "X trend Worldwide #7, 54,664 posts"
-    },
-    {
-     "source": "x",
-     "title": "Georgia",
-     "url": "https://x.com/search?q=Georgia",
-     "metric": "X trend US #3, 54,664 posts"
-    },
-    {
-     "source": "travel",
-     "title": "Georgia (country)",
-     "url": "https://en.wikivoyage.org/wiki/Georgia_(country)",
-     "metric": "wikivoyage_top #40, 73 views"
-    },
-    {
-     "source": "travel",
-     "title": "Foreign minister: ‘EU uses visa-free travel as political tool against Georgia’",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0FWZXRiR2hveXprb2h0dndtckRjcUhFdWdaVGZrd2tyR0Y1LXEtdFhpWWNvYXNoa05ONTZORmxob3F4X1h0YVdoOG9lVTFvNE9wSTZaaEU5SXk4eU1ZekJLTWN1WDlfdmJ1T1FxZ2xaYnpvZHRIanZVeXlRWkN2X1VPaVhwaEE3R2ZHS08xNzRuendUOUlGSEJEd1pBdw?oc=5",
-     "metric": "gnews_visa #29, JAMnews"
-    },
-    {
-     "source": "googlenews",
-     "title": "Georgia football releases official depth chart for Peach Bowl",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYUJubEROQnd5Rk55OGdEMDdCZF9QNU53aDVJRm1KT1UyMmpUVEN6SWV1ejRkS25MbXZ2bmNMU2tSanpkTDBxUGRleDAxQVJOTWJQRUE1WVhEZHhKUWNYZWhXVzVsVVhSb1dZSk9ESGljVHRzREx6QTRETFBUanJYSXFaQ1Vhd2dna0l2MmxXQVlVbkRsTHlZWDFEUHludE9qXzEtTEp6OEp0ODlHV082b1N3Tkt1ZWhpZ3ZuSlVUbXlubWlnWUNzZw?oc=5",
-     "metric": "Sports #6, 1 outlets in cluster"
-    }
-   ],
-   "keys": [
-    "georgia"
-   ],
-   "related_topics": [],
-   "footage": {
-    "query": "Georgia",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "error": "'query'",
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 4859,
-      "url": "https://archive.org/search?query=title%3A%28Georgia%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/facebook-969376377324460",
-       "https://archive.org/details/twitter-1298777363094941696"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 17,
-      "url": "https://images.nasa.gov/search?q=Georgia&page=1&media=video",
-      "examples": [
-       "https://images.nasa.gov/details/iss060m262201020_2019_08_08_Shane_Kimbrough_Interviews",
-       "https://images.nasa.gov/details/iss065m261241519_Expedition_65_GA_Tech_WXIA_210504"
-      ],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "hits": 9097,
-      "url": "https://www.loc.gov/film-and-videos/?q=Georgia",
-      "examples": [
-       "http://www.loc.gov/item/2021690208/",
-       "http://www.loc.gov/item/2021690701/"
-      ],
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Georgia&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Georgia&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "high",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
-  },
-  {
-   "rank": 9,
    "topic": "Argentina",
-   "heat": 67.9,
+   "heat": 67.0,
    "status": "steady",
    "velocity": 1.0,
    "first_seen": "2026-11-27T23:20:22+00:00",
    "days_trending": 10,
    "heat_yesterday": null,
-   "why_hot": "3 source(s): factcheck, googlenews, wikipedia; Wikipedia views 17.4x vs prior 4-day avg; wiki_pt #3, 6,577 views, 17.4x vs prior-days avg; Business #26, 5 outlets in cluster",
+   "why_hot": "3 source(s): factcheck, googlenews, wikipedia; Wikipedia views 17.4x vs prior 4-day avg; wiki_pt #3, 6,577 views, 17.4x vs prior-days avg; Business #28, 5 outlets in cluster",
    "sources": [
     "factcheck",
     "googlenews",
@@ -1816,7 +1655,7 @@
      "source": "googlenews",
      "title": "Elon Musk Ends 2026 With $953.2 Billion—Worth More Than Samsung, Argentina And More",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29HWlMxSjdUSG44eVQ5SFpVdW1kQVZOd18xYmtaQ212ZTlwWEhLdDBMQ2Y4YUZRZDRZd0I0cng0MWotMTk3dWJfdjFQWnphWTFHNzNsUU9seXI1RVktRFlKMDRVZzlCLWE0MV9ta1FjTjRmc0xPUll4VGJETHAzZkE3dTFseE5mR0JBUkphVHp0OEdBYTdrM0hqODAyekZucG5uQjlneGxYQlhXVFlkd2VYVzBLc256WFlSTHNoV2lCQ0RPVFdnSWV0Y3ZyUQ?oc=5",
-     "metric": "Business #26, 5 outlets in cluster"
+     "metric": "Business #28, 5 outlets in cluster"
     }
    ],
    "keys": [
@@ -1855,7 +1694,12 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "hits": 412,
+      "url": "https://www.loc.gov/film-and-videos/?q=Argentina",
+      "examples": [
+       "http://www.loc.gov/item/2021688815/",
+       "http://www.loc.gov/item/musdivid.080/"
+      ],
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -1870,173 +1714,15 @@
    }
   },
   {
-   "rank": 10,
-   "topic": "Rose Bowl",
-   "heat": 65.2,
-   "status": "rising",
-   "velocity": 1.0,
-   "first_seen": "2026-12-29T06:59:23+00:00",
-   "days_trending": 2,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #6, 31,124 posts; Sports #1, 5 outlets in cluster",
-   "sources": [
-    "googlenews",
-    "x"
-   ],
-   "regions": [
-    "US",
-    "Worldwide"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 2
-   },
-   "entity": {
-    "qid": "Q582280",
-    "type": "other",
-    "description": "football stadium in Pasadena, California, United States",
-    "matched_via": "wikidata search 'Rose Bowl' -> Rose Bowl",
-    "url": "https://www.wikidata.org/wiki/Q582280"
-   },
-   "paradox_signals": [
-    "how"
-   ],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "storm",
-      "water"
-     ],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [
-      "history"
-     ],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "x",
-     "title": "Rose Bowl",
-     "url": "https://x.com/search?q=Rose%20Bowl",
-     "metric": "X trend Worldwide #12, 31,124 posts"
-    },
-    {
-     "source": "x",
-     "title": "Rose Bowl",
-     "url": "https://x.com/search?q=Rose%20Bowl",
-     "metric": "X trend US #6, 31,124 posts"
-    },
-    {
-     "source": "googlenews",
-     "title": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0ZkTUpBdjcyVG51STR3S0ZuMFI1eXFPendxeGtBQ2pCeXB6MGFabDZRY05ZcjNVYm1JdVJ0Z0JUSWxROFMxRHU1SFg4WXNtRzZkX0UzNUFVTnV1aUNCNUxhWUYzNGZOUFRrS3VQQ040d3RpTjVERU1KRFRIZm9JeWx1MEhUdHJ3dFpXT3lR?oc=5",
-     "metric": "Sports #1, 5 outlets in cluster"
-    },
-    {
-     "source": "googlenews",
-     "title": "4 scenes show soaked Rose Bowl under water as Texas-Wake Forest looms",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV2FuLXpNbHo3TlVBWXFqRzlpZ2VnM1oxMDhIMGZGQjhMV1drV2xzdVNkTGhLVzRLcmRJTFlvek9aUVQ4YmNQNWJqVWU1cGk5SUtsRTRLUWJTTk0tTHF1VmZUS0lwd3VqazI4N292X0ZydzV6LTlPR3hGZVZOX0JLTXI4NTNoeURNTlprWmpkUnBkdmlJUGdrdlU2dmxDbkdYQmhkd0tlVzd1MG9ScW5TWjhjU1oxNE56aFEzLXJEYTZscWZNcUNjTVc1RzVPQjlhcWc2bXR0WUx5aVE?oc=5",
-     "metric": "Sports #10, 5 outlets in cluster"
-    },
-    {
-     "source": "x",
-     "title": "Rose Bowl CFP Quarterfinal Postponed to Saturday Amid Severe Southern California Storms",
-     "url": "https://x.com/i/trending/2138766743791346171",
-     "metric": "X news story (American Football)"
-    }
-   ],
-   "keys": [
-    "rose bowl"
-   ],
-   "related_topics": [],
-   "footage": {
-    "query": "Rose Bowl",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "hits": 19,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Rose%20Bowl%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:President_Clinton_to_China_&_US_Women's_Soccer_Teams_Following_World_Cup_Final_(1999).webm",
-       "https://commons.wikimedia.org/wiki/File:1947-01-06_80th_Congress_Convenes.ogv"
-      ],
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 141,
-      "url": "https://archive.org/search?query=title%3A%28Rose%20Bowl%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/2022-rose-bowl-1-1-eric-chavez",
-       "https://archive.org/details/240101-michigan-v-alabama-rose-bowl-playoff"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 0,
-      "url": "https://images.nasa.gov/search?q=Rose%20Bowl&page=1&media=video",
-      "examples": [],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Rose%20Bowl&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Rose%20Bowl&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "high",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
-  },
-  {
-   "rank": 11,
+   "rank": 9,
    "topic": "Sean",
-   "heat": 63.3,
-   "status": "new",
+   "heat": 63.1,
+   "status": "steady",
    "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2027-01-01T23:24:08+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
-   "why_hot": "3 source(s): factcheck, x, youtube; X trend GB #16, 124,712 posts; YouTube most popular US/overall #44: 860,002 views, 520h old, Sean Rii",
+   "why_hot": "3 source(s): factcheck, x, youtube; X trend GB #16, 124,712 posts; YouTube most popular US/overall #41: 860,064 views, 521h old, Sean Rii",
    "sources": [
     "factcheck",
     "x",
@@ -2113,7 +1799,7 @@
      "source": "youtube",
      "title": "Sean Rii - Meme Tonight (Official Music Video)",
      "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
-     "metric": "YouTube most popular US/overall #44: 860,002 views, 520h old, Sean Rii"
+     "metric": "YouTube most popular US/overall #41: 860,064 views, 521h old, Sean Rii"
     }
    ],
    "keys": [
@@ -2150,12 +1836,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 460,
-      "url": "https://www.loc.gov/film-and-videos/?q=Sean",
-      "examples": [
-       "http://www.loc.gov/item/2024697011/",
-       "http://www.loc.gov/item/afc2001001.122517/"
-      ],
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out.",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -2170,142 +1851,7 @@
    }
   },
   {
-   "rank": 12,
-   "topic": "Notre Dame",
-   "heat": 62.2,
-   "status": "rising",
-   "velocity": 0.85,
-   "first_seen": "2026-12-28T22:22:29+00:00",
-   "days_trending": 4,
-   "heat_yesterday": 23.7,
-   "why_hot": "2 source(s): x, youtube; trending in 2 regions (US, Worldwide); X trend US #4, 42,933 posts; YouTube most popular US/overall #12: 348,933 views, 3h old, LeeGamerUK",
-   "sources": [
-    "x",
-    "youtube"
-   ],
-   "regions": [
-    "US",
-    "Worldwide"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 2
-   },
-   "entity": null,
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "x",
-     "title": "Notre Dame",
-     "url": "https://x.com/search?q=Notre%20Dame",
-     "metric": "X trend Worldwide #9, 42,933 posts"
-    },
-    {
-     "source": "x",
-     "title": "Notre Dame",
-     "url": "https://x.com/search?q=Notre%20Dame",
-     "metric": "X trend US #4, 42,933 posts"
-    },
-    {
-     "source": "youtube",
-     "title": "🔴 Notre Dame Fighting Irish vs Iowa Live Cotton Bowl Watch Party 🏈 Real Score + College Football Sim",
-     "url": "https://www.youtube.com/watch?v=P_ADb7vX7ec",
-     "metric": "YouTube most popular US/overall #12: 348,933 views, 3h old, LeeGamerUK"
-    }
-   ],
-   "keys": [
-    "notre dame"
-   ],
-   "related_topics": [
-    "Iowa"
-   ],
-   "footage": {
-    "query": "Notre Dame",
-    "checked": [
-     {
-      "source": "Wikimedia Commons (video)",
-      "hits": 260,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Notre%20Dame%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:Catedral_de_Notre_Dame_-_eita..._que_deus_abençoe.webm",
-       "https://commons.wikimedia.org/wiki/File:Incendie_de_la_cathédrale_Notre-Dame_de_Paris_en_avril_2019_-_4.ogv"
-      ],
-      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
-     },
-     {
-      "source": "Internet Archive (movies)",
-      "hits": 1362,
-      "url": "https://archive.org/search?query=title%3A%28Notre%20Dame%29&and[]=mediatype%3A%22movies%22",
-      "examples": [
-       "https://archive.org/details/Notre_Dame",
-       "https://archive.org/details/youtube-SpKUmk-aF_k"
-      ],
-      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
-     },
-     {
-      "source": "NASA Image & Video Library (video)",
-      "hits": 0,
-      "url": "https://images.nasa.gov/search?q=Notre%20Dame&page=1&media=video",
-      "examples": [],
-      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
-     },
-     {
-      "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
-      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
-     }
-    ],
-    "to_verify": [
-     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Notre%20Dame&filter%5Btype%5D=video (API needs a key; not auto-checked)",
-     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Notre%20Dame&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
-     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
-     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
-    ],
-    "confidence": "high",
-    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
-   }
-  },
-  {
-   "rank": 13,
+   "rank": 10,
    "topic": "Arthur Sales",
    "heat": 60.6,
    "status": "steady",
@@ -2419,7 +1965,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out.",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -2434,7 +1980,7 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 11,
    "topic": "Harry Potter (TV series)",
    "heat": 59.3,
    "status": "steady",
@@ -2569,13 +2115,174 @@
    }
   },
   {
-   "rank": 15,
+   "rank": 12,
+   "topic": "Rose Bowl",
+   "heat": 59.0,
+   "status": "rising",
+   "velocity": 0.6,
+   "first_seen": "2026-12-29T06:59:23+00:00",
+   "days_trending": 3,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #6, 31,124 posts; Nation #1, 5 outlets in cluster",
+   "sources": [
+    "googlenews",
+    "x"
+   ],
+   "regions": [
+    "US",
+    "Worldwide"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 2
+   },
+   "entity": {
+    "qid": "Q582280",
+    "type": "other",
+    "description": "football stadium in Pasadena, California, United States",
+    "matched_via": "wikidata search 'Rose Bowl' -> Rose Bowl",
+    "url": "https://www.wikidata.org/wiki/Q582280"
+   },
+   "paradox_signals": [
+    "how"
+   ],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [
+      "flood"
+     ],
+     "weak": [
+      "storm",
+      "water"
+     ],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [
+      "history"
+     ],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "Rose Bowl",
+     "url": "https://x.com/search?q=Rose%20Bowl",
+     "metric": "X trend Worldwide #12, 31,124 posts"
+    },
+    {
+     "source": "x",
+     "title": "Rose Bowl",
+     "url": "https://x.com/search?q=Rose%20Bowl",
+     "metric": "X trend US #6, 31,124 posts"
+    },
+    {
+     "source": "googlenews",
+     "title": "Storm soaks California amid wind and flood warnings; Rose Bowl postponed",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkxNaGhVV3RDQmtjUld6RjVyN0RfYzkyUzRKbDh3MVJpaTdQZ3ZvRndZRkc2LUgwbWtaYlFyYlRSd2h1SDBpZjZVYkVPQi10VzBKT1YyNHFjenZPaURGSnQ5TjA3Vm1kclE3aWxhOGx5VkpwWW9sU0Q3TXJWemVick5MVFlMaXFacU95ZW9WcHdkUQ?oc=5",
+     "metric": "Nation #1, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "4 scenes show soaked Rose Bowl under water as Texas-Wake Forest looms",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV2FuLXpNbHo3TlVBWXFqRzlpZ2VnM1oxMDhIMGZGQjhMV1drV2xzdVNkTGhLVzRLcmRJTFlvek9aUVQ4YmNQNWJqVWU1cGk5SUtsRTRLUWJTTk0tTHF1VmZUS0lwd3VqazI4N292X0ZydzV6LTlPR3hGZVZOX0JLTXI4NTNoeURNTlprWmpkUnBkdmlJUGdrdlU2dmxDbkdYQmhkd0tlVzd1MG9ScW5TWjhjU1oxNE56aFEzLXJEYTZscWZNcUNjTVc1RzVPQjlhcWc2bXR0WUx5aVE?oc=5",
+     "metric": "Sports #13, 5 outlets in cluster"
+    },
+    {
+     "source": "x",
+     "title": "Rose Bowl CFP Quarterfinal Postponed to Saturday Amid Severe Southern California Storms",
+     "url": "https://x.com/i/trending/2138766743791346171",
+     "metric": "X news story (American Football)"
+    }
+   ],
+   "keys": [
+    "rose bowl"
+   ],
+   "related_topics": [],
+   "footage": {
+    "query": "Rose Bowl",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "error": "'query'",
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 141,
+      "url": "https://archive.org/search?query=title%3A%28Rose%20Bowl%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/wvual-GAMEDAY_MINUTE_12_ROSE_BOWL",
+       "https://archive.org/details/2001-rose-bowl-commercials-abc"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 0,
+      "url": "https://images.nasa.gov/search?q=Rose%20Bowl&page=1&media=video",
+      "examples": [],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "hits": 109,
+      "url": "https://www.loc.gov/film-and-videos/?q=Rose%20Bowl",
+      "examples": [
+       "http://www.loc.gov/item/2025126500/",
+       "http://www.loc.gov/item/2024601139/"
+      ],
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Rose%20Bowl&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Rose%20Bowl&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "high",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
+  },
+  {
+   "rank": 13,
    "topic": "King (2026 film)",
    "heat": 57.3,
    "status": "steady",
    "velocity": 1.0,
    "first_seen": "2026-12-16T05:54:34+00:00",
-   "days_trending": 15,
+   "days_trending": 16,
    "heat_yesterday": 80.6,
    "why_hot": "2 source(s): wikipedia, x; Wikipedia views 0.6x vs prior 4-day avg; Wikipedia views 22.9x vs prior 4-day avg; 220,669 views, 0.6x vs prior 4-day avg; X trend US #37",
    "sources": [
@@ -2689,7 +2396,12 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "hits": 3,
+      "url": "https://www.loc.gov/film-and-videos/?q=King%202026%20film",
+      "examples": [
+       "http://www.loc.gov/item/2025386509/",
+       "http://www.loc.gov/item/2001643828/"
+      ],
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -2699,18 +2411,18 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
   {
-   "rank": 16,
+   "rank": 14,
    "topic": "Los Lobos",
    "heat": 56.6,
-   "status": "new",
+   "status": "steady",
    "velocity": 0.6,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2027-01-01T23:24:08+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
    "why_hot": "2 source(s): googlenews, x; trending in 2 regions (BR, MX); X trend MX #31, 5,607 posts; gnews_pt #23, Terra",
    "sources": [
@@ -2787,20 +2499,70 @@
     },
     {
      "source": "googlenews",
-     "title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2h0SVNOaDVITTFLOURFNzlXY2VFc3V6elpDOTJXbjdURXgzOVJEUXdtY0w0Y3BPcU9iUHYxUVVwLVBpM3JDbXNkcEJfNjNhQlNnUWktaVpqencybEYyeVlBQlNqYnBMUmpJcUw1b0t3cEFUZTJUVy03NXRyU0dvdC1BZ3F5VXVvNm5vdF96QkZIdw?oc=5",
-     "metric": "Entertainment #11, 5 outlets in cluster"
+     "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40WEx1YnBzd3d1clB2NTZNamZNTW9xVXNHUm5sN3Nlbnh4SkRISmVFX2hsczBhd0FOMHF0MnpRcjhCTjhleXpaeV9QMnBPYW9USHlpX1owd3VHR21YZFhYRE9HTm1ZNzhSRFM4SlRYY09BVTB5NFE?oc=5",
+     "metric": "Entertainment #7, 5 outlets in cluster"
     }
    ],
    "keys": [
     "los lobos"
    ],
-   "related_topics": []
+   "related_topics": [],
+   "footage": {
+    "query": "Los Lobos",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "hits": 25,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Los%20Lobos%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:Lobos_ibéricos_visitando_los_restos_de_un_potro_abatido,_Galicia.webm",
+       "https://commons.wikimedia.org/wiki/File:Point_Lobos_State_Natural_Reserve_2023.webm"
+      ],
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 30,
+      "url": "https://archive.org/search?query=title%3A%28Los%20Lobos%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/ecp1382-los-lobos-100226",
+       "https://archive.org/details/Iraq.El.Valle.De.Los.Lobos.Ze"
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 0,
+      "url": "https://images.nasa.gov/search?q=Los%20Lobos&page=1&media=video",
+      "examples": [],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "hits": 18,
+      "url": "https://www.loc.gov/film-and-videos/?q=Los%20Lobos",
+      "examples": [
+       "http://www.loc.gov/item/2024696660/",
+       "http://www.loc.gov/item/afc2022009_024/"
+      ],
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Los%20Lobos&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Los%20Lobos&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "high",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
   },
   {
-   "rank": 17,
+   "rank": 15,
    "topic": "Trump Signs",
-   "heat": 56.4,
+   "heat": 56.3,
    "status": "steady",
    "velocity": 0.0,
    "first_seen": "2026-12-31T21:22:11+00:00",
@@ -2887,10 +2649,55 @@
    "keys": [
     "trump signs"
    ],
-   "related_topics": []
+   "related_topics": [],
+   "footage": {
+    "query": "Trump Signs",
+    "checked": [
+     {
+      "source": "Wikimedia Commons (video)",
+      "error": "'query'",
+      "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
+     },
+     {
+      "source": "Internet Archive (movies)",
+      "hits": 464,
+      "url": "https://archive.org/search?query=title%3A%28Trump%20Signs%29&and[]=mediatype%3A%22movies%22",
+      "examples": [
+       "https://archive.org/details/TrumpSignsDeclarationTheCouncilOfTheHeathenShallBeBroughtToNought",
+       "https://archive.org/details/CSPAN_20261204_060100_POTUS_President_Trump_Signs_Bipartisan_Permitting_Reform_Bill_at_Interior..."
+      ],
+      "license_hint": "mixed: many public domain or CC, but uploads can be copyrighted; check each item's license/rights field"
+     },
+     {
+      "source": "NASA Image & Video Library (video)",
+      "hits": 4,
+      "url": "https://images.nasa.gov/search?q=Trump%20Signs&page=1&media=video",
+      "examples": [
+       "https://images.nasa.gov/details/NASA Minute Aug. 15, 2025",
+       "https://images.nasa.gov/details/Artemis Origins"
+      ],
+      "license_hint": "generally not copyrighted (US gov); no NASA endorsement implied; third-party content and logos excepted"
+     },
+     {
+      "source": "Library of Congress (film & video)",
+      "hits": 0,
+      "url": "https://www.loc.gov/film-and-videos/?q=Trump%20Signs",
+      "examples": [],
+      "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
+     }
+    ],
+    "to_verify": [
+     "DVIDS (US military public-domain video): https://www.dvidshub.net/search/?q=Trump%20Signs&filter%5Btype%5D=video (API needs a key; not auto-checked)",
+     "National Archives (NARA) catalog: https://catalog.archives.gov/search?q=Trump%20Signs&typeOfMaterials=Moving%20Images (API needs a key; not auto-checked)",
+     "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
+     "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
+    ],
+    "confidence": "high",
+    "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
+   }
   },
   {
-   "rank": 18,
+   "rank": 16,
    "topic": "Diógenes (footballer, born 2001)",
    "heat": 56.1,
    "status": "steady",
@@ -2992,9 +2799,119 @@
    "related_topics": []
   },
   {
-   "rank": 19,
+   "rank": 17,
+   "topic": "Georgia",
+   "heat": 52.8,
+   "status": "steady",
+   "velocity": 0.6,
+   "first_seen": "2026-12-05T23:23:47+00:00",
+   "days_trending": 2,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): travel, x; trending in 3 regions (MX, US, Worldwide); X trend US #3, 54,664 posts",
+   "sources": [
+    "travel",
+    "x"
+   ],
+   "regions": [
+    "MX",
+    "US",
+    "Worldwide"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 3
+   },
+   "entity": {
+    "qid": "Q1428",
+    "type": "other",
+    "description": "state of the United States of America",
+    "matched_via": "wikidata search 'Georgia' -> Georgia",
+    "url": "https://www.wikidata.org/wiki/Q1428"
+   },
+   "paradox_signals": [],
+   "best_channel": "go-there-instead",
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 90,
+     "strong": [
+      "travel",
+      "visa"
+     ],
+     "weak": [],
+     "angle_hint": "Travel news in 30s: what Georgia means for your trip, and the smarter place or route to pick instead"
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "Georgia",
+     "url": "https://x.com/search?q=Georgia",
+     "metric": "X trend MX #49, 54,664 posts"
+    },
+    {
+     "source": "x",
+     "title": "Georgia",
+     "url": "https://x.com/search?q=Georgia",
+     "metric": "X trend Worldwide #7, 54,664 posts"
+    },
+    {
+     "source": "x",
+     "title": "Georgia",
+     "url": "https://x.com/search?q=Georgia",
+     "metric": "X trend US #3, 54,664 posts"
+    },
+    {
+     "source": "travel",
+     "title": "Georgia (country)",
+     "url": "https://en.wikivoyage.org/wiki/Georgia_(country)",
+     "metric": "wikivoyage_top #40, 73 views"
+    },
+    {
+     "source": "travel",
+     "title": "Foreign minister: ‘EU uses visa-free travel as political tool against Georgia’",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0FWZXRiR2hveXprb2h0dndtckRjcUhFdWdaVGZrd2tyR0Y1LXEtdFhpWWNvYXNoa05ONTZORmxob3F4X1h0YVdoOG9lVTFvNE9wSTZaaEU5SXk4eU1ZekJLTWN1WDlfdmJ1T1FxZ2xaYnpvZHRIanZVeXlRWkN2X1VPaVhwaEE3R2ZHS08xNzRuendUOUlGSEJEd1pBdw?oc=5",
+     "metric": "gnews_visa #29, JAMnews"
+    }
+   ],
+   "keys": [
+    "georgia"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 18,
    "topic": "Avengers: Doomsday",
-   "heat": 53.1,
+   "heat": 52.3,
    "status": "steady",
    "velocity": 0.6,
    "first_seen": "2026-11-19T11:24:32+00:00",
@@ -3088,34 +3005,32 @@
    "related_topics": []
   },
   {
-   "rank": 20,
-   "topic": "Mojtaba Khamenei",
-   "heat": 52.2,
-   "status": "new",
-   "velocity": 0.6,
-   "first_seen": null,
-   "days_trending": 0,
+   "rank": 19,
+   "topic": "Spurs",
+   "heat": 52.0,
+   "status": "rising",
+   "velocity": 0.54,
+   "first_seen": "2026-12-04T20:45:09+00:00",
+   "days_trending": 7,
    "heat_yesterday": null,
-   "why_hot": "2 source(s): googletrends, x; trending in 3 regions (GB, US, Worldwide); GB: 200+ searches; X trend US #14, 8,713 posts",
+   "why_hot": "2 source(s): googlenews, googletrends; MX: 5000+ searches; Sports #20, 5 outlets in cluster",
    "sources": [
-    "googletrends",
-    "x"
+    "googlenews",
+    "googletrends"
    ],
    "regions": [
-    "GB",
-    "US",
-    "Worldwide"
+    "MX"
    ],
    "broad_appeal": {
     "n_sources": 2,
-    "n_regions": 3
+    "n_regions": 1
    },
    "entity": {
-    "qid": "Q2919350",
-    "type": "politician",
-    "description": "3rd Supreme Leader of Iran since 2026",
-    "matched_via": "wikidata search 'Mojtaba Khamenei' -> Mojtaba Khamenei",
-    "url": "https://www.wikidata.org/wiki/Q2919350"
+    "qid": "Q18741",
+    "type": "sports_team",
+    "description": "association football club in London, England",
+    "matched_via": "wikidata search 'Spurs' -> Tottenham Hotspur F.C.",
+    "url": "https://www.wikidata.org/wiki/Q18741"
    },
    "paradox_signals": [],
    "best_channel": null,
@@ -3141,7 +3056,9 @@
     "silver-paradox": {
      "score": 0,
      "strong": [],
-     "weak": [],
+     "weak": [
+      "history"
+     ],
      "angle_hint": null
     },
     "chess-blunder-club": {
@@ -3159,31 +3076,31 @@
    },
    "links": [
     {
-     "source": "x",
-     "title": "Mojtaba Khamenei",
-     "url": "https://x.com/search?q=Mojtaba%20Khamenei",
-     "metric": "X trend Worldwide #14, 8,713 posts"
-    },
-    {
-     "source": "x",
-     "title": "Mojtaba Khamenei",
-     "url": "https://x.com/search?q=Mojtaba%20Khamenei",
-     "metric": "X trend US #14, 8,713 posts"
+     "source": "googletrends",
+     "title": "wizards - spurs",
+     "url": "https://trends.google.com/trends/explore?geo=MX&q=wizards%20-%20spurs",
+     "metric": "MX: 5000+ searches"
     },
     {
      "source": "googletrends",
-     "title": "mojtaba khamenei",
-     "url": "https://trends.google.com/trends/explore?geo=GB&q=mojtaba%20khamenei",
-     "metric": "GB: 200+ searches"
+     "title": "spurs",
+     "url": "https://trends.google.com/trends/explore?geo=MX&q=spurs",
+     "metric": "MX: 500+ searches"
+    },
+    {
+     "source": "googlenews",
+     "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
+     "metric": "Sports #20, 5 outlets in cluster"
     }
    ],
    "keys": [
-    "mojtaba khamenei"
+    "spurs"
    ],
    "related_topics": []
   },
   {
-   "rank": 21,
+   "rank": 20,
    "topic": "Clint Eastwood",
    "heat": 51.5,
    "status": "steady",
@@ -3285,6 +3202,101 @@
    "related_topics": []
   },
   {
+   "rank": 21,
+   "topic": "Mojtaba Khamenei",
+   "heat": 51.4,
+   "status": "steady",
+   "velocity": 0.6,
+   "first_seen": "2027-01-01T23:24:08+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googletrends, x; trending in 3 regions (GB, US, Worldwide); GB: 200+ searches; X trend US #14, 8,713 posts",
+   "sources": [
+    "googletrends",
+    "x"
+   ],
+   "regions": [
+    "GB",
+    "US",
+    "Worldwide"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 3
+   },
+   "entity": {
+    "qid": "Q2919350",
+    "type": "politician",
+    "description": "3rd Supreme Leader of Iran since 2026",
+    "matched_via": "wikidata search 'Mojtaba Khamenei' -> Mojtaba Khamenei",
+    "url": "https://www.wikidata.org/wiki/Q2919350"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "Mojtaba Khamenei",
+     "url": "https://x.com/search?q=Mojtaba%20Khamenei",
+     "metric": "X trend Worldwide #14, 8,713 posts"
+    },
+    {
+     "source": "x",
+     "title": "Mojtaba Khamenei",
+     "url": "https://x.com/search?q=Mojtaba%20Khamenei",
+     "metric": "X trend US #14, 8,713 posts"
+    },
+    {
+     "source": "googletrends",
+     "title": "mojtaba khamenei",
+     "url": "https://trends.google.com/trends/explore?geo=GB&q=mojtaba%20khamenei",
+     "metric": "GB: 200+ searches"
+    }
+   ],
+   "keys": [
+    "mojtaba khamenei"
+   ],
+   "related_topics": []
+  },
+  {
    "rank": 22,
    "topic": "Nochevieja",
    "heat": 51.2,
@@ -3379,13 +3391,13 @@
   {
    "rank": 23,
    "topic": "Wentz",
-   "heat": 49.9,
-   "status": "new",
+   "heat": 51.1,
+   "status": "steady",
    "velocity": 0.6,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2027-01-01T23:24:08+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #16, 5,213 posts; Sports #15, 5 outlets in cluster",
+   "why_hot": "2 source(s): googlenews, x; trending in 2 regions (US, Worldwide); X trend US #16, 5,213 posts; Sports #12, 5 outlets in cluster",
    "sources": [
     "googlenews",
     "x"
@@ -3462,7 +3474,7 @@
      "source": "googlenews",
      "title": "Minnesota Vikings waive QB Carson Wentz",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3d3ZkRVQnJVM2FmT2VMb3pfcDFWbHVxQzdjcFRoVy1FeWQ1dW5aY2NKQVNHQm9vZ2JONU5jUEhaTzJvUC13QlpVZWxXNkxWal9MWm40U3ZKVG9ZbE5Lb1l0dDZCTG9ELXUyazQxMjNhVG1uUjVQckRWMmcza1l3UmI5bzJBQQ?oc=5",
-     "metric": "Sports #15, 5 outlets in cluster"
+     "metric": "Sports #12, 5 outlets in cluster"
     }
    ],
    "keys": [
@@ -3566,110 +3578,14 @@
   },
   {
    "rank": 25,
-   "topic": "Ahsoka",
-   "heat": 49.6,
-   "status": "new",
-   "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googletrends, youtube; US: 2000+ searches; YouTube most popular US/overall #2: 2,685,543 views, 22h old, Star Wars",
-   "sources": [
-    "googletrends",
-    "youtube"
-   ],
-   "regions": [
-    "US"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 1
-   },
-   "entity": null,
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [
-      "robots"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "googletrends",
-     "title": "ahsoka",
-     "url": "https://trends.google.com/trends/explore?geo=US&q=ahsoka",
-     "metric": "US: 2000+ searches"
-    },
-    {
-     "source": "youtube",
-     "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
-     "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-     "metric": "YouTube most popular US/overall #2: 2,685,543 views, 22h old, Star Wars"
-    },
-    {
-     "source": "youtube",
-     "title": "Star Wars Ahsoka Season 2 | Official Extended Trailer | Disney+",
-     "url": "https://www.youtube.com/watch?v=sOw8hL-19FM",
-     "metric": "YouTube most popular US/overall #14: 147,110 views, 10h old, Star Wars Coffee"
-    },
-    {
-     "source": "youtube",
-     "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-     "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-     "metric": "YouTube most popular US/overall #11: 41,182 views, 4h old, Star Wars Theory"
-    }
-   ],
-   "keys": [
-    "ahsoka"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 26,
    "topic": "James Pearce Jr.",
-   "heat": 49.1,
+   "heat": 49.6,
    "status": "steady",
    "velocity": 1.0,
    "first_seen": "2027-01-01T06:45:20+00:00",
    "days_trending": 1,
    "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 277.9x vs prior 4-day avg; 56,488 views, 277.9x vs prior 4-day avg; Sports #30, 5 outlets in cluster",
+   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 277.9x vs prior 4-day avg; 56,488 views, 277.9x vs prior 4-day avg; Sports #29, 5 outlets in cluster",
    "sources": [
     "googlenews",
     "wikipedia"
@@ -3737,7 +3653,7 @@
      "source": "googlenews",
      "title": "James Pearce Jr. Released by Falcons After Reportedly Injuring Za'Darius Smith in Fight",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenMwN0RjR1FBc3lwVmR5TXJpaGtaTjRKUF8ybDVwR2VHWThkZm1hS3FKbk13Y0dlSGxrejh1c2t6RG9sd1BvVEkwWTBHbVB4VDdWTTAzcVZKdl91SVJRMlpqSlVESUw3eVloSW40S1Q5cXNISVFKM1BEd1lxZkRXMWtaa1lnWUI1YUNTUkpNMGloX3V2aUtOeWVlWHMybDhidy1IMGFuNWVjSW5OTURManNUeUE2VHZSQVdyRmw5NjEwdw?oc=5",
-     "metric": "Sports #30, 5 outlets in cluster"
+     "metric": "Sports #29, 5 outlets in cluster"
     }
    ],
    "keys": [
@@ -3746,15 +3662,210 @@
    "related_topics": []
   },
   {
+   "rank": 26,
+   "topic": "Ahsoka",
+   "heat": 49.4,
+   "status": "steady",
+   "velocity": 0.0,
+   "first_seen": "2027-01-01T23:24:08+00:00",
+   "days_trending": 1,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googletrends, youtube; US: 2000+ searches; YouTube most popular US/overall #2: 2,692,286 views, 22h old, Star Wars",
+   "sources": [
+    "googletrends",
+    "youtube"
+   ],
+   "regions": [
+    "US"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": null,
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [
+      "robots"
+     ],
+     "weak": [],
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googletrends",
+     "title": "ahsoka",
+     "url": "https://trends.google.com/trends/explore?geo=US&q=ahsoka",
+     "metric": "US: 2000+ searches"
+    },
+    {
+     "source": "youtube",
+     "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
+     "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
+     "metric": "YouTube most popular US/overall #2: 2,692,286 views, 22h old, Star Wars"
+    },
+    {
+     "source": "youtube",
+     "title": "Star Wars Ahsoka Season 2 | Official Extended Trailer | Disney+",
+     "url": "https://www.youtube.com/watch?v=sOw8hL-19FM",
+     "metric": "YouTube most popular US/overall #17: 147,609 views, 10h old, Star Wars Coffee"
+    },
+    {
+     "source": "youtube",
+     "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
+     "url": "https://www.youtube.com/watch?v=7efluElb2sY",
+     "metric": "YouTube most popular US/overall #5: 43,519 views, 4h old, Star Wars Theory"
+    },
+    {
+     "source": "youtube",
+     "title": "HOLY. FINAL AHSOKA TRAILER FULL BREAKDOWN",
+     "url": "https://www.youtube.com/watch?v=YEdzKs1okEE",
+     "metric": "YouTube most popular US/overall #14: 10,794 views, 2h old, EckhartsLadder"
+    }
+   ],
+   "keys": [
+    "ahsoka"
+   ],
+   "related_topics": []
+  },
+  {
    "rank": 27,
+   "topic": "Bengals",
+   "heat": 49.2,
+   "status": "steady",
+   "velocity": 0.0,
+   "first_seen": "2026-11-24T11:19:40+00:00",
+   "days_trending": 7,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googlenews, x; X trend MX #45, 86,729 posts; Sports #9, 5 outlets in cluster",
+   "sources": [
+    "googlenews",
+    "x"
+   ],
+   "regions": [
+    "MX"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": {
+    "qid": "Q5120218",
+    "type": "other",
+    "description": "defunct American football team (1937–1941)",
+    "matched_via": "wikidata search 'Bengals' -> Cincinnati Bengals",
+    "url": "https://www.wikidata.org/wiki/Q5120218"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "x",
+     "title": "Bengals",
+     "url": "https://x.com/search?q=Bengals",
+     "metric": "X trend MX #45, 86,729 posts"
+    },
+    {
+     "source": "googlenews",
+     "title": "What Bengals beating Ravens means for the Patriots’ playoff outlook",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZy1hUjBYa2FjUkR6eUpSaklPVDNKbHFUS2hja2pKRGFQYjljcnY1X0xaUVZRSDFicnl2cTB3anRxSGp5MlVrUzN1cE5nbldUb2lVem9xOEtfZXV4MTVnMXlCV0JHMHFhcnJ1Z3BZZUdjajFCWTBEdFpUSGZyWEZ1czVDMzh0dGhXQk5zcVVjQWZoN0tp?oc=5",
+     "metric": "Sports #9, 5 outlets in cluster"
+    },
+    {
+     "source": "googlenews",
+     "title": "Ja’Marr surpasses Jerry Rice in remarkable performance as Bengals beat Ravens",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONjZpVEFOQ3Rpb3gyMUdTcklGNWxFUTVyYWcxc083bndnZ3FfcHZyd2o3Z05oSW9HaEwtUnpqSnFZTnM1R0laZ2FjUVoxN3dUUVdSYlRremw1YWNWdHVtRTdPMFZUOWFBYjJaTk1QVGJwRlRtd1hjWXVkblFhU3RwaTctX0VFZ2o1dlBVOGN5ek9uUWoyeFhueU95ekd6TVNuYzBYREhR?oc=5",
+     "metric": "Sports #19, 5 outlets in cluster"
+    }
+   ],
+   "keys": [
+    "bengals"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 28,
    "topic": "Auld Lang Syne",
-   "heat": 48.8,
+   "heat": 49.0,
    "status": "cooling",
    "velocity": 1.0,
    "first_seen": "2027-01-01T06:45:20+00:00",
    "days_trending": 1,
    "heat_yesterday": null,
-   "why_hot": "2 source(s): wikipedia, youtube; Wikipedia views 8.4x vs prior 4-day avg; 73,504 views, 8.4x vs prior 4-day avg; YouTube most popular US/overall #23: 589,775 views, 128h old, Rosemary Siemens",
+   "why_hot": "2 source(s): wikipedia, youtube; Wikipedia views 8.4x vs prior 4-day avg; 73,504 views, 8.4x vs prior 4-day avg; YouTube most popular US/overall #24: 590,202 views, 129h old, Rosemary Siemens",
    "sources": [
     "wikipedia",
     "youtube"
@@ -3822,101 +3933,11 @@
      "source": "youtube",
      "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
      "url": "https://www.youtube.com/watch?v=NS0F7R47LKU",
-     "metric": "YouTube most popular US/overall #23: 589,775 views, 128h old, Rosemary Siemens"
+     "metric": "YouTube most popular US/overall #24: 590,202 views, 129h old, Rosemary Siemens"
     }
    ],
    "keys": [
     "auld lang syne"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 28,
-   "topic": "Raúl Castro",
-   "heat": 48.5,
-   "status": "cooling",
-   "velocity": 0.6,
-   "first_seen": "2026-12-29T06:59:23+00:00",
-   "days_trending": 4,
-   "heat_yesterday": 24.7,
-   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 0.4x vs prior 4-day avg; trending in 2 regions (BR, es-wiki); wiki_es #33, 5,476 views, 0.4x vs prior-days avg; gnews_pt #11, BBC",
-   "sources": [
-    "googlenews",
-    "wikipedia"
-   ],
-   "regions": [
-    "BR",
-    "es-wiki"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 2
-   },
-   "entity": {
-    "qid": "Q19298980",
-    "type": "athlete",
-    "description": "Uruguayan water polo player",
-    "matched_via": "wikidata search 'Raúl Castro' -> Raúl Castro",
-    "url": "https://www.wikidata.org/wiki/Q19298980"
-   },
-   "paradox_signals": [
-    "secret"
-   ],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "googlenews",
-     "title": "Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UR2dUYm5kanFpN0hHVkFqVERQWXdKaDJRaGtweHV2b0Q1akI2dzNYeUhGT0ptR0RQZ19uMlU0ZDdrZFZxSndRbjk4MUVwbUNoQ0ZkNnNRa2hsRDRIdEJyeGNnc9IBaEFVX3lxTE10ZGU5OHowa2Zic0poUm9nYTdRMnU5UklpaG10QnhRQzN1YW9abW94UkJDS05UV1Bkajhhdk5lcnp0eXpKdk1kaGd0ZmNCWTJmYXlJM1VTMGQ1R2VQV2pKNnJrcnNIa1hS?oc=5",
-     "metric": "gnews_pt #11, BBC"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Raúl Castro",
-     "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-     "metric": "wiki_es #33, 5,476 views, 0.4x vs prior-days avg"
-    }
-   ],
-   "keys": [
-    "raul castro"
    ],
    "related_topics": []
   },
@@ -3927,7 +3948,7 @@
    "status": "steady",
    "velocity": 0.0,
    "first_seen": "2026-11-19T11:24:32+00:00",
-   "days_trending": 7,
+   "days_trending": 8,
    "heat_yesterday": 21.8,
    "why_hot": "2 source(s): googlenews, x; X trend MX #13, 3,230 posts; gnews_es #1, UN News",
    "sources": [
@@ -4004,14 +4025,193 @@
   },
   {
    "rank": 30,
+   "topic": "Raúl Castro",
+   "heat": 48.3,
+   "status": "cooling",
+   "velocity": 0.6,
+   "first_seen": "2026-12-29T06:59:23+00:00",
+   "days_trending": 4,
+   "heat_yesterday": 24.7,
+   "why_hot": "2 source(s): googlenews, wikipedia; Wikipedia views 0.4x vs prior 4-day avg; trending in 2 regions (BR, es-wiki); wiki_es #33, 5,476 views, 0.4x vs prior-days avg; gnews_pt #12, BBC",
+   "sources": [
+    "googlenews",
+    "wikipedia"
+   ],
+   "regions": [
+    "BR",
+    "es-wiki"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 2
+   },
+   "entity": {
+    "qid": "Q19298980",
+    "type": "athlete",
+    "description": "Uruguayan water polo player",
+    "matched_via": "wikidata search 'Raúl Castro' -> Raúl Castro",
+    "url": "https://www.wikidata.org/wiki/Q19298980"
+   },
+   "paradox_signals": [
+    "secret"
+   ],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googlenews",
+     "title": "Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UR2dUYm5kanFpN0hHVkFqVERQWXdKaDJRaGtweHV2b0Q1akI2dzNYeUhGT0ptR0RQZ19uMlU0ZDdrZFZxSndRbjk4MUVwbUNoQ0ZkNnNRa2hsRDRIdEJyeGNncw?oc=5",
+     "metric": "gnews_pt #12, BBC"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Raúl Castro",
+     "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro",
+     "metric": "wiki_es #33, 5,476 views, 0.4x vs prior-days avg"
+    }
+   ],
+   "keys": [
+    "raul castro"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 31,
+   "topic": "Pasadena",
+   "heat": 47.7,
+   "status": "new",
+   "velocity": 0.0,
+   "first_seen": null,
+   "days_trending": 0,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googlenews, x; X trend US #35, 7,826 posts; Sports #1, 5 outlets in cluster",
+   "sources": [
+    "googlenews",
+    "x"
+   ],
+   "regions": [
+    "US"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": {
+    "qid": "Q485176",
+    "type": "other",
+    "description": "city in Los Angeles County, California, United States",
+    "matched_via": "wikidata search 'Pasadena' -> Pasadena",
+    "url": "https://www.wikidata.org/wiki/Q485176"
+   },
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "googlenews",
+     "title": "Rose Bowl postponed to Saturday amid massive rain in Pasadena",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUNBWW5uWlR3dVlCWTc3ekVOQ1ppSlpZdUJGS29UU0JVeFBmdWxBR3VYSmpXVlVwemIzRDVkcWFxUGdwU3RfZFVoamFHUmV3ajYxUTNRMGwtRDFXUWNJSW9SZUlPZHgyR29IM1JZcFF1Y3d4RGhjbmhCQ2J4a28yTWlMY1hhNkE2MFBTN0xuazB4akhWLUhRVGRtbTV1WlVrdnZjZFE0dFBtQ0swbGc?oc=5",
+     "metric": "Sports #1, 5 outlets in cluster"
+    },
+    {
+     "source": "x",
+     "title": "Pasadena",
+     "url": "https://x.com/search?q=Pasadena",
+     "metric": "X trend US #35, 7,826 posts"
+    }
+   ],
+   "keys": [
+    "pasadena"
+   ],
+   "related_topics": [
+    "Rose Bowl"
+   ]
+  },
+  {
+   "rank": 32,
    "topic": "Año Viejo",
-   "heat": 46.9,
+   "heat": 47.0,
    "status": "steady",
    "velocity": 0.0,
    "first_seen": "2026-12-31T23:25:51+00:00",
    "days_trending": 2,
    "heat_yesterday": 40.9,
-   "why_hot": "2 source(s): x, youtube; X trend MX #41, 13,501 posts; YouTube most popular US/overall #7: 2,451,957 views, 33h old, jostland.",
+   "why_hot": "2 source(s): x, youtube; X trend MX #41, 13,501 posts; YouTube most popular US/overall #7: 2,453,409 views, 33h old, jostland.",
    "sources": [
     "x",
     "youtube"
@@ -4081,7 +4281,7 @@
      "source": "youtube",
      "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
      "url": "https://www.youtube.com/watch?v=EH3CO7DrpnI",
-     "metric": "YouTube most popular US/overall #7: 2,451,957 views, 33h old, jostland."
+     "metric": "YouTube most popular US/overall #7: 2,453,409 views, 33h old, jostland."
     }
    ],
    "keys": [
@@ -4090,18 +4290,18 @@
    "related_topics": []
   },
   {
-   "rank": 31,
-   "topic": "Bengals",
-   "heat": 46.8,
+   "rank": 33,
+   "topic": "Jensen Huang",
+   "heat": 46.1,
    "status": "steady",
    "velocity": 0.0,
-   "first_seen": "2026-11-24T11:19:40+00:00",
-   "days_trending": 7,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, x; X trend MX #45, 86,729 posts; Sports #14, 5 outlets in cluster",
+   "first_seen": "2026-11-18T08:15:04+00:00",
+   "days_trending": 40,
+   "heat_yesterday": 45.5,
+   "why_hot": "2 source(s): factcheck, googlenews; gnews_es #11, CNN en Español",
    "sources": [
-    "googlenews",
-    "x"
+    "factcheck",
+    "googlenews"
    ],
    "regions": [
     "MX"
@@ -4111,11 +4311,11 @@
     "n_regions": 1
    },
    "entity": {
-    "qid": "Q5120218",
-    "type": "other",
-    "description": "defunct American football team (1937–1941)",
-    "matched_via": "wikidata search 'Bengals' -> Cincinnati Bengals",
-    "url": "https://www.wikidata.org/wiki/Q5120218"
+    "qid": "Q305177",
+    "type": "person",
+    "description": "Taiwanese-American entrepreneur and business executive; co-founder, President and CEO of Nvidia (born 1963)",
+    "matched_via": "wikidata search 'Jensen Huang' -> Jensen Huang",
+    "url": "https://www.wikidata.org/wiki/Q305177"
    },
    "paradox_signals": [],
    "best_channel": null,
@@ -4159,31 +4359,25 @@
    },
    "links": [
     {
-     "source": "x",
-     "title": "Bengals",
-     "url": "https://x.com/search?q=Bengals",
-     "metric": "X trend MX #45, 86,729 posts"
+     "source": "googlenews",
+     "title": "Jensen Huang obligó a Washington a tomarse en serio el asunto de China. Ahora llegan las consecuencias",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT3hrSHFmamtmNTQzUTRvWkF6bGlOX0FnMURuUWIwMHk0VEpBSTZpVWdxaC0zeUxYYjJ3dXp3ZUNfRHhINHhjQWtxSXRYakx4aTJ4MjB4cXZIQng5VEs5WllCR1VhTHc1ZHI5TWRFMTlFVVZUUE5TTVg0VUJ5NThGOXl6TlVFbk5lcVJoRG1JOTI5bENTcTlKaUhFZUVuUHM?oc=5",
+     "metric": "gnews_es #11, CNN en Español"
     },
     {
-     "source": "googlenews",
-     "title": "Ja’Marr surpasses Jerry Rice in remarkable performance as Bengals beat Ravens",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONjZpVEFOQ3Rpb3gyMUdTcklGNWxFUTVyYWcxc083bndnZ3FfcHZyd2o3Z05oSW9HaEwtUnpqSnFZTnM1R0laZ2FjUVoxN3dUUVdSYlRremw1YWNWdHVtRTdPMFZUOWFBYjJaTk1QVGJwRlRtd1hjWXVkblFhU3RwaTctX0VFZ2o1dlBVOGN5ek9uUWoyeFhueU95ekd6TVNuYzBYREhR?oc=5",
-     "metric": "Sports #14, 5 outlets in cluster"
-    },
-    {
-     "source": "googlenews",
-     "title": "What Bengals beating Ravens means for the Patriots’ playoff outlook",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZy1hUjBYa2FjUkR6eUpSaklPVDNKbHFUS2hja2pKRGFQYjljcnY1X0xaUVZRSDFicnl2cTB3anRxSGp5MlVrUzN1cE5nbldUb2lVem9xOEtfZXV4MTVnMXlCV0JHMHFhcnJ1Z3BZZUdjajFCWTBEdFpUSGZyWEZ1czVDMzh0dGhXQk5zcVVjQWZoN0tp?oc=5",
-     "metric": "Sports #24, 5 outlets in cluster"
+     "source": "factcheck",
+     "title": "Jensen Huang testimony: Comparing his comments now and then",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzRpVjdDR0U5OGkxR2VqVFZFZ1hrVXdya092SUpPNHNocHo0N1BOZm9KLTVGbjR3TXQ1ODM2V3A3VGlTbFk0M1NLdlFUWlhWMlZ5QXNoYjBpRXRyTWpCaGpfX1VSbUV4TC1QMEpTZUVxNlZnRzV0QncwWGNNTUNoamtVMjF3X0kyVmo1TXhRSlBVa3lY?oc=5",
+     "metric": "politifact #10, PolitiFact"
     }
    ],
    "keys": [
-    "bengals"
+    "jensen huang"
    ],
    "related_topics": []
   },
   {
-   "rank": 32,
+   "rank": 34,
    "topic": "Brasil",
    "heat": 45.9,
    "status": "cooling",
@@ -4280,7 +4474,7 @@
    ]
   },
   {
-   "rank": 33,
+   "rank": 35,
    "topic": "Cuba Strikes",
    "heat": 45.9,
    "status": "cooling",
@@ -4374,116 +4568,15 @@
    "related_topics": []
   },
   {
-   "rank": 34,
-   "topic": "South Korea",
-   "heat": 44.7,
-   "status": "steady",
-   "velocity": 0.0,
-   "first_seen": "2026-11-18T08:12:45+00:00",
-   "days_trending": 27,
-   "heat_yesterday": 39.3,
-   "why_hot": "3 source(s): factcheck, googlenews, travel; Business #29, 5 outlets in cluster",
-   "sources": [
-    "factcheck",
-    "googlenews",
-    "travel"
-   ],
-   "regions": [],
-   "broad_appeal": {
-    "n_sources": 3,
-    "n_regions": 0
-   },
-   "entity": {
-    "qid": "Q884",
-    "type": "other",
-    "description": "country in East Asia",
-    "matched_via": "wikidata search 'South Korea' -> South Korea",
-    "url": "https://www.wikidata.org/wiki/Q884"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [
-      "visa"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [
-      "ai"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "factcheck",
-     "title": "Video shows helicopters in South Korea, not Cuba",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ma2JYbWJMMG14eGZKRmFKMEYtTHhiUkxnQk1ZT0MxVC1aVlAzYUdTXzhwSTNvcnoyRFQ4S29sZVl2RVVyQS1hOWJnS0hkUVdYYXNEdVJZMkQ?oc=5",
-     "metric": "afp_factcheck #16, AFP Fact Check"
-    },
-    {
-     "source": "googlenews",
-     "title": "Global AI boom fuels South Korea's fastest export growth in 53 years",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelJfMVBZSDFCTHI2UXhVeTVsVFdSMnotMHpGWXBzNWgtNnA2SGp2MExEYWJ6ODgwMjdGN0lhN1hCdC1Bd3NTR3BxVVQ4a1BKSzFGeUpQVmVUcWhHVVBvZFZHQVJXVkxHWGRkZGZ0TUVHVF9mR0JvQjl6SHJzeE1NYkdzeUYxTHFkZGY2NjZ0NVJkVklUM0F1cXprOXRHRmlJQWI5TzlB?oc=5",
-     "metric": "Business #29, 5 outlets in cluster"
-    },
-    {
-     "source": "travel",
-     "title": "South Korea Eases Visa Rules for Indians Holding Three Premium Credit Cards from January 2027",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHVVMm9PbXlGbHRnRWlSRjI2ZUtLVHFhNEJwU2JxS3VtNUhqbFhETUJDT3VLN1I1eURrcnM4RTYwbmM1MUstUTNMbjVxYVpXOTM4SW1SaTBLUlFkTHJFT2poUklzRjExUWhxX1lFZUkwUnN2T1NWYjRtTXFmTGpIUGNiTVhTbTRrd0c1WFFWUHZuLTAxSXF0TFdSWmxZdw?oc=5",
-     "metric": "gnews_visa #33, IndianEagle"
-    }
-   ],
-   "keys": [
-    "south korea"
-   ],
-   "related_topics": [
-    "2027",
-    "2027"
-   ]
-  },
-  {
-   "rank": 35,
+   "rank": 36,
    "topic": "Al Jazeera",
-   "heat": 43.0,
-   "status": "new",
+   "heat": 42.9,
+   "status": "steady",
    "velocity": 0.6,
    "first_seen": "2026-12-25T23:24:57+00:00",
-   "days_trending": 1,
+   "days_trending": 2,
    "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, googletrends; trending in 2 regions (GB, US); US: 500+ searches; World #28, 5 outlets in cluster",
+   "why_hot": "2 source(s): googlenews, googletrends; trending in 2 regions (GB, US); US: 500+ searches; World #27, 5 outlets in cluster",
    "sources": [
     "googlenews",
     "googletrends"
@@ -4567,7 +4660,7 @@
      "source": "googlenews",
      "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
-     "metric": "World #28, 5 outlets in cluster"
+     "metric": "World #27, 5 outlets in cluster"
     }
    ],
    "keys": [
@@ -4576,13 +4669,13 @@
    "related_topics": []
   },
   {
-   "rank": 36,
+   "rank": 37,
    "topic": "Megan Bayne",
-   "heat": 42.0,
-   "status": "new",
+   "heat": 41.2,
+   "status": "steady",
    "velocity": 0.6,
-   "first_seen": null,
-   "days_trending": 0,
+   "first_seen": "2027-01-01T23:24:08+00:00",
+   "days_trending": 1,
    "heat_yesterday": null,
    "why_hot": "2 source(s): googletrends, x; trending in 2 regions (US, Worldwide); US: 200+ searches; X trend US #7, 1,487 posts",
    "sources": [
@@ -4670,188 +4763,7 @@
    "related_topics": []
   },
   {
-   "rank": 37,
-   "topic": "Reino Unido",
-   "heat": 42.0,
-   "status": "new",
-   "velocity": 0.0,
-   "first_seen": null,
-   "days_trending": 0,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): chess, googlenews; gnews_pt #14, UOL Notícias",
-   "sources": [
-    "chess",
-    "googlenews"
-   ],
-   "regions": [
-    "BR"
-   ],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 1
-   },
-   "entity": {
-    "qid": "Q145",
-    "type": "other",
-    "description": "island country in north-west Europe",
-    "matched_via": "wikidata search 'Reino Unido' -> United Kingdom",
-    "url": "https://www.wikidata.org/wiki/Q145"
-   },
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [
-      "ajedrez"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "googlenews",
-     "title": "Reino Unido anuncia retirada de pessoal diplomático do Irã",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV1ZqakY1cmNrV3ZnOVU3T1ltVnNUTmFGd29iVlRRM1EtUXRDUnhBRmltYzY5VlpyREdFa3JieHk0Vm9PU0RlVHh5UjgycnBnLVZ2blV6X0VyWkcxb2owSElEalRHRVlHUktSamF1RVNmanhCX3J4VVc2TEtFSTJ6ckFLTVUwemhycmFBZWl4N0RISUVhN1VqUzQydGpJTjR0VnkxTnhFamFyVl92ZFIxa0tsNm1GVjJLNEcweE5LRQ?oc=5",
-     "metric": "gnews_pt #14, UOL Notícias"
-    },
-    {
-     "source": "chess",
-     "title": "Bodhana Sivanandan, la niña prodigio del ajedrez que se ha convertido en una cuestión de Estado en Reino Unido",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pWDZrcmo0TnVIaldxNTZZMER6QTZYV2l5RVFJLW9fUnExekJ6bm50c3MwOWctYVREZXVDbG44Q1FaekJubUkxVFJBSWp4ZGREMHA5UGdiSHdaV2Mtb0pNNEk1ZFBjVlJHRUg2VGM2cXY2ZGx1cGQ0Q3ZWLV_SAXxBVV95cUxNdmpNNDlqSVlxV1VhOGhWa3ZDNE0xdzZENVBFcDlaWnctdTZCd0RMazJieXZtX25PWUNvR2ZEQ3ZMQ00zdmpPVFRSb29TTk9TUjZIdzdVY0pqMFVOR3VHSUgxY2tyMkRTTDRreElSU3lId0VfUnN5T25MaVJx?oc=5",
-     "metric": "gnews_ajedrez_es #4, El Mundo"
-    }
-   ],
-   "keys": [
-    "reino unido"
-   ],
-   "related_topics": [
-    "Ajedrez",
-    "Bodhana Sivanandan"
-   ]
-  },
-  {
    "rank": 38,
-   "topic": "Galaxy S27 Ultra",
-   "heat": 37.3,
-   "status": "steady",
-   "velocity": 0.0,
-   "first_seen": "2026-11-23T11:23:01+00:00",
-   "days_trending": 12,
-   "heat_yesterday": null,
-   "why_hot": "2 source(s): googlenews, youtube; Technology #25, 5 outlets in cluster; YouTube most popular US/science-tech #14: 13,130,516 views, 55h old, Sprunki Land",
-   "sources": [
-    "googlenews",
-    "youtube"
-   ],
-   "regions": [],
-   "broad_appeal": {
-    "n_sources": 2,
-    "n_regions": 0
-   },
-   "entity": null,
-   "paradox_signals": [],
-   "best_channel": null,
-   "channel_fit": {
-    "go-there-instead": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "intern-broke-it": {
-     "score": 0,
-     "strong": [
-      "leak"
-     ],
-     "weak": [],
-     "angle_hint": null,
-     "note": "only one strong keyword, and only in headlines"
-    },
-    "plan-not-panic": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "silver-paradox": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "chess-blunder-club": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    },
-    "military-unclassified": {
-     "score": 0,
-     "strong": [],
-     "weak": [],
-     "angle_hint": null
-    }
-   },
-   "links": [
-    {
-     "source": "youtube",
-     "title": "Samsung Galaxy S27 Ultra Cobalt Violet 📱🔥 #trend  #tiktok #usa",
-     "url": "https://www.youtube.com/watch?v=YGUkVRlaG9A",
-     "metric": "YouTube most popular US/science-tech #14: 13,130,516 views, 55h old, Sprunki Land"
-    },
-    {
-     "source": "youtube",
-     "title": "Samsung Galaxy S27 Ultra Cobalt Violet📱🔥#noads #tiktok #usa Part 19",
-     "url": "https://www.youtube.com/watch?v=x1UdWmaf4bw",
-     "metric": "YouTube most popular US/science-tech #34: 5,664,977 views, 97h old, MR Latte Green"
-    },
-    {
-     "source": "googlenews",
-     "title": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVpJWXB4TlBNWjV4WXBuaHNkcXUtUlMzYzhpUUNpQUVnYnlkSUVSN2xVTHFFZ0l2SkFQM2dvWEdMMGRKTjBQTEI0MFh3NXJCVUdkdGdQck9hRE9XellIOTNEUldTS3QzbU5ockJvdnF6Y3JrM01DLXh2LW5EMXRxNnZB?oc=5",
-     "metric": "Technology #25, 5 outlets in cluster"
-    }
-   ],
-   "keys": [
-    "galaxy s27 ultra"
-   ],
-   "related_topics": []
-  },
-  {
-   "rank": 39,
    "topic": "Plane Crash",
    "heat": 37.2,
    "status": "steady",
@@ -4941,41 +4853,123 @@
    "related_topics": []
   },
   {
-   "rank": 40,
-   "topic": "Northern Lights",
-   "heat": 36.3,
+   "rank": 39,
+   "topic": "Galaxy S27 Ultra",
+   "heat": 36.7,
    "status": "steady",
    "velocity": 0.0,
-   "first_seen": "2026-12-13T23:22:38+00:00",
-   "days_trending": 11,
-   "heat_yesterday": 41.4,
-   "why_hot": "2 source(s): factcheck, googlenews; Science #18, 5 outlets in cluster",
+   "first_seen": "2026-11-23T11:23:01+00:00",
+   "days_trending": 12,
+   "heat_yesterday": null,
+   "why_hot": "2 source(s): googlenews, youtube; Technology #26, 5 outlets in cluster; YouTube most popular US/science-tech #14: 13,132,640 views, 55h old, Sprunki Land",
    "sources": [
-    "factcheck",
-    "googlenews"
+    "googlenews",
+    "youtube"
    ],
    "regions": [],
    "broad_appeal": {
     "n_sources": 2,
     "n_regions": 0
    },
-   "entity": {
-    "qid": "Q169976",
-    "type": "other",
-    "description": "1995 novel by Philip Pullman",
-    "matched_via": "wikidata search 'Northern Lights' -> Northern Lights",
-    "url": "https://www.wikidata.org/wiki/Q169976"
-   },
+   "entity": null,
    "paradox_signals": [],
-   "best_channel": "go-there-instead",
+   "best_channel": null,
    "channel_fit": {
     "go-there-instead": {
-     "score": 45,
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "intern-broke-it": {
+     "score": 0,
      "strong": [
-      "northern lights"
+      "leak"
      ],
      "weak": [],
-     "angle_hint": "Skip the famous one, go here instead: a Northern Lights alternative with fewer crowds"
+     "angle_hint": null,
+     "note": "only one strong keyword, and only in headlines"
+    },
+    "plan-not-panic": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "silver-paradox": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "chess-blunder-club": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    },
+    "military-unclassified": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
+    }
+   },
+   "links": [
+    {
+     "source": "youtube",
+     "title": "Samsung Galaxy S27 Ultra Cobalt Violet 📱🔥 #trend  #tiktok #usa",
+     "url": "https://www.youtube.com/watch?v=YGUkVRlaG9A",
+     "metric": "YouTube most popular US/science-tech #14: 13,132,640 views, 55h old, Sprunki Land"
+    },
+    {
+     "source": "youtube",
+     "title": "Samsung Galaxy S27 Ultra Cobalt Violet📱🔥#noads #tiktok #usa Part 19",
+     "url": "https://www.youtube.com/watch?v=x1UdWmaf4bw",
+     "metric": "YouTube most popular US/science-tech #34: 5,665,030 views, 98h old, MR Latte Green"
+    },
+    {
+     "source": "googlenews",
+     "title": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVpJWXB4TlBNWjV4WXBuaHNkcXUtUlMzYzhpUUNpQUVnYnlkSUVSN2xVTHFFZ0l2SkFQM2dvWEdMMGRKTjBQTEI0MFh3NXJCVUdkdGdQck9hRE9XellIOTNEUldTS3QzbU5ockJvdnF6Y3JrM01DLXh2LW5EMXRxNnZB?oc=5",
+     "metric": "Technology #26, 5 outlets in cluster"
+    }
+   ],
+   "keys": [
+    "galaxy s27 ultra"
+   ],
+   "related_topics": []
+  },
+  {
+   "rank": 40,
+   "topic": "Corrida Internacional de São Silvestre",
+   "heat": 36.6,
+   "status": "steady",
+   "velocity": 1.0,
+   "first_seen": "2026-12-31T14:25:43+00:00",
+   "days_trending": 2,
+   "heat_yesterday": 40.4,
+   "why_hot": "2 source(s): chess, wikipedia; Wikipedia views 5.1x vs prior 4-day avg; wiki_pt #9, 3,212 views, 5.1x vs prior-days avg",
+   "sources": [
+    "chess",
+    "wikipedia"
+   ],
+   "regions": [
+    "pt-wiki"
+   ],
+   "broad_appeal": {
+    "n_sources": 2,
+    "n_regions": 1
+   },
+   "entity": null,
+   "paradox_signals": [],
+   "best_channel": null,
+   "channel_fit": {
+    "go-there-instead": {
+     "score": 0,
+     "strong": [],
+     "weak": [],
+     "angle_hint": null
     },
     "intern-broke-it": {
      "score": 0,
@@ -5010,25 +5004,29 @@
    },
    "links": [
     {
-     "source": "factcheck",
-     "title": "Fact Check: Northern Lights were not man-made, contrary to social media claims",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYVR3N3BBRVAzNFdLLVM2M0x1ZnBmbHVGUUpsQmdBcDgzLV9uUTBUUF9YQ3lXOGtaUmRwb25WQUlpOGdnUnlmQlRTSGlEdjZWTjR3UWJ2V29Ebkx2SFd6d0pEWUlwMU55a0E3UWhmYU04YTBuTUxNWERmREtsaklrOTdnd1dlcnRUZkJRODh2Q0JPU0xGZkI2a1dDVFRxMmlqM0RpM2lZNDR0SWhXY1E?oc=5",
-     "metric": "reuters_factcheck #13, Reuters"
+     "source": "chess",
+     "title": "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUUk3WXB1NHlDbjVLRmU1dG1UbExDRWpGOXdFQUdDWHJNNE9Ocllfa29FUENMNTRWRTZ4Vm5DYlRZNGIyREN3OFQ4a25DTTZCOE54OUZ5OFdONXRKWjRhaEpkN1BsLXE1MXRsTlJNMEpxT3lwTHB0OVZ3WDc3WGY3RjZqVkRYS09LSnN0NTBtclFHRTZadzhQSllDd0hEQQ?oc=5",
+     "metric": "gnews_xadrez_pt #33, O Xadrez da Política"
     },
     {
-     "source": "googlenews",
-     "title": "Northern Lights Alert: 12 States May See Aurora Tonight As 2027 Begins",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV204UnhHWkc3OWZCXy0yUmNEbkplLUZvcUVTZkdZWVI5bERjNWk0c0JtZmFtek41STFwQlo3UTBwUFRIMVNNb0VQVVVyYi0xWjY1RS16ejd5Z3VDT0pRTFdBT3dGcXJEME9tOGlyXzR6TnB2LU5oc0pST0FaZ3BSVEhfU1FsZFJjSEVER1A1ZVdrR25pOUpjV3pTbENIWG9PeGUzR0RlVm5MX0hndjEyM3pLNWFEcFp2emRoY3EyRTZxU2k5U3VJ?oc=5",
-     "metric": "Science #18, 5 outlets in cluster"
+     "source": "wikipedia",
+     "title": "Corrida Internacional de São Silvestre",
+     "url": "https://pt.wikipedia.org/wiki/Corrida_Internacional_de_S%C3%A3o_Silvestre",
+     "metric": "wiki_pt #9, 3,212 views, 5.1x vs prior-days avg"
+    },
+    {
+     "source": "chess",
+     "title": "Corredores amadores temem calor, mas celebram São Silvestre",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM21pTF9taDViRmpKR2dCX09RRnNtTkh2YVpXcnJVcTl1NWZaS3ZLSVoyMC1aZk5USU40Q1JMN0ZYS2VOTkNKcXZUNlBsTTRvRnVGS1VGZ2JobTk2Z2JSbUg0VFYtbmtEUWRYUEhRTmRUNUMxYzBNYU41ejV6QmhlT09UMG9JTS1aRi1aOVpVYWg0aEp1THVZ?oc=5",
+     "metric": "gnews_xadrez_pt #36, O Xadrez da Política"
     }
    ],
    "keys": [
-    "northern lights"
+    "corrida internacional de sao silvestre",
+    "sao silvestre"
    ],
-   "related_topics": [
-    "2027",
-    "2027"
-   ]
+   "related_topics": []
   }
  ],
  "coming_up": [
@@ -5442,7 +5440,12 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "error": "'query'",
+      "hits": 19,
+      "url": "https://commons.wikimedia.org/w/index.php?search=The%20Beekeeper%202%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:Рій_на_землі_02.webm",
+       "https://commons.wikimedia.org/wiki/File:Bees_flying_in_HD_in_slow_motion.webm"
+      ],
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -5476,7 +5479,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "medium",
+    "confidence": "high",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -5569,7 +5572,12 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "hits": 898,
+      "url": "https://www.loc.gov/film-and-videos/?q=River%202026%20film",
+      "examples": [
+       "http://www.loc.gov/item/98500873/",
+       "http://www.loc.gov/item/2024742085/"
+      ],
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -5579,7 +5587,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "none-found",
+    "confidence": "medium",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -5681,12 +5689,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 5,
-      "url": "https://www.loc.gov/film-and-videos/?q=2026%20NFL%20season",
-      "examples": [
-       "http://www.loc.gov/item/video-12326/",
-       "http://www.loc.gov/item/video-12390/"
-      ],
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -5696,7 +5699,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "medium",
+    "confidence": "low",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -5778,11 +5781,7 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "hits": 1,
-      "url": "https://commons.wikimedia.org/w/index.php?search=2026%20NFL%20season%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:AFN_TV_Story-_48th_Fighter_Wing_Airmen_Represent_U_S_Military_at_NFL_London_Game_(1025561).webm"
-      ],
+      "error": "'query'",
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -5803,12 +5802,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 5,
-      "url": "https://www.loc.gov/film-and-videos/?q=2026%20NFL%20season",
-      "examples": [
-       "http://www.loc.gov/item/video-12326/",
-       "http://www.loc.gov/item/video-12390/"
-      ],
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -5818,7 +5812,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "medium",
+    "confidence": "low",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -5900,9 +5894,7 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "hits": 0,
-      "url": "https://commons.wikimedia.org/w/index.php?search=Super%20Bowl%20LXI%20filetype%3Avideo&ns6=1",
-      "examples": [],
+      "error": "'query'",
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -5921,7 +5913,9 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
+      "hits": 0,
+      "url": "https://www.loc.gov/film-and-videos/?q=Super%20Bowl%20LXI",
+      "examples": [],
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -6259,12 +6253,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 598,
-      "url": "https://www.loc.gov/film-and-videos/?q=American%20Revolutionary%20War",
-      "examples": [
-       "http://www.loc.gov/item/2021689900/",
-       "http://www.loc.gov/item/2021688597/"
-      ],
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -6350,12 +6339,7 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "hits": 25,
-      "url": "https://commons.wikimedia.org/w/index.php?search=American%20Revolutionary%20War%20filetype%3Avideo&ns6=1",
-      "examples": [
-       "https://commons.wikimedia.org/wiki/File:Great_American_Paradox.webm",
-       "https://commons.wikimedia.org/wiki/File:8_Bells_Lecture_-_Christian_McBurney-_Spies_in_Revolutionary_Rhode_Island.webm"
-      ],
+      "error": "'query'",
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -6377,12 +6361,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 598,
-      "url": "https://www.loc.gov/film-and-videos/?q=American%20Revolutionary%20War",
-      "examples": [
-       "http://www.loc.gov/item/2021689900/",
-       "http://www.loc.gov/item/2021688597/"
-      ],
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -6392,7 +6371,7 @@
      "YouTube Creative Commons filter (search the topic, Filters > Creative Commons)",
      "News-agency licensing (AP/Reuters/Storyful) or official channel/press-kit footage"
     ],
-    "confidence": "high",
+    "confidence": "medium",
     "note": "Counts are keyword matches in public archives, not a relevance check; open the links before planning an episode. 'none-found' means stills-only risk for long-form."
    }
   },
@@ -6690,7 +6669,12 @@
     "checked": [
      {
       "source": "Wikimedia Commons (video)",
-      "error": "'query'",
+      "hits": 2,
+      "url": "https://commons.wikimedia.org/w/index.php?search=Daniel%20Pearl%20filetype%3Avideo&ns6=1",
+      "examples": [
+       "https://commons.wikimedia.org/wiki/File:BRP_Davao_Del_Sur_(LD_602)_Departs_Pearl_Harbor_During_RIMPAC_2018.webm",
+       "https://commons.wikimedia.org/wiki/File:BRP_Davao_Del_Sur_Team_Wins_RIMPAC_2018_Sand_Volleyball_Tournament.webm"
+      ],
       "license_hint": "per-file license (mostly CC BY / CC BY-SA / public domain): check the file page and credit as required"
      },
      {
@@ -6712,12 +6696,7 @@
      },
      {
       "source": "Library of Congress (film & video)",
-      "hits": 111,
-      "url": "https://www.loc.gov/film-and-videos/?q=Daniel%20Pearl",
-      "examples": [
-       "http://www.loc.gov/item/afc2001001.51039/",
-       "http://www.loc.gov/item/afc2001001.86280/"
-      ],
+      "error": "HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=30)",
       "license_hint": "varies: many items 'no known restrictions', others rights-restricted; check each item's Rights & Access"
      }
     ],
@@ -7886,9 +7865,9 @@
  "channel_picks": {
   "go-there-instead": [
    {
-    "rank": 1,
+    "rank": 2,
     "topic": "New Year's Eve",
-    "heat": 94.2,
+    "heat": 89.7,
     "fit": 90,
     "strong": [
      "travel",
@@ -7898,9 +7877,9 @@
     "url": "https://en.wikipedia.org/wiki/New_Year's_Eve"
    },
    {
-    "rank": 8,
+    "rank": 17,
     "topic": "Georgia",
-    "heat": 68.8,
+    "heat": 52.8,
     "fit": 90,
     "strong": [
      "travel",
@@ -7910,9 +7889,9 @@
     "url": "https://x.com/search?q=Georgia"
    },
    {
-    "rank": 40,
+    "rank": 41,
     "topic": "Northern Lights",
-    "heat": 36.3,
+    "heat": 36.1,
     "fit": 45,
     "strong": [
      "northern lights"
@@ -7921,9 +7900,9 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYVR3N3BBRVAzNFdLLVM2M0x1ZnBmbHVGUUpsQmdBcDgzLV9uUTBUUF9YQ3lXOGtaUmRwb25WQUlpOGdnUnlmQlRTSGlEdjZWTjR3UWJ2V29Ebkx2SFd6d0pEWUlwMU55a0E3UWhmYU04YTBuTUxNWERmREtsaklrOTdnd1dlcnRUZkJRODh2Q0JPU0xGZkI2a1dDVFRxMmlqM0RpM2lZNDR0SWhXY1E?oc=5"
    },
    {
-    "rank": 57,
+    "rank": 58,
     "topic": "Florida Airport",
-    "heat": 30.6,
+    "heat": 30.4,
     "fit": 53,
     "strong": [
      "airport"
@@ -7948,9 +7927,9 @@
   ],
   "intern-broke-it": [
    {
-    "rank": 1,
+    "rank": 2,
     "topic": "New Year's Eve",
-    "heat": 94.2,
+    "heat": 89.7,
     "fit": 98,
     "strong": [
      "chatgpt",
@@ -7961,7 +7940,7 @@
     "url": "https://en.wikipedia.org/wiki/New_Year's_Eve"
    },
    {
-    "rank": 39,
+    "rank": 38,
     "topic": "Plane Crash",
     "heat": 37.2,
     "fit": 45,
@@ -7984,7 +7963,7 @@
     "url": "https://x.com/search?q=Grok%205"
    },
    {
-    "rank": 132,
+    "rank": 131,
     "topic": "Lauren",
     "heat": 20.4,
     "fit": 100,
@@ -7996,7 +7975,7 @@
     "url": "https://x.com/search?q=Lauren"
    },
    {
-    "rank": 199,
+    "rank": 197,
     "topic": "Usuarios de Claude están cancelando enojados, pero los inversores de Anthropic no están vendiendo",
     "heat": 18.1,
     "fit": 90,
@@ -8010,9 +7989,9 @@
   ],
   "plan-not-panic": [
    {
-    "rank": 1,
+    "rank": 2,
     "topic": "New Year's Eve",
-    "heat": 94.2,
+    "heat": 89.7,
     "fit": 90,
     "strong": [
      "blizzard",
@@ -8022,9 +8001,9 @@
     "url": "https://en.wikipedia.org/wiki/New_Year's_Eve"
    },
    {
-    "rank": 249,
+    "rank": 250,
     "topic": "Measles surges toward 10,000 US cases",
-    "heat": 16.7,
+    "heat": 16.6,
     "fit": 45,
     "strong": [
      "measles"
@@ -8033,9 +8012,9 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5"
    },
    {
-    "rank": 268,
+    "rank": 276,
     "topic": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
-    "heat": 16.3,
+    "heat": 16.0,
     "fit": 100,
     "strong": [
      "winter storm",
@@ -8046,45 +8025,31 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5"
    },
    {
-    "rank": 281,
-    "topic": "New Year's storm batters California with drenching rains, tornadoes and a blizzard in the mountains",
-    "heat": 16.0,
-    "fit": 98,
-    "strong": [
-     "blizzard",
-     "tornadoes"
-    ],
-    "angle_hint": "Calm 60-second checklist: what New Year's storm batters California with drenching rains, tornadoes and a blizzard in the mountains means for your home and the 3 things to do before it hits",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5"
-   },
-   {
-    "rank": 283,
+    "rank": 288,
     "topic": "Super Shot building trust with Amish community as Allen County ranks #1 in measles cases",
-    "heat": 15.9,
+    "heat": 15.8,
     "fit": 45,
     "strong": [
      "measles"
     ],
     "angle_hint": "Super Shot building trust with Amish community as Allen County ranks #1 in measles cases: what to check in your pantry/fridge today and when to actually worry",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZDZGQmozM0MyQi1hSDJvMU9CM3B1TGlGNWMwZ0NfdUFsM21xN0NVT2o2Z2xzYXNpSkRjRXktN3dtVldQdHNaemktUV84eWpUVVdGLTJnc0xOMDFoaWxGRFlwR2N1T0M4NEE3WTFIaDJzVmF5Q0M3YVN2MFE5YzlZa3lfbGFxc3Nnc3ozR0xVSV9iZldEUXlqbUhNenBNNDgzd3RJNkVzSnYydkFYVFhfY25tZk7SAboBQVVfeXFMTlRzNzZXSk9lVzBpQ0tNRU9EczlRMUR3VnpLT21UNDE5aTBnQkthLVd0STV4VWlBUzg1b1FFSFpaZDZvdUhzWW1zN21xN3RXUy1CTmp5a1VaRWVvNHI2RVNpblk1S05ZcVZLN3Nsd2Jfd1c2SVFpRmFhemhrd01KWUJ6eGFGWkZaUzZRU25iUWM1Y29jVDZRRzIzZHdFNXVjQzFtTTh1c003SDMzWFNzWldONmQ2VWM1R3NR?oc=5"
+   },
+   {
+    "rank": 387,
+    "topic": "Fact Check: Mass blackout warning attributed online to Britain's National Grid is fake",
+    "heat": 13.9,
+    "fit": 45,
+    "strong": [
+     "blackout"
+    ],
+    "angle_hint": "If Fact Check: Mass blackout warning attributed online to Britain's National Grid is fake happened to you tonight: the no-panic outage kit (light, heat/cool, water, phone power)",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlRlODhOb1h4YzVOcEZrb0VlWU1jUHI3VEE1VHFNMkU2WkxyRUV2OHlHdHJmUHNOQ3k0cmtrbnYta09FeEpfX0ZXaFR4QVY5SjRVaEtOdVhyLUlWenVTZzZtY2Vic3VRaWZEZzFIX1JXQVc0LWpSWGdGUFhQMzhrTXpfNFB6R2tfdGZYZTlhY2k2Rjl1VVNfVlNrbFJqTWxfeHF3eU1ZOFpJbTgzUmFiQ3pJQlZpa3Z2?oc=5"
    }
   ],
   "silver-paradox": [
    {
-    "rank": 78,
-    "topic": "U.S. Government",
-    "heat": 27.0,
-    "fit": 98,
-    "strong": [
-     "ufo",
-     "uap",
-     "declassified"
-    ],
-    "angle_hint": "Documentary: what really happened with U.S. Government, and what's still unresolved",
-    "url": "https://www.war.gov/News/Releases/Release/Article/4684423/department-of-war-completes-exercise-to-bolster-us-government-preparedness-to-a/"
-   },
-   {
-    "rank": 196,
+    "rank": 194,
     "topic": "Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027",
     "heat": 18.2,
     "fit": 45,
@@ -8095,7 +8060,7 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNa0F3ZkpIalh6WVpfanpIdXNVVFRPaDNPOUszMEo1S2tJUllZdzg4TnhSbE1zMk5QNk9PdWxDYmRwV3IyR0tXRHI1Z3RKZng1ZW9kQ3kxVllyVURsMnJDaGtKUUp6dFcwRC1fX2tOQXVXSUtZUDdPclIxMFBKTjJmc3M2aWYxZHJqaENRRzljODRYczNMZGk5aWlhcFpyRm11X1ZvNWozdnd1MVZwQkNXMkdBZ1huM1ZLS21TTmVwSEVFZE0yVHItMnc5cFBKRHdBaEdyX2haaGZObFhOYl9NaUI3NnM5LWtU0gH3AUFVX3lxTFBuUzhMNXh0UFJjbGFrMzZnMWozdDJkRnBnakF5RlpiYVFidmhmY1J0S3ZvdjZOajZRU1M3bkhjc19XVndiYVZvR1pkWGU5UDhuWkRZRzFPR3A4SEpVRW50cXFHcEdrU25vZGM2QWdRcHo0WU5vT1lhTzVESEJsaGVyZm9mWGNydzY0OEUxc01vc3UweUVWU092MDdXMWVmeDFOMklOTW1yVVZWSXkyM3k3LUtFeUt6MkhjbVEzS0VQaEhVM1B4WVFmRkF6NTlPaXFGN3JiYzc0WVAzVVdaOFRRWmhGUVotTENMT1F5Ym5YNXBMS2w4dzA?oc=5"
    },
    {
-    "rank": 294,
+    "rank": 290,
     "topic": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea",
     "heat": 15.8,
     "fit": 45,
@@ -8106,7 +8071,7 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOENLVFd2Tnh6T2c0YkptaUEzdnA1S0dhUW83bWxIQkJ4M1NYZFVtQUNfRG1sb0dqTjdjaTRyajgzRGFfcXlVMEhTdGc0dzJBUk1LaHUzRFFOU1J2VEQxMk9NOXZOSGpnUEpMckl4SnpSXzV5UVl4Q3dEcVlCZ3duOVRSckpWeTR6c2NsMw?oc=5"
    },
    {
-    "rank": 326,
+    "rank": 322,
     "topic": "Sick but testing negative for COVID and flu? Doctors explain the ‘mystery virus’",
     "heat": 15.2,
     "fit": 45,
@@ -8117,7 +8082,7 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYW9jcnRfVXhXNDdXUDBNQXBaQWtPTHlZX0haaDVOZmhyT1hiQU5hUnNfU2JTTEVfZTBmSC1mT241TXM4dW4taFpNT2g0NXV6WnNUV195RzRDck5ET2w1Mk9JN2t2TUx2M2tJbmw2VHAtbnlUaEF1Vll4WUM4U3Bid182UHp1SlJ0bU1xME43LW9HM1FNQWpMRlA3aGNQYjY5YTFnamcxcC1nTmtWV2syNTJDMmZhU0UzNHlMN0FB0gHSAUFVX3lxTE5wLU1zMjFnTHJTaVZ6OGpiMlNXdVoxQkZxdjhCQ18tYUwwekctbFFKaHUxeU1FM21HVW9pTzNSV2I4dWdnV1VCYkxBQnZsdnFZajVPMkk3VGtSTnllNHljTmRDTno4QUtoWDRFUEdlMDNwcVB1c3VWaFg5RUVhaFVFQVFKMDZoZ1VvODU4Y2wtZGpIV3N0ZEFkb0pYR3lETW16WWN6MzU2Mm1lV0ZheGltZjc1di0wVVlEeWZyUHk4cEpZVGk3U0R5dGJxNXdkMW9MZw?oc=5"
    },
    {
-    "rank": 329,
+    "rank": 324,
     "topic": "'Ancient Demon Head' Seized at British Airport",
     "heat": 15.2,
     "fit": 45,
@@ -8126,13 +8091,24 @@
     ],
     "angle_hint": "Documentary: the story behind 'Ancient Demon Head' Seized at British Airport and the question nobody has answered",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEx4dG5FXzRhaTlXbVlycUNCSTJTSW5TWWpUWU9odXJHSmlsTFVlclVoWm1pdS16MUJZNUVUUWpOcW1IWTFrVm00NllPYVc4a3BOQ3phRUV2MTNhb0xVbkJOOWpfNnVScnhVVFVzQ2V1WkRDWFpOYWlPNTJZUkpZR1pDWS0zT2U1RENIWA?oc=5"
+   },
+   {
+    "rank": 547,
+    "topic": "Watch: Puzzling UFO Spotted Over Indian City",
+    "heat": 11.0,
+    "fit": 45,
+    "strong": [
+     "ufo"
+    ],
+    "angle_hint": "The paradox of Watch: Puzzling UFO Spotted Over Indian City: evidence, explanations, and what doesn't add up",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdU14dWlNZjVpTVgzbng4NVQxU3RZMVBzY1lxTzRqUGtaUFJ5c2pQTDJIaXJBUU5PajI3RDJzcFpZbFctTGZmdnB5YTFfaFhQc0ZlWHdaWGlRM2ZybzF5VTJNWlcteTJXRmJ5bEh0VFNISkdVaEhpSkdhMWx6WHU1VU9XcDhha0xKUXhj?oc=5"
    }
   ],
   "chess-blunder-club": [
    {
-    "rank": 1,
+    "rank": 2,
     "topic": "New Year's Eve",
-    "heat": 94.2,
+    "heat": 89.7,
     "fit": 90,
     "strong": [
      "chess",
@@ -8142,7 +8118,7 @@
     "url": "https://en.wikipedia.org/wiki/New_Year's_Eve"
    },
    {
-    "rank": 73,
+    "rank": 72,
     "topic": "Magnus Carlsen",
     "heat": 27.8,
     "fit": 90,
@@ -8170,9 +8146,9 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3hEalYzZ1lQcFh3N3duZWhqdnNINkx5LXVodi0yRFJWeU9jU3BxamlkakdRYXRhd1BYU0pUMk9UX3dpYmlPWTIxMHNQTmFaMEEzdUl6bngwV01aXzlSUFlsWVNMakRPaGZ5RWZFRGNZbUxXR0FTR3R4cXROSWNXOWtkSW5ma21iYnh6NVJHS1dKcDBZaUhhckdFLWFkUFhsZVHSAacBQVVfeXFMTnpucXNtQmtrdWRxeW5HUVFzNHB6YTY5MGJLVC11d1I3a2ZQaG1Ga1FqbE05bjFYME43UG1NQXFjYzlvaGRDalFHZUU5MmROdk1HWXJfX2c0LVRkYm1lWDlMLXpkQmo5MUo1ekFOYVlpdktuZDhBSkZKeHhleWN3UzdVM0tiWnRNd2N3M1FxYVRkLS1SMFJzTk9rQWpsR25yWXNZMFUzcms?oc=5"
    },
    {
-    "rank": 292,
+    "rank": 294,
     "topic": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
-    "heat": 15.8,
+    "heat": 15.7,
     "fit": 45,
     "strong": [
      "chess"
@@ -8181,7 +8157,7 @@
     "url": "https://www.youtube.com/watch?v=y2NsgsVaFic"
    },
    {
-    "rank": 528,
+    "rank": 526,
     "topic": "Chess",
     "heat": 11.2,
     "fit": 45,
@@ -8206,7 +8182,7 @@
     "url": "https://x.com/search?q=Ir%C3%A1n"
    },
    {
-    "rank": 33,
+    "rank": 35,
     "topic": "Cuba Strikes",
     "heat": 45.9,
     "fit": 98,
@@ -8218,22 +8194,18 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYkstYk1KZDJ6dGR1VzVUenZiQ01HV0FIN0R4Y24tUGNGNEpXLTUxNkc4M3NwTk5tR1ZySno3Vy0zejZhZzhQeENxbTJqRkZpVWR5cnp0N0w1cS1xbVh0TVl5NXZya190cExNQUpjdXNhNG92cVMxS0JHR2wzcXAtOWZ4ME9aV0xUWk9mQnNHOGZIcG81eUdnY25n0gGcAUFVX3lxTE11WEYwTDRkdnd3QUVGUnZhQklXU3QtSVgyVnh1ZF9FaG1Ba3d5dTVCQkQ5TThxZFF6UUoycFFCOHlrVmZLU3h2TFpXOVp1ZTk2UHhDQzJHLTY4bzJyZS1Wd2xrYk4xcUp4a29YM2tBVkROc3VlM3ZxekpUSEkwajM1NWdLaWkxZUkwU3BzeHV4dWJsQllnUHpLNFZmRA?oc=5"
    },
    {
-    "rank": 78,
-    "topic": "U.S. Government",
-    "heat": 27.0,
-    "fit": 100,
+    "rank": 165,
+    "topic": "Grécia proíbe acesso de menores de 15 anos às redes sociais",
+    "heat": 19.2,
+    "fit": 45,
     "strong": [
-     "military",
-     "pentagon",
-     "uap",
-     "ufo",
-     "declassified"
+     "cia"
     ],
-    "angle_hint": "Declassified files on U.S. Government: what the Pentagon, Navy, or CIA actually released, and what is still withheld",
-    "url": "https://www.war.gov/News/Releases/Release/Article/4684423/department-of-war-completes-exercise-to-bolster-us-government-preparedness-to-a/"
+    "angle_hint": "Military Unclassified take: the tech, the files, and what Grécia proíbe acesso de menores de 15 anos às redes sociais still isn't telling us",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2VwcDVYS2tFcDNxcXM2eHJaN19qZjBHZk5RYmVMY0JfNVZISGVHSFVCS3VQbmN3Z016TTVlVi1FTENKWHZVMU04QUNHLXl3YlJfVDBEU1NfbDVDOVdqcVNBQUM3ZnB5ZzlPVWZaSTJyck1hLVF5a29TR3lPSXpfOURlc0UzOW5CYlk1T1F1MjJObDJ3ME9DOUJzMTE4a0R5YXFQOEFsLTQySjlRdzBtREJsTmZiaUFEaHpiY3Bn?oc=5"
    },
    {
-    "rank": 294,
+    "rank": 290,
     "topic": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea",
     "heat": 15.8,
     "fit": 45,
@@ -8244,15 +8216,15 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOENLVFd2Tnh6T2c0YkptaUEzdnA1S0dhUW83bWxIQkJ4M1NYZFVtQUNfRG1sb0dqTjdjaTRyajgzRGFfcXlVMEhTdGc0dzJBUk1LaHUzRFFOU1J2VEQxMk9NOXZOSGpnUEpMckl4SnpSXzV5UVl4Q3dEcVlCZ3duOVRSckpWeTR6c2NsMw?oc=5"
    },
    {
-    "rank": 398,
-    "topic": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-    "heat": 13.7,
+    "rank": 450,
+    "topic": "NSA issues rare public warning on AI's threat to digital security",
+    "heat": 12.6,
     "fit": 45,
     "strong": [
-     "military"
+     "nsa"
     ],
-    "angle_hint": "Military Unclassified take: the tech, the files, and what Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says still isn't telling us",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5"
+    "angle_hint": "Military Unclassified take: the tech, the files, and what NSA issues rare public warning on AI's threat to digital security still isn't telling us",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5"
    }
   ]
  },
@@ -9277,7 +9249,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2027-01-01T06:00:51+00:00",
-   "metric": "spaceflight_news #1, 17h old, European Spaceflight",
+   "metric": "spaceflight_news #1, 18h old, European Spaceflight",
    "group": "space"
   },
   {
@@ -9502,7 +9474,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2026-12-31T06:00:24+00:00",
-   "metric": "spaceflight_news #9, 41h old, European Spaceflight",
+   "metric": "spaceflight_news #9, 42h old, European Spaceflight",
    "group": "space"
   },
   {
@@ -9637,7 +9609,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2026-12-30T05:00:00+00:00",
-   "metric": "spaceflight_news #18, 66h old, NASA",
+   "metric": "spaceflight_news #18, 67h old, NASA",
    "group": "space"
   },
   {
@@ -9691,7 +9663,7 @@
    "feed": "spaceflight_news",
    "lang": "en",
    "published": "2026-12-29T22:00:53+00:00",
-   "metric": "spaceflight_news #21, 73h old, Spaceflight Now",
+   "metric": "spaceflight_news #21, 74h old, Spaceflight Now",
    "group": "space"
   },
   {
